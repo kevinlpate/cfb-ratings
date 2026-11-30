@@ -1,10 +1,11 @@
 game_id,day,time_et,game,qb_flag,vegas_line,our_line,bet,price,fair_vegas,gap_vs_vegas,our_cover,volume,state,asof_utc
-401869535,Fri Dec 4,7:00 PM,Jacksonville State @ Liberty,,Liberty -13.5,Liberty -13.3,,,,,,,no live market,2026-11-29T11:16:30+00:00
-401869546,Fri Dec 4,7:00 PM,Louisiana Tech @ Georgia Southern,,,Georgia Southern -6.9,,,,,,,no Vegas line,2026-11-29T11:16:30+00:00
-401869542,Fri Dec 4,8:00 PM,San Diego State @ Boise State,San Diego State: Stone Saunders led last game (usual Jayden Denegal),Boise State -16.5,Boise State -15.3,Boise State -16.5,0.51,0.511,-0.019,0.478,35.27,live,2026-11-29T11:16:30+00:00
-401869533,Fri Dec 4,8:00 PM,Texas Tech vs Utah,Texas Tech: Thomas Castellanos led last game (usual Will Hammond),Utah -2.5,Utah -3.0,,,,,,,no live market,2026-11-29T11:16:30+00:00
-401869536,Sat Dec 5,12:00 PM,Toledo vs Buffalo,,,Toledo -7.4,,,,,,,no Vegas line,2026-11-29T11:16:30+00:00
-401858318,Sat Dec 5,12:00 PM,Wake Forest vs Miami,Miami: WR Malachi Toney (ankle surgery) out until the playoff; 40% of Miami offensive EPA on his touches in 2026 (12/game),Wake Forest +3.0,Wake Forest -2.3,Wake Forest +4.5,0.52,0.548,0.008,0.687,3054.25,live,2026-11-29T11:16:30+00:00
-401869545,Sat Dec 5,4:00 PM,Texas vs Georgia,,,Georgia -8.7,,,,,,,no Vegas line,2026-11-29T11:16:30+00:00
-401869534,Sat Dec 5,8:00 PM,Indiana vs UCLA,,,Indiana -10.7,,,,,,,no Vegas line,2026-11-29T11:16:30+00:00
-401869532,Sat Dec 5,8:00 PM,North Texas @ UTSA,North Texas: James Tyre led last game (usual Tayven Jackson),,UTSA -1.5,,,,,,,no Vegas line,2026-11-29T11:16:30+00:00
+401869535,Fri Dec 4,6:00 PM,Jacksonville State @ Liberty,,Liberty -13.5,Liberty -13.3,Liberty -11.5,0.52,0.547,0.007,0.541,0,live,2026-11-29T23:49:04+00:00
+401869546,Fri Dec 4,7:00 PM,Louisiana Tech @ Georgia Southern,,Georgia Southern -3.5,Georgia Southern -6.9,Georgia Southern -5.5,0.44,0.448,-0.012,0.542,157.52,live,2026-11-29T23:49:04+00:00
+401869533,Fri Dec 4,8:00 PM,Texas Tech vs Utah,Texas Tech: Thomas Castellanos led last game (usual Will Hammond),Utah -2.5,Utah -3.0,,,,,,,no live market,2026-11-29T23:49:04+00:00
+401869542,Fri Dec 4,8:00 PM,San Diego State @ Boise State,San Diego State: Stone Saunders led last game (usual Jayden Denegal),Boise State -16.5,Boise State -15.3,Boise State -13.5,0.57,0.599,0.009,0.566,214.89,live,2026-11-29T23:49:04+00:00
+401874049,Fri Dec 4,9:00 PM,North Dakota State @ New Mexico,,New Mexico -7.0,,North Dakota State -9.5,0.13,0.126,-0.014,,0,live,2026-11-29T23:49:04+00:00
+401858318,Sat Dec 5,12:00 PM,Wake Forest vs Miami,Miami: WR Malachi Toney (ankle surgery) out until the playoff; 40% of Miami offensive EPA on his touches in 2026 (12/game),Miami -3.0,Wake Forest -2.3,Wake Forest +1.5,0.43,0.445,-0.005,0.591,1027.99,live,2026-11-29T23:49:04+00:00
+401869536,Sat Dec 5,12:00 PM,Toledo vs Buffalo,,Toledo -7.5,Toledo -7.4,Buffalo +6.5,0.43,0.465,0.015,0.468,245.66,live,2026-11-29T23:49:04+00:00
+401869545,Sat Dec 5,4:00 PM,Texas vs Georgia,,Georgia -9.5,Georgia -8.7,Texas +21.5,0.76,0.806,0.026,0.821,350.59,live,2026-11-29T23:49:04+00:00
+401869534,Sat Dec 5,8:00 PM,Indiana vs UCLA,,Indiana -14.0,Indiana -10.7,Indiana -16.5,0.44,0.442,-0.018,0.354,1801.04,live,2026-11-29T23:49:04+00:00
+401869532,Sat Dec 5,8:00 PM,North Texas @ UTSA,North Texas: James Tyre led last game (usual Tayven Jackson),UTSA -7.5,UTSA -1.5,North Texas +23.5,0.84,0.863,0.013,0.935,0,live,2026-11-29T23:49:04+00:00
