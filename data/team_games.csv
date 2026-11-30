@@ -896,6 +896,7 @@ New Mexico,10,regular,Fri Nov 6,away,Nevada,114.0,False,final,W,31.0,3.0,0.815,1
 New Mexico,11,regular,Sat Nov 14,home,UNLV,89.0,False,final,L,17.0,21.0,0.857,16.2
 New Mexico,12,regular,Fri Nov 20,away,Wyoming,108.0,False,final,W,24.0,17.0,0.793,12.3
 New Mexico,13,regular,Fri Nov 27,home,Air Force,72.0,False,final,W,42.0,19.0,0.63,5.0
+New Mexico,14,regular,Fri Dec 4,home,North Dakota State,80.0,False,upcoming,,,,0.744,9.7
 New Mexico State,1,regular,Sat Aug 29,away,Florida State,54.0,False,final,L,17.0,34.0,0.03,-31.2
 New Mexico State,1,regular,Sat Sep 5,home,Mercyhurst,,True,final,W,51.0,14.0,0.885,17.9
 New Mexico State,2,regular,Sat Sep 12,away,Hawai'i,115.0,False,final,L,19.0,29.0,0.402,-3.9
@@ -932,6 +933,7 @@ North Dakota State,9,regular,Sat Oct 31,home,UTEP,138.0,False,final,W,31.0,7.0,0
 North Dakota State,11,regular,Sat Nov 14,away,Hawai'i,115.0,False,final,W,21.0,13.0,0.743,9.9
 North Dakota State,12,regular,Sat Nov 21,home,Northern Illinois,137.0,False,final,W,31.0,25.0,0.972,28.9
 North Dakota State,13,regular,Fri Nov 27,away,San José State,117.0,False,final,W,38.0,31.0,0.743,9.8
+North Dakota State,14,regular,Fri Dec 4,away,New Mexico,49.0,False,upcoming,,,,0.256,-9.7
 North Texas,1,regular,Sat Sep 5,away,Indiana,10.0,False,final,L,16.0,52.0,0.009,-39.0
 North Texas,2,regular,Sat Sep 12,home,UNLV,89.0,False,final,W,44.0,6.0,0.523,0.9
 North Texas,3,regular,Sat Sep 19,away,Texas State,50.0,False,final,L,35.0,49.0,0.629,5.2

@@ -8,31 +8,31 @@ pnp_rank,pnp_score,pnp_note,p_match4,resume_rank,team,conf,wins,losses,wab,p_mat
 7,1.666,,0.672,7,Wake Forest,ACC,11,1,1.0,0.348,7,0.829,10.19,0.81,0.2,11,9,0.758,7,8.5,4,-3,56,Louisville (No. 17),Miami (No. 7),8.0,7.0,7.0
 8,1.586,,0.806,8,Texas Tech,Big 12,11,1,0.62,0.497,6,0.837,8.68,2.32,-1.7,29,19,0.689,15,15.5,18,10,69,Arizona (No. 24),Cincinnati (No. 76),11.0,9.0,9.0
 9,1.507,,0.839,10,BYU,Big 12,10,2,0.47,0.532,9,0.81,8.49,1.51,-1.04,17,14,0.712,10,12.5,19,10,41,Notre Dame (No. 2),"UCF (No. 59), Utah (No. 14)",10.0,8.0,8.0
-10,1.459,,0.827,9,Alabama,SEC,9,3,0.57,0.49,14,0.762,8.97,0.03,0.54,7,12,0.748,8,10.5,9,-1,16,LSU (No. 6),"Georgia (No. 1), Auburn (No. 20), Tennessee (No. 8)",6.0,10.0,10.0
-11,1.431,,0.867,11,Iowa,Big Ten,10,2,0.35,0.569,13,0.779,8.84,1.16,-0.81,15,17,0.693,13,14.0,12,1,45,Wisconsin (No. 23),"Ohio State (No. 5), Minnesota (No. 61)",13.0,11.0,11.0
-12,1.422,,0.879,13,Indiana,Big Ten,10,2,0.25,0.603,11,0.79,9.66,0.34,-0.1,12,8,0.766,9,11.0,10,-2,52,USC (No. 16),"Ohio State (No. 5), Washington (No. 26)",14.0,12.0,
-13,1.36,,0.912,17,USC,Big Ten,9,3,0.03,0.648,12,0.782,6.53,2.47,-2.43,43,38,0.61,28,27.5,16,3,22,Ohio State (No. 5),"Oregon (No. 11), Wisconsin (No. 23), Indiana (No. 10)",15.0,14.0,
-14,1.358,,0.932,18,UCLA,Big Ten,10,2,-0.1,0.721,10,0.802,9.78,0.22,-0.32,13,11,0.756,11,13.0,29,15,58,Oregon (No. 11),"USC (No. 16), Michigan (No. 53)",9.0,13.0,
+10,1.459,,0.827,9,Alabama,SEC,9,3,0.57,0.49,14,0.762,8.97,0.03,0.54,7,12,0.748,8,10.5,9,-1,16,LSU (No. 6),"Georgia (No. 1), Auburn (No. 20), Tennessee (No. 8)",6.0,12.0,
+11,1.431,,0.867,11,Iowa,Big Ten,10,2,0.35,0.569,13,0.779,8.84,1.16,-0.81,15,17,0.693,13,14.0,12,1,45,Wisconsin (No. 23),"Ohio State (No. 5), Minnesota (No. 61)",13.0,10.0,10.0
+12,1.422,,0.879,13,Indiana,Big Ten,10,2,0.25,0.603,11,0.79,9.66,0.34,-0.1,12,8,0.766,9,11.0,10,-2,52,USC (No. 16),"Ohio State (No. 5), Washington (No. 26)",14.0,11.0,11.0
+13,1.36,,0.912,17,USC,Big Ten,9,3,0.03,0.648,12,0.782,6.53,2.47,-2.43,43,38,0.61,28,27.5,16,3,22,Ohio State (No. 5),"Oregon (No. 11), Wisconsin (No. 23), Indiana (No. 10)",15.0,13.0,
+14,1.358,,0.932,18,UCLA,Big Ten,10,2,-0.1,0.721,10,0.802,9.78,0.22,-0.32,13,11,0.756,11,13.0,29,15,58,Oregon (No. 11),"USC (No. 16), Michigan (No. 53)",9.0,14.0,
 15,1.301,beat Ole Miss head-to-head,0.916,16,Florida,SEC,8,4,0.05,0.637,18,0.742,6.81,1.19,-1.15,21,37,0.615,21,23.0,21,6,7,Texas (No. 3),"South Carolina (No. 31), Oklahoma (No. 15), Missouri (No. 22), Georgia (No. 1)",20.0,18.0,
 16,1.263,"moved with Oklahoma (beat Oklahoma, who beat Ole Miss)",0.913,15,Kentucky,SEC,8,4,0.08,0.618,23,0.713,5.68,2.32,-2.24,35,60,0.538,31,33.25,32,16,6,LSU (No. 6),"Alabama (No. 9), Florida (No. 21), Tennessee (No. 8), Missouri (No. 22)",,24.0,
 17,1.249,beat Ole Miss head-to-head,0.942,19,Oklahoma,SEC,8,4,-0.19,0.705,17,0.747,7.02,0.98,-1.17,22,28,0.647,18,21.5,15,-2,12,Texas (No. 3),"Kentucky (No. 32), South Carolina (No. 31), Michigan (No. 53), Georgia (No. 1)",17.0,16.0,
-18,1.321,,0.879,12,Ole Miss,SEC,8,4,0.3,0.56,21,0.715,7.93,0.07,0.23,10,16,0.704,14,14.75,13,-5,2,LSU (No. 6),"Georgia (No. 1), Florida (No. 21), Texas (No. 3), Oklahoma (No. 15)",22.0,20.0,
+18,1.321,,0.879,12,Ole Miss,SEC,8,4,0.3,0.56,21,0.715,7.93,0.07,0.23,10,16,0.704,14,14.75,13,-5,2,LSU (No. 6),"Georgia (No. 1), Florida (No. 21), Texas (No. 3), Oklahoma (No. 15)",22.0,21.0,
 19,1.281,,0.887,14,Auburn,SEC,8,4,0.21,0.593,24,0.704,6.26,1.74,-1.54,27,43,0.583,27,27.0,20,1,3,Georgia (No. 1),"Florida (No. 21), LSU (No. 6), Tennessee (No. 8), Ole Miss (No. 13)",,23.0,
-20,0.982,beat Ohio State head-to-head,0.989,26,Oregon,Big Ten,8,4,-1.13,0.889,20,0.72,8.08,-0.08,-1.05,18,15,0.708,17,19.75,11,-9,27,Ohio State (No. 5),"UCLA (No. 29), Washington (No. 26), Oklahoma State (No. 35), Illinois (No. 45)",12.0,22.0,
+20,0.982,beat Ohio State head-to-head,0.989,26,Oregon,Big Ten,8,4,-1.13,0.889,20,0.72,8.08,-0.08,-1.05,18,15,0.708,17,19.75,11,-9,27,Ohio State (No. 5),"UCLA (No. 29), Washington (No. 26), Oklahoma State (No. 35), Illinois (No. 45)",12.0,20.0,
 21,1.178,,0.944,20,Ohio State,Big Ten,8,4,-0.28,0.724,22,0.715,9.03,-1.03,0.74,5,6,0.783,12,13.25,5,-16,14,Indiana (No. 10),"Oregon (No. 11), Texas (No. 3), USC (No. 16), Nebraska (No. 25)",21.0,19.0,
 22,1.126,,0.988,22,UTSA,American Athletic,10,2,-0.72,0.926,15,0.749,7.01,2.99,-3.71,66,56,0.541,38,39.75,70,48,76,Texas State (No. 50),"Texas (No. 3), Florida Atlantic (No. 74)",,,
 23,1.081,,0.984,23,Houston,Big 12,9,3,-0.89,0.879,16,0.747,7.6,1.4,-2.29,37,27,0.648,24,25.75,37,14,55,Oklahoma State (No. 35),"Texas Tech (No. 18), Utah (No. 14), Colorado (No. 64)",18.0,17.0,
-24,1.02,,0.995,24,Boise State,Mountain West,10,2,-0.99,0.96,19,0.723,9.3,0.7,-1.69,28,20,0.687,20,22.75,44,20,87,Texas State (No. 50),"San Diego State (No. 95), Oregon (No. 11)",,,12.0
+24,1.02,,0.995,24,Boise State,Mountain West,10,2,-0.99,0.96,19,0.723,9.3,0.7,-1.69,28,20,0.687,20,22.75,44,20,87,Texas State (No. 50),"San Diego State (No. 95), Oregon (No. 11)",,25.0,12.0
 25,1.018,,0.996,21,Liberty,Conference USA,11,1,-0.7,0.975,27,0.676,10.34,0.66,-1.36,24,18,0.691,19,22.5,43,18,135,Delaware (No. 99),James Madison (No. 51),,,
 26,0.961,,0.991,25,Arizona,Big 12,9,3,-1.11,0.923,25,0.703,8.72,0.28,-1.38,25,21,0.673,23,24.0,24,-2,59,TCU (No. 46),"Utah (No. 14), BYU (No. 19), Texas Tech (No. 18)",16.0,15.0,
 27,0.907,,0.999,29,New Mexico,Mountain West,10,2,-1.29,0.993,26,0.697,9.8,0.2,-1.5,26,23,0.667,25,26.0,49,22,103,Air Force (No. 72),"UNLV (No. 89), Oklahoma (No. 15)",,,
-28,0.88,,0.99,27,Washington,Big Ten,8,4,-1.21,0.91,28,0.666,6.8,1.2,-2.41,41,47,0.561,35,35.75,26,-2,30,Indiana (No. 10),"Minnesota (No. 61), Iowa (No. 12), Penn State (No. 34), USC (No. 16)",24.0,21.0,
+28,0.88,,0.99,27,Washington,Big Ten,8,4,-1.21,0.91,28,0.666,6.8,1.2,-2.41,41,47,0.561,35,35.75,26,-2,30,Indiana (No. 10),"Minnesota (No. 61), Iowa (No. 12), Penn State (No. 34), USC (No. 16)",24.0,22.0,
 29,0.873,,0.989,28,LSU,SEC,7,5,-1.23,0.892,29,0.665,9.55,-2.55,1.33,2,4,0.809,16,15.75,6,-23,13,Auburn (No. 20),"Alabama (No. 9), Texas (No. 3), Ole Miss (No. 13), Kentucky (No. 32), Tennessee (No. 8)",,,
 30,0.837,,0.994,31,Wisconsin,Big Ten,8,4,-1.34,0.939,30,0.66,8.22,-0.22,-1.12,19,25,0.657,26,26.25,23,-7,32,USC (No. 16),"Notre Dame (No. 2), UCLA (No. 29), Iowa (No. 12), Maryland (No. 58)",,,
 31,0.792,,0.992,30,Missouri,SEC,7,5,-1.33,0.914,36,0.628,7.48,-0.48,-0.85,16,30,0.639,29,28.0,22,-9,15,Florida (No. 21),"Texas (No. 3), Oklahoma (No. 15), Mississippi State (No. 62), Ole Miss (No. 13), Georgia (No. 1)",23.0,,
 32,0.773,,1.0,33,North Dakota State,Other,10,2,-1.59,0.996,31,0.657,8.61,1.39,-2.98,50,49,0.557,39,40.75,80,48,130,Air Force (No. 72),"UNLV (No. 89), New Mexico (No. 49)",,,
 33,0.765,,0.996,32,Clemson,ACC,8,4,-1.52,0.947,34,0.64,6.46,1.54,-3.06,52,54,0.549,40,43.0,40,7,39,Duke (No. 27),"Miami (No. 7), Virginia Tech (No. 67), Georgia Tech (No. 77), LSU (No. 6)",,,
-34,0.751,,0.997,34,Louisville,ACC,8,4,-1.66,0.956,32,0.653,9.1,-1.1,-0.56,14,13,0.722,22,23.25,17,-17,46,North Carolina (No. 33),"Wake Forest (No. 4), Ole Miss (No. 13), NC State (No. 68), Kentucky (No. 32)",19.0,25.0,
+34,0.751,,0.997,34,Louisville,ACC,8,4,-1.66,0.956,32,0.653,9.1,-1.1,-0.56,14,13,0.722,22,23.25,17,-17,46,North Carolina (No. 33),"Wake Forest (No. 4), Ole Miss (No. 13), NC State (No. 68), Kentucky (No. 32)",19.0,,
 35,0.69,,1.0,37,Toledo,Mid-American,10,2,-1.81,1.0,35,0.638,9.43,0.57,-2.38,40,39,0.604,37,37.75,82,47,137,Western Michigan (No. 92),"Buffalo (No. 105), Michigan State (No. 75)",,,
 36,0.685,,1.0,36,Louisiana Tech,Conference USA,9,3,-1.69,0.994,38,0.614,8.64,0.36,-2.04,33,33,0.632,33,35.0,57,21,74,Army (No. 83),"LSU (No. 6), Baylor (No. 36), Georgia Southern (No. 42)",,,
 37,0.658,,0.997,35,Stanford,ACC,7,5,-1.68,0.967,41,0.595,4.76,2.24,-3.92,73,91,0.43,56,60.0,73,36,17,SMU (No. 41),"Miami (No. 7), Duke (No. 27), Wake Forest (No. 4), Notre Dame (No. 2), Louisville (No. 17)",,,
