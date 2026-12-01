@@ -1,0 +1,431 @@
+coach,now_role,now_team,now_team_talent,last_season,hc_seasons,pc_seasons,n_go,go_rate,agg_z,ovt_z,composite,proj_wins12,signal
+Eric Morris,HC,Oklahoma State,0.186,2026,4.0,4.0,81.0,0.691,2.647,2.783,2.715,2.173,solid
+Joey McGuire,HC,Texas Tech,0.625,2026,5.0,0.0,106.0,0.632,2.231,1.251,1.741,1.393,solid
+Jonathan Smith,available (let go by Michigan State after 2025),Michigan State,0.313,2025,7.0,3.0,97.0,0.588,1.864,1.577,1.721,1.377,solid
+Dave Aranda,available (let go after 2026),Baylor,0.404,2026,6.0,0.0,116.0,0.612,1.977,1.435,1.706,1.365,solid
+Lincoln Riley,HC,USC,1.395,2026,9.0,2.0,140.0,0.457,0.223,2.999,1.611,1.289,solid
+Willie Fritz,HC,Houston,0.064,2026,11.0,0.0,194.0,0.572,2.139,0.914,1.527,1.222,solid
+Chip Kelly,OC,Northwestern,0.147,2026,5.0,2.0,79.0,0.582,1.8,1.237,1.519,1.215,solid
+Kenny Dillingham,HC,Arizona State,0.517,2026,4.0,4.0,79.0,0.62,1.733,1.266,1.499,1.2,solid
+Lane Kiffin,HC,LSU,1.718,2026,9.0,2.0,147.0,0.599,2.122,0.791,1.456,1.165,solid
+Sonny Dykes,available (let go after 2026),TCU,0.571,2026,10.0,0.0,193.0,0.487,0.996,1.866,1.431,1.146,solid
+Jake Dickert,HC,Wake Forest,-0.06,2026,5.0,0.0,69.0,0.565,1.086,1.624,1.355,1.085,solid
+Will Stein,HC,Kentucky,0.791,2026,1.0,3.0,12.0,0.75,1.062,1.589,1.325,1.061,thin
+Kyle Whittingham,HC,Michigan,1.498,2026,11.0,0.0,163.0,0.534,1.607,0.862,1.234,0.988,solid
+Bryant Vincent,HC,UL Monroe,-1.41,2026,4.0,2.0,59.0,0.627,1.676,0.788,1.232,0.986,solid
+Jamey Chadwell,HC,Liberty,-0.363,2026,8.0,1.0,147.0,0.483,0.581,1.625,1.103,0.883,solid
+Dan Lanning,HC,Oregon,1.913,2026,5.0,0.0,80.0,0.5,0.302,1.861,1.082,0.865,solid
+Kalen DeBoer,HC,Alabama,2.195,2026,5.0,5.0,71.0,0.577,1.235,0.923,1.079,0.863,solid
+Rhett Lashlee,HC,SMU,0.743,2026,5.0,5.0,85.0,0.553,1.036,1.086,1.061,0.849,solid
+Neal Brown,HC,North Texas,-0.458,2026,10.0,0.0,140.0,0.486,0.857,1.159,1.008,0.806,solid
+GJ Kinne,HC,Texas State,-0.411,2026,4.0,0.0,76.0,0.513,0.442,1.549,0.995,0.796,solid
+Darin Hinshaw,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,2.0,0.0,,0.0,1.982,0.991,0.793,thin
+Zach Kittley,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,4.0,0.0,,0.0,1.945,0.972,0.778,thin
+Kendal Briles,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,10.0,0.0,,0.0,1.936,0.968,0.775,thin
+Philip Montgomery,not an FBS HC/OC in 2026 (status unverified),,,2025,5.0,1.0,101.0,0.436,0.837,1.083,0.96,0.768,solid
+Maurice Linguist,not an FBS HC/OC in 2026 (status unverified),,,2023,3.0,0.0,54.0,0.574,1.326,0.34,0.833,0.666,solid
+Zack Kittley,HC,Florida Atlantic,-0.405,2026,2.0,0.0,23.0,0.739,1.577,0.086,0.832,0.665,thin
+Casey Woods,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,4.0,0.0,,0.0,1.649,0.824,0.66,thin
+Troy Taylor,not an FBS HC/OC in 2026 (status unverified),,,2024,2.0,2.0,22.0,0.682,1.519,0.08,0.8,0.64,thin
+Rob Sale,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,5.0,0.0,,0.0,1.566,0.783,0.626,thin
+Tim Lester,OC,Iowa,0.393,2026,5.0,4.0,100.0,0.56,1.825,-0.3,0.763,0.61,solid
+Brennan Carroll,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,4.0,0.0,,0.0,1.521,0.76,0.608,thin
+Kane Wommack,not an FBS HC/OC in 2026 (status unverified),,,2023,3.0,0.0,53.0,0.491,0.456,1.047,0.752,0.602,solid
+Spencer Danielson,HC,Boise State,-0.245,2026,3.0,0.0,50.0,0.54,0.56,0.931,0.745,0.597,solid
+Mike Norvell,available (let go after 2026),Florida State,1.14,2026,10.0,1.0,163.0,0.46,0.456,1.03,0.743,0.594,solid
+Brad Glenn,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,5.0,0.0,,0.0,1.451,0.725,0.581,thin
+Aaron Roderick,OC,BYU,-0.052,2026,0.0,6.0,0.0,,0.0,1.435,0.718,0.574,thin
+Kasey Dunn,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,4.0,0.0,,0.0,1.427,0.713,0.571,thin
+Newland Isaac,OC,Liberty,-0.363,2026,0.0,3.0,0.0,,0.0,1.396,0.698,0.558,thin
+Frank Ponce,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,3.0,0.0,,0.0,1.396,0.698,0.558,thin
+Tre Lamb,HC,Tulsa,-0.423,2026,2.0,0.0,38.0,0.711,1.836,-0.457,0.69,0.552,thin
+Brian Lindgren,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,7.0,0.0,,0.0,1.377,0.689,0.551,thin
+Matt Campbell,HC,Penn State,1.288,2026,11.0,0.0,217.0,0.433,0.012,1.36,0.686,0.549,solid
+Ryan Silverfield,HC,Arkansas,0.693,2026,6.0,0.0,97.0,0.495,0.437,0.927,0.682,0.546,solid
+"Matt Wells, Conor Riley",not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,1.0,0.0,,0.0,1.364,0.682,0.546,none
+Travis Trickett,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,5.0,0.0,,0.0,1.358,0.679,0.543,thin
+Willy Korn,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,1.0,0.0,,0.0,1.341,0.671,0.537,none
+Nate Dreiling,not an FBS HC/OC in 2026 (status unverified),,,2024,1.0,0.0,16.0,0.562,0.626,0.715,0.67,0.536,thin
+Dana Holgorsen,OC,Nebraska,0.925,2026,8.0,2.0,131.0,0.405,0.089,1.206,0.647,0.518,solid
+Dana Dimel,not an FBS HC/OC in 2026 (status unverified),,,2023,5.0,3.0,79.0,0.468,0.392,0.894,0.643,0.515,solid
+Gus Malzahn,not an FBS HC/OC in 2026 (status unverified),,,2025,9.0,1.0,118.0,0.449,0.469,0.816,0.642,0.514,solid
+Mike Shanahan,OC,Indiana,0.177,2026,0.0,5.0,0.0,,0.0,1.268,0.634,0.507,thin
+Dirk Koetter,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,1.0,0.0,,0.0,1.261,0.631,0.505,none
+Ryan Grubb,OC,Alabama,2.195,2026,0.0,6.0,0.0,,0.0,1.258,0.629,0.503,thin
+Matt Kubik,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,6.0,0.0,,0.0,1.251,0.626,0.501,thin
+Mike Bloesch,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,3.0,0.0,,0.0,1.239,0.619,0.496,thin
+Matt Lubick,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,3.0,0.0,,0.0,1.208,0.604,0.483,thin
+Brian Smith,not an FBS HC/OC in 2026 (status unverified),,,2025,1.0,6.0,15.0,0.6,0.506,0.698,0.602,0.482,thin
+Jason Eck,HC,New Mexico,-1.21,2026,2.0,0.0,23.0,0.826,2.149,-0.961,0.594,0.476,thin
+Kalani Sitake,HC,BYU,-0.052,2026,10.0,0.0,169.0,0.45,0.306,0.879,0.592,0.474,solid
+Rob Ezell,OC,Wake Forest,-0.06,2026,0.0,3.0,0.0,,0.0,1.17,0.585,0.468,thin
+Mike Gundy,not an FBS HC/OC in 2026 (status unverified),,,2025,10.0,0.0,185.0,0.341,-0.972,2.13,0.579,0.463,solid
+Curt Cignetti,HC,Indiana,0.177,2026,5.0,0.0,48.0,0.458,-0.143,1.268,0.562,0.45,solid
+Alex Mortensen,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,3.0,0.0,,0.0,1.109,0.554,0.444,thin
+Billy Napier,HC,James Madison,-0.992,2026,8.0,1.0,112.0,0.446,-0.033,1.128,0.548,0.438,solid
+Jon Sumrall,HC,Florida,1.547,2026,5.0,0.0,61.0,0.525,0.656,0.438,0.547,0.438,solid
+Andy Kotelnicki,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,10.0,0.0,,0.0,1.093,0.547,0.438,thin
+Chad Scott,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,2.0,0.0,,0.0,1.089,0.545,0.436,thin
+Lance Leipold,HC,Kansas,0.238,2026,11.0,0.0,218.0,0.417,-0.187,1.275,0.544,0.436,solid
+Brady Hoke,not an FBS HC/OC in 2026 (status unverified),,,2023,3.0,0.0,49.0,0.571,1.24,-0.162,0.539,0.431,solid
+Mike Yurcich,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,7.0,0.0,,0.0,1.06,0.53,0.424,thin
+Pat Shurmur,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,3.0,0.0,,0.0,1.058,0.529,0.423,thin
+Matt Wells,not an FBS HC/OC in 2026 (status unverified),,,2025,6.0,1.0,86.0,0.349,-0.396,1.446,0.525,0.42,solid
+Jason Candle,HC,UConn,-0.444,2026,10.0,1.0,161.0,0.472,0.599,0.449,0.524,0.419,solid
+Will Friend,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,4.0,0.0,,0.0,1.045,0.523,0.418,thin
+Landon Keopple,OC,Texas State,-0.411,2026,0.0,2.0,0.0,,0.0,1.025,0.513,0.41,thin
+Rich Rodriguez,HC,West Virginia,0.177,2026,7.0,2.0,120.0,0.433,0.084,0.941,0.512,0.41,solid
+Clark Lea,HC,Vanderbilt,0.298,2026,6.0,0.0,60.0,0.55,0.868,0.148,0.508,0.407,solid
+Bill O'Brien,HC,Boston College,0.001,2026,3.0,2.0,45.0,0.6,1.187,-0.174,0.506,0.405,solid
+Trent McKnight,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,2.0,0.0,,0.0,0.982,0.491,0.393,thin
+Mike Denbrock,OC,Notre Dame,1.751,2026,0.0,8.0,0.0,,0.0,0.967,0.484,0.387,thin
+Brennan Marion,OC,Colorado,0.563,2026,0.0,3.0,0.0,,0.0,0.955,0.478,0.382,thin
+Major Applewhite,HC,South Alabama,-0.659,2026,5.0,5.0,114.0,0.439,-0.172,1.125,0.476,0.381,solid
+Blake Anderson,HC,Southern Miss,-0.439,2026,9.0,1.0,165.0,0.473,0.869,0.081,0.475,0.38,solid
+Steve Sarkisian,HC,Texas,2.058,2026,7.0,1.0,113.0,0.442,0.065,0.885,0.475,0.38,solid
+Trent Dilfer,not an FBS HC/OC in 2026 (status unverified),,,2025,3.0,0.0,43.0,0.442,-0.173,1.109,0.468,0.375,solid
+Phillip Montgomery,not an FBS HC/OC in 2026 (status unverified),,,2023,2.0,1.0,28.0,0.464,0.164,0.767,0.465,0.372,thin
+Jordan Davis,OC,East Carolina,-0.28,2026,0.0,4.0,0.0,,0.0,0.928,0.464,0.371,thin
+Scott Satterfield,available (let go after 2026),Cincinnati,-0.086,2025,6.0,0.0,99.0,0.434,-0.215,1.14,0.463,0.37,solid
+Mack Leftwich,OC,Texas Tech,0.625,2026,0.0,4.0,0.0,,0.0,0.917,0.458,0.367,thin
+Justin Burke,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,3.0,0.0,,0.0,0.911,0.455,0.364,thin
+Joe Craddock,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,9.0,0.0,,0.0,0.909,0.455,0.364,thin
+Kyle Flood,OC,Texas,2.058,2026,1.0,6.0,12.0,0.417,0.34,0.563,0.452,0.361,thin
+Trent Bray,not an FBS HC/OC in 2026 (status unverified),,,2025,2.0,0.0,23.0,0.652,1.262,-0.363,0.45,0.36,thin
+Michael Desormeaux,HC,Louisiana,-0.527,2026,5.0,1.0,97.0,0.485,0.208,0.656,0.432,0.346,solid
+Thomas Hammock,not an FBS HC/OC in 2026 (status unverified),,,2025,6.0,0.0,124.0,0.5,0.679,0.182,0.43,0.344,solid
+Marcus Freeman,HC,Notre Dame,1.751,2026,5.0,0.0,71.0,0.507,0.428,0.431,0.429,0.344,solid
+Jeff Grimes,OC,Wisconsin,0.712,2026,0.0,8.0,0.0,,0.0,0.841,0.42,0.336,thin
+Mike Hallett,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,3.0,0.0,,0.0,0.818,0.409,0.327,thin
+Josh Henson,OC,Purdue,0.313,2026,0.0,6.0,0.0,,0.0,0.814,0.407,0.326,thin
+Mike MacIntyre,not an FBS HC/OC in 2026 (status unverified),,,2024,7.0,0.0,93.0,0.441,0.59,0.206,0.398,0.319,solid
+Kevin Decker,OC,Memphis,0.002,2026,0.0,5.0,0.0,,0.0,0.78,0.39,0.312,thin
+Mark Speir,HC,Cincinnati,-0.086,2026,1.0,0.0,17.0,0.588,0.488,0.288,0.388,0.31,thin
+Scott Parr,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,2.0,0.0,,0.0,0.765,0.382,0.306,thin
+Tim Cramsey,OC,Arkansas,0.693,2026,0.0,9.0,0.0,,0.0,0.732,0.366,0.293,thin
+Buster Faulkner,OC,Florida,1.547,2026,0.0,9.0,0.0,,0.0,0.725,0.362,0.29,thin
+Eric Eidsness,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,4.0,0.0,,0.0,0.698,0.349,0.279,thin
+Garrett Riley,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,5.0,0.0,,0.0,0.687,0.344,0.275,thin
+Andy Ludwig,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,9.0,0.0,,0.0,0.678,0.339,0.271,thin
+Jimmie Dougherty,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,1.0,0.0,,0.0,0.669,0.335,0.268,none
+Jay Spavital,OC,Baylor,0.404,2026,0.0,3.0,0.0,,0.0,0.665,0.332,0.266,thin
+Charlie Weis Jr.,OC,LSU,1.718,2026,0.0,7.0,0.0,,0.0,0.648,0.324,0.259,thin
+Tom Herman,not an FBS HC/OC in 2026 (status unverified),,,2024,7.0,0.0,161.0,0.447,0.731,-0.099,0.316,0.253,solid
+Marques Tuiasosopo,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,4.0,0.0,,0.0,0.607,0.303,0.243,thin
+Justin Wilcox,not an FBS HC/OC in 2026 (status unverified),,,2025,8.0,0.0,162.0,0.438,0.104,0.499,0.302,0.241,solid
+John David Baker,OC,Ole Miss,1.17,2026,0.0,3.0,0.0,,0.0,0.572,0.286,0.229,thin
+Alex Atkins,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,3.0,0.0,,0.0,0.525,0.262,0.21,thin
+Seth Doege,OC,Arizona,0.111,2026,0.0,3.0,0.0,,0.0,0.518,0.259,0.207,thin
+Mack Brown,not an FBS HC/OC in 2026 (status unverified),,,2024,5.0,0.0,106.0,0.472,0.442,0.072,0.257,0.206,solid
+Bush Hamdan,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,5.0,0.0,,0.0,0.514,0.257,0.206,thin
+Tim Harris Jr.,OC,Florida State,1.14,2026,0.0,2.0,0.0,,0.0,0.508,0.254,0.203,thin
+Jeff Brohm,HC,Louisville,0.445,2026,11.0,0.0,192.0,0.432,0.117,0.386,0.252,0.201,solid
+Ben Arbuckle,OC,Oklahoma,1.437,2026,0.0,5.0,0.0,,0.0,0.502,0.251,0.201,thin
+Slade Nagle,OC,Houston,0.064,2026,0.0,3.0,0.0,,0.0,0.501,0.25,0.2,thin
+Dino Babers,not an FBS HC/OC in 2026 (status unverified),,,2024,8.0,1.0,109.0,0.468,1.037,-0.536,0.25,0.2,solid
+Josh Heupel,HC,Tennessee,1.397,2026,8.0,3.0,96.0,0.427,-0.337,0.831,0.247,0.198,solid
+Bryan Harsin,not an FBS HC/OC in 2026 (status unverified),,,2025,7.0,1.0,107.0,0.383,-0.185,0.672,0.243,0.195,solid
+Mike Bloomgren,not an FBS HC/OC in 2026 (status unverified),,,2024,6.0,3.0,98.0,0.439,0.038,0.448,0.243,0.194,solid
+Biff Poggi,not an FBS HC/OC in 2026 (status unverified),,,2024,2.0,0.0,18.0,0.556,0.626,-0.145,0.24,0.192,thin
+Seth Littrell,not an FBS HC/OC in 2026 (status unverified),,,2024,6.0,2.0,93.0,0.376,-0.36,0.839,0.239,0.192,solid
+Mark Carney,HC,Kent State,-1.205,2026,2.0,3.0,30.0,0.667,1.283,-0.811,0.236,0.189,solid
+Scott Abell,HC,Rice,-0.682,2026,2.0,0.0,29.0,0.621,0.911,-0.469,0.221,0.177,thin
+Shawn Elliott,not an FBS HC/OC in 2026 (status unverified),,,2023,6.0,0.0,90.0,0.344,-1.008,1.444,0.218,0.174,solid
+Tim Legar,OC,Louisiana,-0.527,2026,0.0,5.0,0.0,,0.0,0.431,0.215,0.172,thin
+Zac Barton,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,1.0,0.0,,0.0,0.43,0.215,0.172,none
+Pat McCann,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,2.0,0.0,,0.0,0.427,0.214,0.171,thin
+Bobby Petrino,OC,North Carolina,0.735,2026,4.0,4.0,45.0,0.356,-0.047,0.465,0.209,0.167,solid
+Jeff Tedford,not an FBS HC/OC in 2026 (status unverified),,,2023,5.0,0.0,73.0,0.37,-0.575,0.968,0.196,0.157,solid
+Tim Polasek,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,3.0,0.0,,0.0,0.385,0.192,0.154,thin
+Ryan Aplin,OC,Georgia Southern,-0.494,2026,0.0,4.0,0.0,,0.0,0.373,0.187,0.149,thin
+Sean Reagan,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,2.0,0.0,,0.0,0.363,0.182,0.145,thin
+Ryan Lindley,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,1.0,0.0,,0.0,0.362,0.181,0.145,none
+Jedd Fisch,HC,Washington,0.585,2026,6.0,1.0,97.0,0.412,-0.636,0.954,0.159,0.127,solid
+Shannon Dawson,OC,Miami,1.432,2026,0.0,8.0,0.0,,0.0,0.318,0.159,0.127,thin
+Taylor Mouser,OC,Penn State,1.288,2026,0.0,3.0,0.0,,0.0,0.316,0.158,0.127,thin
+Tony Franklin,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,6.0,0.0,,0.0,0.299,0.15,0.12,thin
+Mike Neu,not an FBS HC/OC in 2026 (status unverified),,,2024,8.0,0.0,122.0,0.467,0.693,-0.405,0.144,0.115,solid
+Pete Thomas,OC,Cincinnati,-0.086,2026,0.0,1.0,0.0,,0.0,0.288,0.144,0.115,none
+Mitch Stewart,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,2.0,0.0,,0.0,0.282,0.141,0.113,thin
+Collin Klein,HC,Kansas State,0.238,2026,1.0,4.0,19.0,0.368,-0.754,1.031,0.139,0.111,thin
+Kevin Barbay,OC,Tulsa,-0.423,2026,0.0,5.0,0.0,,0.0,0.275,0.137,0.11,thin
+Joel Gordon,OC,Auburn,1.263,2026,0.0,4.0,0.0,,0.0,0.248,0.124,0.099,thin
+Sean Brophy,OC,Oklahoma State,0.186,2026,0.0,1.0,0.0,,0.0,0.248,0.124,0.099,none
+Pat Narduzzi,HC,Pittsburgh,0.193,2026,11.0,0.0,157.0,0.465,0.666,-0.423,0.121,0.097,solid
+Mitch Dahlen,OC,Oregon State,-0.096,2026,0.0,1.0,0.0,,0.0,0.242,0.121,0.097,none
+Eman Naghavi,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,1.0,0.0,,0.0,0.242,0.121,0.097,none
+Nate Potter,OC,Boise State,-0.245,2026,0.0,2.0,0.0,,0.0,0.239,0.12,0.096,thin
+Sonny Cumbie,HC,Louisiana Tech,-0.887,2026,5.0,1.0,75.0,0.48,0.138,0.09,0.114,0.091,solid
+"Max Warner, Greg Nosal",not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,1.0,0.0,,0.0,0.219,0.11,0.088,none
+Brian Kelly,not an FBS HC/OC in 2026 (status unverified),,,2025,10.0,0.0,145.0,0.434,0.217,0.0,0.108,0.087,solid
+Kyle Cefalo,OC,Southern Miss,-0.439,2026,0.0,3.0,0.0,,0.0,0.204,0.102,0.081,thin
+Matt Powledge,OC,North Texas,-0.458,2026,0.0,1.0,0.0,,0.0,0.202,0.101,0.081,none
+Nathan Scheelhaase,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,1.0,0.0,,0.0,0.197,0.098,0.079,none
+Joey Halzle,OC,Tennessee,1.397,2026,0.0,4.0,0.0,,0.0,0.191,0.096,0.076,thin
+Shane Montgomery,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,4.0,0.0,,0.0,0.191,0.096,0.076,thin
+Graham Harrell,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,8.0,0.0,,0.0,0.181,0.091,0.073,thin
+Jay Sawvel,HC,Wyoming,-1.08,2026,3.0,0.0,46.0,0.652,1.602,-1.433,0.085,0.068,solid
+Shane Beamer,HC,South Carolina,1.152,2026,6.0,0.0,76.0,0.5,0.34,-0.175,0.083,0.066,solid
+Tony Elliott,HC,Virginia,0.126,2026,5.0,1.0,84.0,0.548,0.858,-0.696,0.081,0.065,solid
+Scotty Ohara,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,1.0,0.0,,0.0,0.157,0.078,0.063,none
+"Matt Simon, Greg Harbaugh Jr.",not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,1.0,0.0,,0.0,0.151,0.076,0.06,none
+Paul Petrino,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,3.0,0.0,,0.0,0.139,0.069,0.055,thin
+Ian Shoemaker,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,2.0,0.0,,0.0,0.137,0.068,0.055,thin
+Scott Frost,HC,UCF,0.311,2026,8.0,1.0,117.0,0.462,0.464,-0.331,0.066,0.053,solid
+Tavita Pritchard,HC,Stanford,0.337,2026,1.0,4.0,11.0,0.545,0.201,-0.079,0.061,0.049,thin
+Bob Chesney,HC,UCLA,0.713,2026,3.0,0.0,31.0,0.484,0.096,0.022,0.059,0.047,solid
+Kirby Moore,HC,Washington State,-0.359,2026,1.0,5.0,10.0,0.5,0.026,0.086,0.056,0.045,thin
+DeShaun Foster,not an FBS HC/OC in 2026 (status unverified),,,2025,2.0,0.0,37.0,0.486,0.094,0.017,0.056,0.045,thin
+Kevin McGiven,OC,Utah,0.363,2026,0.0,6.0,0.0,,0.0,0.109,0.055,0.044,thin
+Sam Pittman,not an FBS HC/OC in 2026 (status unverified),,,2025,5.0,0.0,102.0,0.373,-1.086,1.192,0.053,0.043,solid
+Derrick Nix,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,2.0,0.0,,0.0,0.103,0.051,0.041,thin
+Wesley Beschorner,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,1.0,0.0,,0.0,0.1,0.05,0.04,none
+Drew Hollingshead,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,2.0,0.0,,0.0,0.094,0.047,0.038,thin
+Alex Golesh,HC,Auburn,1.263,2026,4.0,2.0,67.0,0.418,-0.573,0.664,0.046,0.037,solid
+Gordon Sammis,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,2.0,0.0,,0.0,0.09,0.045,0.036,thin
+Jonathan Brewer,OC,Duke,0.003,2026,0.0,3.0,0.0,,0.0,0.087,0.044,0.035,thin
+Jay Norvell,not an FBS HC/OC in 2026 (status unverified),,,2025,8.0,0.0,134.0,0.433,0.009,0.075,0.042,0.034,solid
+Matt Mumme,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,8.0,0.0,,0.0,0.075,0.038,0.03,thin
+Charles Kelly,HC,Jacksonville State,-0.876,2026,2.0,0.0,48.0,0.625,1.208,-1.14,0.034,0.027,thin
+Doug Meacham,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,4.0,0.0,,0.0,0.066,0.033,0.026,thin
+Tommy Rees,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,3.0,0.0,,0.0,0.063,0.032,0.025,thin
+Morgan Scalley,HC,Utah,0.363,2026,1.0,0.0,10.0,0.4,-0.335,0.396,0.031,0.025,thin
+Barry Odom,HC,Purdue,0.313,2026,8.0,0.0,123.0,0.407,-0.225,0.286,0.03,0.024,solid
+Eric Bieniemy,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,1.0,0.0,,0.0,0.06,0.03,0.024,none
+Hugh Freeze,not an FBS HC/OC in 2026 (status unverified),,,2025,8.0,0.0,129.0,0.357,-0.927,0.984,0.028,0.023,solid
+Pete Golding,HC,Ole Miss,1.17,2026,1.0,0.0,9.0,0.556,0.212,-0.173,0.019,0.015,none
+Kevin Johns,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,8.0,0.0,,0.0,0.029,0.015,0.012,thin
+Dean Kennedy,OC,UCLA,0.713,2026,0.0,3.0,0.0,,0.0,0.022,0.011,0.009,thin
+Sherrone Moore,not an FBS HC/OC in 2026 (status unverified),,,2025,2.0,2.0,26.0,0.538,0.487,-0.467,0.01,0.008,thin
+Luke Huard,OC,USC,1.395,2026,0.0,3.0,0.0,,0.0,0.019,0.01,0.008,thin
+kevin McGiven,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,1.0,0.0,,0.0,0.014,0.007,0.006,none
+Will Lawing,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,2.0,0.0,,0.0,0.013,0.007,0.005,thin
+Danny Freund,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,1.0,0.0,,0.0,0.009,0.004,0.004,none
+Joe Sloan,OC,Kentucky,0.791,2026,0.0,5.0,0.0,,0.0,0.006,0.003,0.003,thin
+Beau Baldwin,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,4.0,0.0,,0.0,0.003,0.002,0.001,thin
+Bill Belichick,HC,North Carolina,0.735,2026,2.0,0.0,24.0,0.583,0.566,-0.563,0.001,0.001,thin
+Kirk Campbell,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,3.0,0.0,,0.0,-0.001,-0.001,-0.001,thin
+Tino Sunseri,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,1.0,0.0,,0.0,-0.008,-0.004,-0.003,none
+Bret Bielema,HC,Illinois,0.109,2026,9.0,0.0,137.0,0.438,0.174,-0.199,-0.013,-0.01,solid
+Mario Cristobal,HC,Miami,1.432,2026,8.0,0.0,123.0,0.447,-0.071,0.043,-0.014,-0.011,solid
+Marcus Arroyo,OC,Arizona State,0.517,2026,2.0,5.0,27.0,0.444,-0.002,-0.029,-0.015,-0.012,thin
+Liam Coen,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,2.0,0.0,,0.0,-0.038,-0.019,-0.015,thin
+Jim Zebrowski,OC,Kansas,0.238,2026,0.0,2.0,0.0,,0.0,-0.047,-0.023,-0.019,thin
+Manny Diaz,HC,Duke,0.003,2026,5.0,0.0,94.0,0.489,0.317,-0.377,-0.03,-0.024,solid
+Kevin Lynch,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,3.0,0.0,,0.0,-0.063,-0.031,-0.025,thin
+Fran Brown,HC,Syracuse,0.442,2026,3.0,0.0,47.0,0.489,0.11,-0.176,-0.033,-0.026,solid
+Jared Elliott,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,1.0,0.0,,0.0,-0.082,-0.041,-0.033,none
+Donnie Kirkpatrick,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,4.0,0.0,,0.0,-0.088,-0.044,-0.035,thin
+Jesse Minter,not an FBS HC/OC in 2026 (status unverified),,,2023,1.0,0.0,12.0,0.417,-0.106,-0.003,-0.054,-0.043,thin
+Tyson Helton,HC,Western Kentucky,-0.596,2026,7.0,2.0,105.0,0.429,-0.341,0.232,-0.054,-0.043,solid
+Dan Enos,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,7.0,0.0,,0.0,-0.111,-0.055,-0.044,thin
+Dave Clawson,not an FBS HC/OC in 2026 (status unverified),,,2024,9.0,0.0,165.0,0.436,0.409,-0.525,-0.058,-0.047,solid
+Kevin Heckendorf,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,5.0,0.0,,0.0,-0.118,-0.059,-0.047,thin
+Jeff Lebby,HC,Mississippi State,0.766,2026,3.0,4.0,29.0,0.379,-0.846,0.713,-0.066,-0.053,thin
+Steve Spurrier Jr.,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,2.0,0.0,,0.0,-0.141,-0.07,-0.056,thin
+Mike Miller,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,2.0,0.0,,0.0,-0.145,-0.072,-0.058,thin
+Mike Bobo,OC,Georgia,2.268,2026,5.0,5.0,84.0,0.298,-0.974,0.829,-0.073,-0.058,solid
+Scott Isphording,OC,Ohio,-1.146,2026,0.0,5.0,0.0,,0.0,-0.155,-0.077,-0.062,thin
+Joey Lynch,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,7.0,0.0,,0.0,-0.158,-0.079,-0.063,thin
+Pryce Tracy,OC,Colorado State,-0.425,2026,0.0,1.0,0.0,,0.0,-0.168,-0.084,-0.067,none
+Ryan Beard,HC,Coastal Carolina,-0.506,2026,1.0,0.0,7.0,0.714,0.608,-0.783,-0.087,-0.07,none
+Jeff Nixon,OC,Syracuse,0.442,2026,0.0,3.0,0.0,,0.0,-0.176,-0.088,-0.07,thin
+Jake Spavital,not an FBS HC/OC in 2026 (status unverified),,,2023,3.0,5.0,45.0,0.311,-1.186,0.993,-0.096,-0.077,solid
+"Rob likens, Garin Justice",OC,SMU,0.743,2026,0.0,1.0,0.0,,0.0,-0.196,-0.098,-0.078,none
+Rick Stockstill,not an FBS HC/OC in 2026 (status unverified),,,2023,8.0,0.0,144.0,0.361,-0.576,0.374,-0.101,-0.081,solid
+Brad Robbins,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,1.0,0.0,,0.0,-0.213,-0.107,-0.085,none
+Mike Houston,not an FBS HC/OC in 2026 (status unverified),,,2024,5.0,0.0,92.0,0.413,-0.419,0.202,-0.108,-0.087,solid
+Mel Tucker,not an FBS HC/OC in 2026 (status unverified),,,2023,4.0,0.0,48.0,0.5,0.706,-0.939,-0.117,-0.093,solid
+Brian Brohm,OC,Louisville,0.445,2026,0.0,5.0,0.0,,0.0,-0.235,-0.118,-0.094,thin
+Pep Hamilton,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,1.0,0.0,,0.0,-0.242,-0.121,-0.097,none
+Cam Aiken,OC,James Madison,-0.992,2026,0.0,1.0,0.0,,0.0,-0.242,-0.121,-0.097,none
+Steve Casula,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,2.0,0.0,,0.0,-0.256,-0.128,-0.102,thin
+Willie Simmons,HC,Florida International,-0.631,2026,2.0,0.0,38.0,0.632,1.143,-1.4,-0.129,-0.103,thin
+Todd Fitch,OC,Charlotte,-0.515,2026,0.0,7.0,0.0,,0.0,-0.261,-0.13,-0.104,thin
+Nick Saban,not an FBS HC/OC in 2026 (status unverified),,,2023,8.0,0.0,87.0,0.345,-0.723,0.461,-0.131,-0.105,solid
+Tyler Wright,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,1.0,0.0,,0.0,-0.282,-0.141,-0.113,none
+Mark Stoops,not an FBS HC/OC in 2026 (status unverified),,,2025,10.0,0.0,123.0,0.439,0.449,-0.74,-0.146,-0.116,solid
+Stan Drayton,not an FBS HC/OC in 2026 (status unverified),,,2024,3.0,0.0,43.0,0.465,0.157,-0.456,-0.149,-0.12,solid
+Andy Avalos,not an FBS HC/OC in 2026 (status unverified),,,2023,3.0,0.0,46.0,0.304,-1.383,1.054,-0.164,-0.132,solid
+Nate Byham,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,1.0,0.0,,0.0,-0.333,-0.166,-0.133,none
+Jim McElwain,not an FBS HC/OC in 2026 (status unverified),,,2024,8.0,0.0,118.0,0.441,0.354,-0.69,-0.168,-0.134,solid
+Freddie Kitchens,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,1.0,0.0,,0.0,-0.339,-0.169,-0.135,none
+Ryan Gunderson,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,2.0,0.0,,0.0,-0.363,-0.181,-0.145,thin
+Jim Chaney,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,6.0,0.0,,0.0,-0.365,-0.182,-0.146,thin
+Marcus Satterfield,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,5.0,0.0,,0.0,-0.384,-0.192,-0.154,thin
+George Godsey,OC,Georgia Tech,0.437,2026,0.0,1.0,0.0,,0.0,-0.384,-0.192,-0.154,none
+Sean Gleeson,OC,Kansas State,0.238,2026,0.0,3.0,0.0,,0.0,-0.387,-0.194,-0.155,thin
+"Willy Korn, Newland Isaac",not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,2.0,0.0,,0.0,-0.393,-0.196,-0.157,thin
+Eli Drinkwitz,HC,Missouri,0.972,2026,7.0,4.0,102.0,0.441,-0.276,-0.128,-0.202,-0.162,solid
+Hue Jackson,OC,Georgia State,-0.49,2026,0.0,2.0,0.0,,0.0,-0.41,-0.205,-0.164,thin
+Brian Hartline,HC,South Florida,0.095,2026,1.0,2.0,20.0,0.6,0.61,-1.037,-0.213,-0.171,thin
+Pat Fitzgerald,HC,Michigan State,0.313,2026,8.0,0.0,111.0,0.568,2.309,-2.736,-0.214,-0.171,solid
+Sam Gregg,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,3.0,0.0,,0.0,-0.432,-0.216,-0.173,thin
+Sean Lewis,HC,San Diego State,-0.359,2026,7.0,0.0,118.0,0.407,-0.556,0.121,-0.218,-0.174,solid
+Kade Bell,OC,Pittsburgh,0.193,2026,0.0,3.0,0.0,,0.0,-0.439,-0.219,-0.176,thin
+Ryan Walters,not an FBS HC/OC in 2026 (status unverified),,,2024,2.0,0.0,26.0,0.538,0.657,-1.102,-0.222,-0.178,thin
+Desmond Kitchings,OC,Virginia,0.126,2026,0.0,5.0,0.0,,0.0,-0.445,-0.223,-0.178,thin
+Steve Shimko,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,1.0,0.0,,0.0,-0.447,-0.223,-0.179,none
+Kevin Wilson,not an FBS HC/OC in 2026 (status unverified),,,2024,4.0,4.0,53.0,0.358,-0.157,-0.3,-0.229,-0.183,solid
+Tyler Roehl,OC,Iowa State,-0.027,2026,0.0,1.0,0.0,,0.0,-0.458,-0.229,-0.183,none
+Gabe Fertitta,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,1.0,0.0,,0.0,-0.458,-0.229,-0.183,none
+Vince Munch,OC,Rice,-0.682,2026,0.0,2.0,0.0,,0.0,-0.469,-0.235,-0.188,thin
+Nunzio Campanile,OC,UConn,-0.444,2026,0.0,1.0,0.0,,0.0,-0.492,-0.246,-0.197,none
+Scot Loeffler,not an FBS HC/OC in 2026 (status unverified),,,2024,5.0,4.0,51.0,0.529,0.862,-1.358,-0.248,-0.198,solid
+Clint Tricket,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,2.0,0.0,,0.0,-0.512,-0.256,-0.205,thin
+Zach Lujan,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,2.0,0.0,,0.0,-0.512,-0.256,-0.205,thin
+Bodie Reeder,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,3.0,0.0,,0.0,-0.514,-0.257,-0.206,thin
+Rod Smith,OC,Marshall,-0.444,2026,0.0,6.0,0.0,,0.0,-0.523,-0.261,-0.209,thin
+Warren Ruggiero,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,9.0,0.0,,0.0,-0.525,-0.263,-0.21,thin
+Nathan Young,OC,Louisiana Tech,-0.887,2026,0.0,1.0,0.0,,0.0,-0.526,-0.263,-0.211,none
+Ken Niumatalolo,HC,San José State,-0.859,2026,3.0,0.0,48.0,0.521,0.392,-0.927,-0.268,-0.214,solid
+Mike Locksley,available (let go after 2026),Maryland,0.309,2026,7.0,2.0,104.0,0.49,0.344,-0.886,-0.271,-0.217,solid
+Tim Skipper,not an FBS HC/OC in 2026 (status unverified),,,2024,1.0,0.0,7.0,0.286,-0.392,-0.151,-0.271,-0.217,none
+"Chandler Burks, Stewart Cook",not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,1.0,0.0,,0.0,-0.544,-0.272,-0.217,none
+Blake Harrell,HC,East Carolina,-0.28,2026,2.0,0.0,35.0,0.514,0.11,-0.657,-0.274,-0.219,thin
+Derek Sage,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,2.0,0.0,,0.0,-0.551,-0.275,-0.22,thin
+Arthur Smith,OC,Ohio State,2.091,2026,0.0,1.0,0.0,,0.0,-0.561,-0.28,-0.224,none
+Tyler Bowden,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,3.0,0.0,,0.0,-0.562,-0.281,-0.225,thin
+Rank Cignetti,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,2.0,0.0,,0.0,-0.572,-0.286,-0.229,thin
+Kandal Briles,OC,South Carolina,1.152,2026,0.0,1.0,0.0,,0.0,-0.578,-0.289,-0.231,none
+Deion Sanders,HC,Colorado,0.563,2026,4.0,0.0,60.0,0.367,-1.215,0.624,-0.295,-0.236,solid
+Nick Charlton,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,2.0,0.0,,0.0,-0.593,-0.297,-0.237,thin
+Dave Doeren,available (let go after 2026),NC State,0.47,2026,11.0,0.0,172.0,0.419,-0.073,-0.542,-0.307,-0.246,solid
+Barry Lunney,OC,Illinois,0.109,2026,0.0,5.0,0.0,,0.0,-0.616,-0.308,-0.246,thin
+Scotty Waldren,HC,UTEP,-0.8,2026,3.0,0.0,37.0,0.703,1.968,-2.584,-0.308,-0.247,solid
+Steve Cooper,OC,UCF,0.311,2026,0.0,2.0,0.0,,0.0,-0.619,-0.309,-0.248,thin
+Terry Heffernan,OC,Stanford,0.337,2026,0.0,1.0,0.0,,0.0,-0.623,-0.312,-0.249,none
+Charlie Frye,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,3.0,0.0,,0.0,-0.63,-0.315,-0.252,thin
+Jason Beck,OC,Michigan,1.498,2026,0.0,4.0,0.0,,0.0,-0.632,-0.316,-0.253,thin
+Matt Rhule,HC,Nebraska,0.925,2026,9.0,0.0,147.0,0.401,-0.236,-0.398,-0.317,-0.254,solid
+Robert Anae,OC,Utah State,-0.844,2026,0.0,10.0,0.0,,0.0,-0.657,-0.329,-0.263,thin
+Terry Bowden,not an FBS HC/OC in 2026 (status unverified),,,2023,7.0,0.0,96.0,0.375,-0.295,-0.369,-0.332,-0.266,solid
+Jake Brown,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,1.0,0.0,,0.0,-0.669,-0.334,-0.268,none
+Ryan Day,HC,Ohio State,2.091,2026,8.0,0.0,88.0,0.398,-0.6,-0.071,-0.336,-0.269,solid
+Mitch Militello,OC,Kennesaw State,-1.792,2026,0.0,2.0,0.0,,0.0,-0.674,-0.337,-0.27,thin
+Dan Mullen,HC,UNLV,0.026,2026,8.0,0.0,113.0,0.416,-0.077,-0.599,-0.338,-0.27,solid
+Ty Howle,OC,Virginia Tech,0.459,2026,0.0,1.0,0.0,,0.0,-0.68,-0.34,-0.272,none
+Chris Creighton,available (let go after 2026),Eastern Michigan,-0.666,2026,11.0,0.0,212.0,0.425,-0.037,-0.651,-0.344,-0.275,solid
+Russ Callaway,OC,Tulane,-0.011,2026,0.0,2.0,0.0,,0.0,-0.726,-0.363,-0.29,thin
+Phil Longo,available (let go after 2026),Sam Houston,-0.981,2026,2.0,7.0,14.0,0.5,0.018,-0.751,-0.366,-0.293,thin
+Chip Long,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,7.0,0.0,,0.0,-0.745,-0.372,-0.298,thin
+Kirk Ciarrocca,OC,Rutgers,0.2,2026,0.0,12.0,0.0,,0.0,-0.754,-0.377,-0.302,thin
+David Yost,OC,New Mexico State,-1.6,2026,0.0,8.0,0.0,,0.0,-0.76,-0.38,-0.304,thin
+Gerad Parker,HC,Troy,-0.669,2026,3.0,2.0,47.0,0.404,-0.731,-0.047,-0.389,-0.311,solid
+Nick Petrino,OC,Coastal Carolina,-0.506,2026,0.0,1.0,0.0,,0.0,-0.783,-0.391,-0.313,none
+Jimmy Rogers,HC,Iowa State,-0.027,2026,2.0,0.0,23.0,0.435,-0.426,-0.358,-0.392,-0.314,thin
+Danny Langsdorf,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,6.0,0.0,,0.0,-0.807,-0.403,-0.323,thin
+Brian Bohannon,not an FBS HC/OC in 2026 (status unverified),,,2024,1.0,0.0,4.0,0.25,-0.278,-0.544,-0.411,-0.329,none
+Tony Sanchez,available (let go after 2026),New Mexico State,-1.6,2026,8.0,0.0,94.0,0.383,-0.257,-0.565,-0.411,-0.329,solid
+Garrett Altman,OC,Arkansas State,-0.441,2026,0.0,1.0,0.0,,0.0,-0.834,-0.417,-0.334,none
+Charles Huff,HC,Memphis,0.002,2026,6.0,0.0,85.0,0.388,-0.95,0.094,-0.428,-0.342,solid
+Matt Miller,OC,Washington State,-0.359,2026,0.0,1.0,0.0,,0.0,-0.862,-0.431,-0.345,none
+Rick Bowie,OC,UTSA,-0.027,2026,0.0,2.0,0.0,,0.0,-0.862,-0.431,-0.345,thin
+Ken Wilson,not an FBS HC/OC in 2026 (status unverified),,,2023,2.0,0.0,18.0,0.389,-0.316,-0.551,-0.433,-0.347,thin
+Kurt Roper,OC,NC State,0.47,2026,0.0,4.0,0.0,,0.0,-0.871,-0.435,-0.348,thin
+Lance Taylor,HC,Western Michigan,-0.699,2026,4.0,1.0,68.0,0.5,0.309,-1.182,-0.436,-0.349,solid
+KC Keeler,HC,Temple,-0.641,2026,4.0,0.0,55.0,0.455,-0.178,-0.697,-0.438,-0.35,solid
+Clint Trickett,OC,Maryland,0.309,2026,0.0,2.0,0.0,,0.0,-0.884,-0.442,-0.354,thin
+Dell McGee,HC,Georgia State,-0.49,2026,3.0,0.0,42.0,0.405,-0.747,-0.138,-0.442,-0.354,solid
+Jeff Hafley,not an FBS HC/OC in 2026 (status unverified),,,2023,3.0,0.0,46.0,0.457,0.089,-0.975,-0.443,-0.355,solid
+Jay Johnson,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,8.0,0.0,,0.0,-0.89,-0.445,-0.356,thin
+Tyler Walker,OC,Temple,-0.641,2026,0.0,2.0,0.0,,0.0,-0.897,-0.448,-0.359,thin
+Dave Patenaude,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,6.0,0.0,,0.0,-0.907,-0.454,-0.363,thin
+James Franklin,HC,Virginia Tech,0.459,2026,11.0,0.0,149.0,0.463,0.439,-1.359,-0.46,-0.368,solid
+Craig Stutzmann,OC,San José State,-0.859,2026,0.0,3.0,0.0,,0.0,-0.927,-0.464,-0.371,thin
+Josh Davis,OC,Fresno State,-0.451,2026,0.0,2.0,0.0,,0.0,-0.952,-0.476,-0.381,thin
+Quinn Sanders,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,1.0,0.0,,0.0,-0.953,-0.477,-0.382,none
+Brent Venables,HC,Oklahoma,1.437,2026,5.0,0.0,74.0,0.405,-0.719,-0.235,-0.477,-0.382,solid
+Gordan Sammis,OC,TCU,0.571,2026,0.0,1.0,0.0,,0.0,-0.959,-0.48,-0.384,none
+Luke Schleusner,OC,New Mexico,-1.21,2026,0.0,2.0,0.0,,0.0,-0.961,-0.48,-0.384,thin
+DJ Mangas,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,1.0,0.0,,0.0,-0.976,-0.488,-0.391,none
+Billy Cosh,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,1.0,0.0,,0.0,-0.988,-0.494,-0.395,none
+Pat Welsh,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,3.0,0.0,,0.0,-0.996,-0.498,-0.398,thin
+Matt Drinkall,HC,Central Michigan,-1.048,2026,2.0,0.0,29.0,0.552,0.388,-1.388,-0.5,-0.4,thin
+Jesse Montalto,OC,UL Monroe,-1.41,2026,0.0,1.0,0.0,,0.0,-1.01,-0.505,-0.404,none
+"Mike Hallett, Robert Weiner",not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,2.0,0.0,,0.0,-1.016,-0.508,-0.407,thin
+Zach Arnett,not an FBS HC/OC in 2026 (status unverified),,,2023,1.0,0.0,9.0,0.222,-0.717,-0.304,-0.511,-0.409,none
+Timmy Chang,HC,Hawai'i,-0.918,2026,5.0,0.0,66.0,0.455,-0.218,-0.806,-0.512,-0.41,solid
+Brad Cornelsen,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,7.0,0.0,,0.0,-1.027,-0.514,-0.411,thin
+JaMarcus Shephard,HC,Oregon State,-0.096,2026,1.0,0.0,16.0,0.25,-1.273,0.242,-0.515,-0.412,thin
+Josh Gattis,not an FBS HC/OC in 2026 (status unverified),,,2024,0.0,5.0,0.0,,0.0,-1.055,-0.528,-0.422,thin
+Will Hall,HC,Tulane,-0.011,2026,5.0,1.0,53.0,0.434,-0.332,-0.726,-0.529,-0.423,solid
+Chad Morris,OC,Clemson,1.579,2026,5.0,1.0,68.0,0.265,-1.214,0.098,-0.558,-0.446,solid
+Max Warner,OC,Massachusetts,-0.842,2026,0.0,3.0,0.0,,0.0,-1.119,-0.559,-0.448,thin
+Chip Lindsey,OC,Missouri,0.972,2026,2.0,10.0,28.0,0.214,-1.547,0.424,-0.562,-0.45,thin
+Mike Elko,HC,Texas A&M,1.73,2026,5.0,0.0,73.0,0.425,-0.457,-0.672,-0.565,-0.452,solid
+Mark Cala,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,1.0,0.0,,0.0,-1.187,-0.593,-0.475,none
+Billy Fessler,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,1.0,0.0,,0.0,-1.198,-0.599,-0.479,none
+Travis Partidge,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,1.0,0.0,,0.0,-1.198,-0.599,-0.479,none
+Kenni Burns,not an FBS HC/OC in 2026 (status unverified),,,2024,2.0,0.0,8.0,0.5,0.19,-1.422,-0.616,-0.493,thin
+Mike Anthony,OC,App State,-0.354,2026,0.0,1.0,0.0,,0.0,-1.261,-0.63,-0.505,none
+PJ Fleck,HC,Minnesota,0.375,2026,11.0,0.0,153.0,0.379,-0.61,-0.664,-0.637,-0.51,solid
+Taylor Housewright,OC,Jacksonville State,-0.876,2026,0.0,1.0,0.0,,0.0,-1.295,-0.648,-0.518,none
+Clay Helton,HC,Georgia Southern,-0.494,2026,10.0,0.0,148.0,0.324,-1.64,0.339,-0.65,-0.52,solid
+Anthony Scelfo,OC,Middle Tennessee,-0.814,2026,0.0,1.0,0.0,,0.0,-1.301,-0.65,-0.52,none
+Corey Dennis,OC,UNLV,0.026,2026,0.0,2.0,0.0,,0.0,-1.306,-0.653,-0.523,thin
+Jeff Choate,HC,Nevada,-0.897,2026,3.0,0.0,32.0,0.5,0.233,-1.566,-0.667,-0.533,solid
+Tim Beck,OC,Vanderbilt,0.298,2026,3.0,11.0,44.0,0.318,-1.331,-0.002,-0.667,-0.534,solid
+Brent Pry,not an FBS HC/OC in 2026 (status unverified),,,2025,4.0,0.0,46.0,0.348,-1.069,-0.276,-0.672,-0.538,solid
+Craig Bohl,not an FBS HC/OC in 2026 (status unverified),,,2023,8.0,0.0,130.0,0.277,-1.752,0.407,-0.673,-0.538,solid
+Brent Key,HC,Georgia Tech,0.437,2026,4.0,1.0,71.0,0.324,-1.697,0.341,-0.678,-0.543,solid
+Brent Brennan,HC,Arizona,0.111,2026,9.0,0.0,115.0,0.348,-1.452,0.072,-0.69,-0.552,solid
+Greg Schiano,HC,Rutgers,0.2,2026,6.0,0.0,68.0,0.515,0.591,-1.977,-0.693,-0.554,solid
+Jim Chapin,OC,Central Michigan,-1.048,2026,0.0,2.0,0.0,,0.0,-1.388,-0.694,-0.555,thin
+Nick Coleman,OC,Florida International,-0.631,2026,0.0,2.0,0.0,,0.0,-1.4,-0.7,-0.56,thin
+Frank Reich,not an FBS HC/OC in 2026 (status unverified),,,2025,1.0,0.0,17.0,0.294,-1.096,-0.333,-0.714,-0.572,thin
+Jim Mora,HC,Colorado State,-0.425,2026,8.0,0.0,133.0,0.308,-1.565,0.127,-0.719,-0.575,solid
+Tosh Lupoi,available (let go after 2026),California,0.461,2026,1.0,0.0,10.0,0.5,0.026,-1.466,-0.72,-0.576,thin
+Tim Albin,HC,Charlotte,-0.515,2026,6.0,5.0,78.0,0.321,-1.604,0.149,-0.727,-0.582,solid
+Jordan Somerville,OC,California,0.461,2026,0.0,1.0,0.0,,0.0,-1.466,-0.733,-0.587,none
+Adam Austin,OC,Troy,-0.669,2026,0.0,1.0,0.0,,0.0,-1.477,-0.739,-0.591,none
+Chris Reisert,OC,Toledo,-0.502,2026,0.0,1.0,0.0,,0.0,-1.483,-0.741,-0.593,none
+Pete Lembo,HC,Buffalo,-1.014,2026,4.0,0.0,61.0,0.443,-0.074,-1.412,-0.743,-0.595,solid
+Dowell Loggains,HC,App State,-0.354,2026,2.0,3.0,32.0,0.375,-1.009,-0.501,-0.755,-0.604,solid
+Kody Cook,OC,Old Dominion,-1.118,2026,0.0,1.0,0.0,,0.0,-1.517,-0.759,-0.607,none
+Tony Tokarz,OC,Buffalo,-1.014,2026,0.0,1.0,0.0,,0.0,-1.546,-0.773,-0.618,none
+Nick Sheridan,OC,Michigan State,0.313,2026,0.0,3.0,0.0,,0.0,-1.549,-0.775,-0.62,thin
+Matt Simon,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,1.0,0.0,,0.0,-1.551,-0.776,-0.621,none
+John Hauser,HC,Ohio,-1.146,2026,1.0,0.0,21.0,0.381,-0.732,-0.857,-0.794,-0.636,thin
+Greg Harbaugh Jr.,OC,Minnesota,0.375,2026,0.0,2.0,0.0,,0.0,-1.601,-0.801,-0.641,thin
+Jerry Mack,HC,Kennesaw State,-1.792,2026,2.0,2.0,34.0,0.441,-0.496,-1.107,-0.802,-0.641,solid
+Bronco Mendenhall,HC,Utah State,-0.844,2026,9.0,0.0,143.0,0.322,-1.454,-0.151,-0.802,-0.642,solid
+Matt Johnson,OC,San Diego State,-0.359,2026,0.0,2.0,0.0,,0.0,-1.614,-0.807,-0.646,thin
+"Tony Peterson, Quin Sanders",OC,Northern Illinois,-1.135,2026,0.0,1.0,0.0,,0.0,-1.625,-0.813,-0.65,none
+Anthony Arceneaux,OC,Hawai'i,-0.918,2026,0.0,2.0,0.0,,0.0,-1.669,-0.835,-0.668,thin
+Christian Taylor,OC,Wyoming,-1.08,2026,0.0,1.0,0.0,,0.0,-1.671,-0.835,-0.669,none
+Luke Fickell,HC,Wisconsin,0.712,2026,9.0,0.0,127.0,0.354,-1.15,-0.542,-0.846,-0.677,solid
+Brodie Reeder,OC,Western Kentucky,-0.596,2026,0.0,1.0,0.0,,0.0,-1.699,-0.85,-0.68,none
+Don Brown,not an FBS HC/OC in 2026 (status unverified),,,2024,3.0,0.0,40.0,0.3,-1.326,-0.391,-0.859,-0.687,solid
+Greg Nosal,OC,Bowling Green,-0.843,2026,0.0,1.0,0.0,,0.0,-1.734,-0.867,-0.694,none
+Mike Jacobs,HC,Toledo,-0.502,2026,1.0,0.0,16.0,0.438,-0.307,-1.483,-0.895,-0.716,thin
+Holmon Wiggins,OC,Texas A&M,1.73,2026,0.0,1.0,0.0,,0.0,-1.83,-0.915,-0.732,none
+Jerry Kill,not an FBS HC/OC in 2026 (status unverified),,,2023,3.0,1.0,56.0,0.304,-1.194,-0.655,-0.924,-0.74,solid
+Kirby Smart,HC,Georgia,2.268,2026,10.0,0.0,111.0,0.261,-2.134,0.265,-0.934,-0.748,solid
+Eddie George,HC,Bowling Green,-0.843,2026,2.0,0.0,20.0,0.55,0.308,-2.22,-0.956,-0.765,thin
+Drew Mehringer,OC,Oregon,1.913,2026,0.0,2.0,0.0,,0.0,-1.913,-0.956,-0.765,thin
+Mike Piatkowski,OC,Eastern Michigan,-0.666,2026,0.0,4.0,0.0,,0.0,-1.97,-0.985,-0.788,thin
+Rob Harley,HC,Northern Illinois,-1.135,2026,1.0,0.0,6.0,0.333,-0.357,-1.625,-0.991,-0.793,none
+Tony Gibson,HC,Marshall,-0.444,2026,2.0,0.0,38.0,0.342,-1.4,-0.602,-1.001,-0.801,thin
+Joe Moorhead,available (let go after 2026),Akron,-0.773,2026,7.0,3.0,85.0,0.388,-0.762,-1.255,-1.008,-0.807,solid
+Clay Patterson,OC,Kent State,-1.205,2026,0.0,2.0,0.0,,0.0,-2.071,-1.035,-0.829,thin
+Ricky Rahne,HC,Old Dominion,-1.118,2026,6.0,2.0,95.0,0.305,-1.936,-0.136,-1.036,-0.829,solid
+Zack Patterson,OC,Sam Houston,-0.981,2026,0.0,2.0,0.0,,0.0,-2.212,-1.106,-0.885,thin
+David Braun,HC,Northwestern,0.147,2026,4.0,0.0,51.0,0.392,-0.953,-1.321,-1.137,-0.91,solid
+Mike Bajakian,not an FBS HC/OC in 2026 (status unverified),,,2025,0.0,5.0,0.0,,0.0,-2.278,-1.139,-0.911,thin
+Dabo Swinney,HC,Clemson,1.579,2026,11.0,0.0,144.0,0.354,-1.271,-1.023,-1.147,-0.918,solid
+Butch Jones,available (let go after 2026),Arkansas State,-0.441,2026,9.0,0.0,109.0,0.33,-1.549,-0.803,-1.176,-0.941,solid
+Lanear Simpson,OC,UTEP,-0.8,2026,0.0,1.0,0.0,,0.0,-2.394,-1.197,-0.958,none
+David Gilbertson,OC,Nevada,-0.897,2026,0.0,2.0,0.0,,0.0,-2.395,-1.198,-0.958,thin
+Jimbo Fisher,not an FBS HC/OC in 2026 (status unverified),,,2023,8.0,0.0,91.0,0.297,-1.358,-1.117,-1.237,-0.99,solid
+Tom Allen,not an FBS HC/OC in 2026 (status unverified),,,2023,6.0,0.0,52.0,0.365,-0.42,-2.092,-1.256,-1.005,solid
+Alex Mortenson,HC,UAB,-0.533,2026,1.0,0.0,11.0,0.182,-1.213,-1.352,-1.283,-1.026,thin
+Danny Gonzales,not an FBS HC/OC in 2026 (status unverified),,,2023,3.0,0.0,33.0,0.273,-1.405,-1.194,-1.299,-1.04,solid
+Chuck Martin,HC,Miami (OH),-0.53,2026,11.0,0.0,152.0,0.316,-1.491,-1.13,-1.311,-1.049,solid
+Walt Bell,OC,Western Michigan,-0.699,2026,2.0,7.0,9.0,0.222,-0.641,-2.168,-1.405,-1.124,thin
+Brian Ferentz,not an FBS HC/OC in 2026 (status unverified),,,2023,0.0,6.0,0.0,,0.0,-2.876,-1.438,-1.151,thin
+Kirk Ferentz,HC,Iowa,0.393,2026,11.0,0.0,122.0,0.369,-0.871,-2.138,-1.505,-1.204,solid
+Matt Entz,HC,Fresno State,-0.451,2026,2.0,0.0,31.0,0.226,-2.165,-0.952,-1.558,-1.247,thin
+Joe Harasymiak,HC,Massachusetts,-0.842,2026,2.0,0.0,18.0,0.333,-0.921,-2.353,-1.637,-1.31,thin
+Derek Mason,HC,Middle Tennessee,-0.814,2026,8.0,0.0,114.0,0.281,-1.79,-1.532,-1.661,-1.329,solid
+Mike Uremovich,HC,Ball State,-0.963,2026,2.0,5.0,22.0,0.227,-1.74,-1.901,-1.82,-1.457,thin

@@ -465,6 +465,34 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
     </div>
   </section>
 
+  <section class="card" id="search-card" data-tab="coaches" hidden>
+    <h2>Coaching search board</h2>
+    <p class="note">Pick a school and see the head-coach candidates our numbers like, ranked on the only two coach measures that predicted how a coach did at a <b>new</b> school (2015–2026): <b>4th-down aggression</b> (how often his teams went for it when going was clearly the right call, from our Game Management Score) and <b>offense vs talent</b> (his offenses' EPA per play above what their recruiting talent predicted). <b>Composite</b> = the two combined; a coach with no record on a piece counts as average there. <b>Projected wins</b> = wins per 12 games above what the school's talent and recent history would produce with an average coach, from how the composite has predicted new hires (about half a win per point of composite; the composite is modest: it separated new hires by roughly one win between its top and bottom halves). <b>Realistic</b> = sitting head coaches at schools with less roster talent, coaches who are available, coaches not in an FBS head or coordinator job, and coordinators. Signal: <b>solid</b> = 30+ graded 4th-down chances and 3+ seasons; <b>thin</b> = some record; first-time head coaches from coordinator jobs are graded on offense only, and defensive coordinators, NFL and high school coaches have no graded record.</p>
+    <div class="controls">
+      <label class="chk">School <select class="sb-school" aria-label="School"></select></label>
+      <label class="chk"><input type="checkbox" class="sb-real" checked> Realistic only</label>
+      <label class="chk"><input type="checkbox" class="sb-solid"> Solid signal only</label>
+    </div>
+    <p class="note" data-draw="sb-summary"></p>
+    <div class="scroll">
+      <table id="search-table">
+        <thead><tr><th>#</th><th class="l">Coach</th><th class="l">Now</th><th>Go rate when right</th><th class="hide-narrow">Aggression</th><th class="hide-narrow">Offense vs talent</th><th>Composite</th><th>Projected wins</th><th class="hide-narrow">Signal</th></tr></thead>
+        <tbody data-draw="sb-body" data-source="coach_candidates school_targets"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card" id="hires-card" data-tab="coaches" hidden>
+    <h2>2027 head-coach hires, graded on the record</h2>
+    <p class="note">Recorded December 1, 2026, before any of them coaches a game, so we can score these grades after the 2027 season. Same composite as the search board. Most of this year's hires have no FBS head-coaching or play-calling record to grade (high school, NFL, FCS and defensive-coordinator backgrounds), which is itself the story: those hires are bets the numbers can't price.</p>
+    <div class="scroll">
+      <table id="hires-table">
+        <thead><tr><th class="l">School</th><th class="l">Hire</th><th class="l hide-narrow">Previous job</th><th>Go rate when right</th><th>Composite</th><th>Projected wins</th><th class="l">Grade basis</th></tr></thead>
+        <tbody data-draw="hires-body" data-source="hires_2027"></tbody>
+      </table>
+    </div>
+  </section>
+
   <section class="card" id="teams-list" data-tab="teams" hidden>
     <h2>All teams, efficiency by phase</h2>
     <p class="note">EPA per play, opponent-adjusted. Defense columns are EPA allowed: lower is better.</p>
@@ -1099,6 +1127,54 @@ dash.draw('cseason-body', (tbody) => {
 });
 document.querySelectorAll('.cf .q-cseason').forEach((el) => el.addEventListener('input', () => dash.draw('cseason-body')));
 document.querySelectorAll('.cf .cs-season').forEach((el) => el.addEventListener('change', () => dash.draw('cseason-body')));
+
+dash.draw('sb-body', (tbody) => {
+  const c = dash.data('coach_candidates'), st = dash.data('school_targets');
+  if (c.status === 'error' || st.status === 'error') return CF.failRow(tbody, 9);
+  if (c.status !== 'ok' || st.status !== 'ok') return tbody.replaceChildren();
+  const n = CF.num, sel = document.querySelector('.cf .sb-school');
+  if (sel && !sel.options.length) {
+    const open = st.data.filter((r) => r.status_2027 === 'open').map((r) => r.team).sort();
+    const rest = st.data.map((r) => r.team).filter((t) => !open.includes(t)).sort();
+    sel.innerHTML = '<optgroup label="Open for 2027">' + open.map((t) => `<option>${t}</option>`).join('') + '</optgroup><optgroup label="All FBS">' + rest.map((t) => `<option>${t}</option>`).join('') + '</optgroup>';
+    sel.value = open.includes('Cincinnati') ? 'Cincinnati' : open[0];
+  }
+  const school = sel ? sel.value : '', T = st.data.find((r) => r.team === school) || {};
+  const tt = n(T.talent_3yr), real = document.querySelector('.cf .sb-real')?.checked, solid = document.querySelector('.cf .sb-solid')?.checked;
+  let view = c.data.filter((r) => r.now_team !== school || String(r.now_role).startsWith('available'));
+  if (real) view = view.filter((r) => r.now_role !== 'HC' || Number.isNaN(n(r.now_team_talent)) || Number.isNaN(tt) || n(r.now_team_talent) < tt);
+  if (solid) view = view.filter((r) => r.signal === 'solid'); else view = view.filter((r) => r.signal !== 'none');
+  view = view.slice().sort((a, b) => n(b.composite) - n(a.composite)).slice(0, 25);
+  tbody.replaceChildren(...view.map((r, i) => {
+    const { tr, cell } = CF.makeRow(null);
+    cell(i + 1); cell(r.coach, 'l team');
+    cell(r.now_role === 'HC' || r.now_role === 'OC' ? `${r.now_role}, ${r.now_team}` : (r.now_team ? `${r.now_role} (${r.now_team})` : r.now_role), 'l');
+    cell(Number.isNaN(n(r.go_rate)) ? '—' : d3.format('.0%')(n(r.go_rate)));
+    cell(sg2(n(r.agg_z), 2), 'hide-narrow'); cell(sg2(n(r.ovt_z), 2), 'hide-narrow');
+    cell(sg2(n(r.composite), 2), 'big'); cell(sg2(n(r.proj_wins12), 1)); cell(r.signal, 'hide-narrow');
+    return tr;
+  }));
+});
+dash.draw('sb-summary', (el) => {
+  const st = dash.data('school_targets'); if (st.status !== 'ok') { el.textContent = ''; return; }
+  const sel = document.querySelector('.cf .sb-school'); const T = st.data.find((r) => r.team === (sel && sel.value));
+  if (!T) { el.textContent = ''; return; }
+  el.textContent = `${T.team} (${T.conf || ''}): roster talent ${sg2(CF.num(T.talent_3yr), 2)} (3-year average, FBS z-score), ${d3.format('.0%')(CF.num(T.win_pct_3yr))} wins over the last three seasons${T.status_2027 ? ' · 2027: ' + T.status_2027 : ''}. Projected wins below are on top of what that baseline produces with an average coach.`;
+});
+document.querySelectorAll('.cf .sb-school, .cf .sb-real, .cf .sb-solid').forEach((el) => el.addEventListener('change', () => { dash.draw('sb-body'); dash.draw('sb-summary'); }));
+dash.draw('hires-body', (tbody) => {
+  const s = dash.data('hires_2027');
+  if (s.status === 'error') return CF.failRow(tbody, 7);
+  if (s.status !== 'ok') return tbody.replaceChildren();
+  const n = CF.num;
+  tbody.replaceChildren(...s.data.slice().sort((a, b) => n(b.composite) - n(a.composite)).map((r) => {
+    const { tr, cell } = CF.makeRow(null);
+    cell(r.team, 'l team'); cell(r.coach, 'l'); cell(r.previous, 'l hide-narrow');
+    cell(Number.isNaN(n(r.go_rate)) ? '—' : d3.format('.0%')(n(r.go_rate)));
+    cell(sg2(n(r.composite), 2), 'big'); cell(sg2(n(r.proj_wins12), 1)); cell(r.note, 'l');
+    return tr;
+  }));
+});
 
 // all-teams table
 dash.draw('teams-body', (tbody) => {
