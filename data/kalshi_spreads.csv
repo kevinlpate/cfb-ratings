@@ -1,11 +1,11 @@
 game_id,day,time_et,game,qb_flag,vegas_line,our_line,bet,price,fair_vegas,gap_vs_vegas,our_cover,volume,state,asof_utc
-401869535,Fri Dec 4,6:00 PM,Jacksonville State @ Liberty,,Liberty -13.5,Liberty -13.3,Liberty -13.5,0.5,0.517,-0.003,0.511,4086.98,live,2026-12-01T17:43:06+00:00
-401869546,Fri Dec 4,7:00 PM,Louisiana Tech @ Georgia Southern,,Georgia Southern -2.5,Georgia Southern -6.9,Georgia Southern -3.5,0.43,0.46,0.01,0.581,8573.93,live,2026-12-01T17:43:06+00:00
-401869533,Fri Dec 4,8:00 PM,Texas Tech vs Utah,Texas Tech: Thomas Castellanos led last game (usual Will Hammond),Utah -2.5,Utah -3.0,Utah -9.5,0.3,0.314,-0.006,0.327,178.1,live,2026-12-01T17:43:06+00:00
-401869542,Fri Dec 4,8:00 PM,San Diego State @ Boise State,San Diego State: Stone Saunders led last game (usual Jayden Denegal),Boise State -16.5,Boise State -15.3,San Diego State +20.5,0.56,0.6,0.02,0.632,92.22,live,2026-12-01T17:43:06+00:00
-401874049,Fri Dec 4,9:00 PM,North Dakota State @ New Mexico,New Mexico: Luke Moga led last game (usual Toa Faavae); North Dakota State: Preston Brown led last game (usual Nathan Hayes),New Mexico -7.0,New Mexico -9.7,North Dakota State -7.5,0.12,0.143,0.013,0.105,56.0,live,2026-12-01T17:43:06+00:00
-401858318,Sat Dec 5,12:00 PM,Wake Forest vs Miami,Miami: WR Malachi Toney (ankle surgery) out until the playoff; 40% of Miami offensive EPA on his touches in 2026 (12/game),Miami -3.5,Wake Forest -2.3,Wake Forest +20.5,0.87,0.876,-0.004,0.941,170.17,live,2026-12-01T17:43:06+00:00
-401869536,Sat Dec 5,12:00 PM,Toledo vs Buffalo,,Toledo -7.5,Toledo -7.4,Buffalo +4.5,0.4,0.424,0.004,0.427,0,live,2026-12-01T17:43:06+00:00
-401869545,Sat Dec 5,4:00 PM,Texas vs Georgia,,Georgia -9.5,Georgia -8.7,Texas +20.5,0.73,0.77,0.02,0.787,2217.9,live,2026-12-01T17:43:06+00:00
-401869534,Sat Dec 5,8:00 PM,Indiana vs UCLA,,Indiana -14.0,Indiana -10.7,Indiana -14.5,0.47,0.479,-0.011,0.389,6847.55,live,2026-12-01T17:43:06+00:00
-401869532,Sat Dec 5,8:00 PM,North Texas @ UTSA,North Texas: James Tyre led last game (usual Tayven Jackson),UTSA -7.5,UTSA -1.5,North Texas -10.5,0.1,0.099,-0.011,0.192,0,live,2026-12-01T17:43:06+00:00
+401869535,Fri Dec 4,6:00 PM,Jacksonville State @ Liberty,,Liberty -13.5,Liberty -13.3,Liberty -14.5,0.45,0.465,-0.005,0.459,3244.57,live,2026-12-02T17:43:37+00:00
+401869546,Fri Dec 4,7:00 PM,Louisiana Tech @ Georgia Southern,,Georgia Southern -2.5,Georgia Southern -6.9,Georgia Southern -3.5,0.43,0.46,0.01,0.581,9587.3,live,2026-12-02T17:43:37+00:00
+401869533,Fri Dec 4,8:00 PM,Texas Tech vs Utah,Texas Tech: Thomas Castellanos led last game (usual Will Hammond),Utah -2.5,Utah -3.0,Texas Tech -4.5,0.28,0.308,0.008,0.296,1380.46,live,2026-12-02T17:43:37+00:00
+401869542,Fri Dec 4,8:00 PM,San Diego State @ Boise State,San Diego State: Stone Saunders led last game (usual Jayden Denegal),Boise State -16.5,Boise State -15.3,San Diego State +20.5,0.57,0.6,0.01,0.632,292.78,live,2026-12-02T17:43:37+00:00
+401874049,Fri Dec 4,9:00 PM,North Dakota State @ New Mexico,New Mexico: Luke Moga led last game (usual Toa Faavae); North Dakota State: Preston Brown led last game (usual Nathan Hayes),New Mexico -7.0,New Mexico -9.7,North Dakota State +1.5,0.3,0.338,0.018,0.273,0,live,2026-12-02T17:43:37+00:00
+401858318,Sat Dec 5,12:00 PM,Wake Forest vs Miami,Miami: WR Malachi Toney (ankle surgery) out until the playoff; 40% of Miami offensive EPA on his touches in 2026 (12/game),Miami -3.5,Wake Forest -2.3,Miami -5.5,0.43,0.448,-0.002,0.297,1519.82,live,2026-12-02T17:43:37+00:00
+401869536,Sat Dec 5,12:00 PM,Toledo vs Buffalo,,Toledo -7.5,Toledo -7.4,Buffalo +6.5,0.44,0.465,0.005,0.468,2178.94,live,2026-12-02T17:43:37+00:00
+401869545,Sat Dec 5,4:00 PM,Texas vs Georgia,,Georgia -8.5,Georgia -8.7,Texas +1.5,0.26,0.301,0.021,0.296,309.61,live,2026-12-02T17:43:37+00:00
+401869534,Sat Dec 5,8:00 PM,Indiana vs UCLA,,Indiana -14.0,Indiana -10.7,Indiana -14.5,0.47,0.479,-0.011,0.389,15608.61,live,2026-12-02T17:43:37+00:00
+401869532,Sat Dec 5,8:00 PM,North Texas @ UTSA,North Texas: James Tyre led last game (usual Tayven Jackson),UTSA -7.0,UTSA -1.5,North Texas -2.5,0.27,0.273,-0.017,0.412,0,live,2026-12-02T17:43:37+00:00
