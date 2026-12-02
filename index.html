@@ -105,6 +105,7 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
   <nav class="tabs" role="tablist" aria-label="Sections">
     <button type="button" role="tab" data-t="ratings" aria-selected="true">Ratings</button>
     <button type="button" role="tab" data-t="week" aria-selected="false">This week</button>
+    <button type="button" role="tab" data-t="matchup" aria-selected="false">Matchup</button>
     <button type="button" role="tab" data-t="projections" aria-selected="false">Projections</button>
     <button type="button" role="tab" data-t="resume" aria-selected="false">Resume</button>
     <button type="button" role="tab" data-t="players" aria-selected="false">Players</button>
@@ -238,6 +239,19 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
         <tbody data-draw="spreads-body"></tbody>
       </table>
     </div>
+  </section>
+
+  <section class="card" id="matchup-card" data-tab="matchup" hidden>
+    <h2>Matchup: any two teams</h2>
+    <p class="note">Pick two FBS teams for a predicted final score from today's ratings. It uses the same math as the This week tab and the weekly picks. <b>Spread</b> = the difference in power ratings plus home field (about 2.8 points; none at a neutral site). <b>Total</b> = the model's validated totals formula, built from both offenses' opponent-adjusted EPA; it sits close to the league average on purpose, because that is what held up in testing. <b>Score</b> = the total split by the spread. <b>Win chance</b> accounts for how sure we are about each team's rating as well as normal game-to-game swings.</p>
+    <div class="controls">
+      <label class="chk">Away <select class="mu-away" aria-label="Away team"></select></label>
+      <label class="chk">Home <select class="mu-home" aria-label="Home team"></select></label>
+      <label class="chk"><input type="checkbox" class="mu-neutral"> Neutral site</label>
+      <button type="button" class="mu-swap">Swap</button>
+    </div>
+    <div class="tiles" data-draw="mu-out" data-source="matchup_teams"></div>
+    <p class="note" data-draw="mu-note"></p>
   </section>
 
   <section class="card" id="proj-card" data-tab="projections" hidden>
@@ -1262,6 +1276,53 @@ dash.draw('bt-chart', (box) => {
     .on('mouseleave', () => { tip.hidden = true; });
 });
 </script>
+
+<script>
+// Matchup tool: spread = rating gap + hfa (0 neutral); p = Phi(mu / (c*sqrt(var_h+var_a+sm^2))); total = tot_coef*(off_h+off_a)+tot_int
+(() => {
+  const phi = (x) => { const t = 1 / (1 + 0.2316419 * Math.abs(x)), d = 0.3989423 * Math.exp(-x * x / 2); const p = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return x > 0 ? 1 - p : p; };
+  const sel = (c) => document.querySelector('.cf .' + c);
+  let filled = false;
+  const fill = (rows) => {
+    if (filled) return; const a = sel('mu-away'), h = sel('mu-home'); if (!a || !h) return;
+    const opts = rows.map((r) => r.team).sort().map((t) => `<option>${t}</option>`).join('');
+    a.innerHTML = opts; h.innerHTML = opts; const has = (t) => rows.some((r) => r.team === t);
+    a.value = has('Georgia Tech') ? 'Georgia Tech' : rows[0].team; h.value = has('Georgia') ? 'Georgia' : rows[1].team; filled = true;
+  };
+  const calc = () => {
+    const s = dash.data('matchup_teams'); if (s.status !== 'ok') return null; fill(s.data);
+    const n = CF.num, A = s.data.find((r) => r.team === sel('mu-away').value), H = s.data.find((r) => r.team === sel('mu-home').value);
+    if (!A || !H) return null; const neu = sel('mu-neutral').checked;
+    const mu = n(H.rating) - n(A.rating) + (neu ? 0 : n(H.hfa));
+    const p = phi(mu / (n(H.c) * Math.sqrt(n(H.rating_var) + n(A.rating_var) + n(H.sm) ** 2)));
+    const tot = n(H.tot_coef) * (n(H.off_epa) + n(A.off_epa)) + n(H.tot_int);
+    return { A, H, neu, mu, p, tot, hs: tot / 2 + mu / 2, as: tot / 2 - mu / 2 };
+  };
+  const tile = (lab, big, sub) => { const d = document.createElement('div'); d.className = 'tile'; d.innerHTML = '<div class="label"></div><div class="big"></div><div class="sub"></div>'; d.children[0].textContent = lab; d.children[1].textContent = big; d.children[2].textContent = sub; return d; };
+  dash.draw('mu-out', (el) => {
+    const s = dash.data('matchup_teams'); if (s.status === 'error') { el.textContent = 'Failed to load'; return; }
+    const m = calc(); if (!m) { el.replaceChildren(); return; }
+    if (m.A.team === m.H.team) { el.replaceChildren(tile('Pick two different teams', '—', '')); return; }
+    const fav = m.mu >= 0 ? m.H.team : m.A.team, pf = m.mu >= 0 ? m.p : 1 - m.p, r0 = (x) => Math.round(x);
+    let hs = r0(m.hs), as = r0(m.as); if (hs === as) { if (m.mu >= 0) hs += 1; else as += 1; }
+    const pct = pf > 0.99 ? '>99%' : d3.format('.0%')(pf);
+    el.replaceChildren(
+      tile('Predicted score', `${m.A.team} ${as}, ${m.H.team} ${hs}`, m.neu ? 'Neutral site' : `at ${m.H.team}`),
+      tile('Spread', Math.abs(m.mu) < 0.05 ? 'Pick\u2019em' : `${fav} \u2212${Math.abs(m.mu).toFixed(1)}`, 'Model line, before rounding the score'),
+      tile('Total (O/U)', m.tot.toFixed(1), 'Combined points'),
+      tile('Win chance', `${fav} ${pct}`, `${m.mu >= 0 ? m.A.team : m.H.team} ${pf > 0.99 ? '<1%' : d3.format('.0%')(1 - pf)}`));
+  });
+  dash.draw('mu-note', (el) => {
+    const m = calc(); if (!m || m.A.team === m.H.team) { el.textContent = ''; return; }
+    const f = (r) => `${r.team}: rating ${CF.sgn1(CF.num(r.rating))}, offense EPA/play ${CF.num(r.off_epa).toFixed(3)}`;
+    el.textContent = `${f(m.A)} · ${f(m.H)}. Ratings as of the latest refresh; the 80% range on a single game's margin is about \u00b1${(1.28 * CF.num(m.H.c) * Math.sqrt(CF.num(m.H.rating_var) + CF.num(m.A.rating_var) + CF.num(m.H.sm) ** 2)).toFixed(0)} points.`;
+  });
+  const redraw = () => { dash.draw('mu-out'); dash.draw('mu-note'); };
+  ['mu-away', 'mu-home', 'mu-neutral'].forEach((c) => sel(c)?.addEventListener('change', redraw));
+  sel('mu-swap')?.addEventListener('click', () => { const a = sel('mu-away'), h = sel('mu-home'), t = a.value; a.value = h.value; h.value = t; redraw(); });
+})();
+</script>
+
 
 </main>
 <footer class="site-foot"><div class="in">Projections, not betting advice. Ratings, win probabilities and resume rankings are Pace &amp; Pate Analytics' own model, built from CollegeFootballData.com play-by-play and results. Kalshi prices are public market data (read-only); Vegas-implied numbers come from published betting lines.</div></footer>
