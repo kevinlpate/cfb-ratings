@@ -1,7 +1,7 @@
-team,coach,previous,recorded,signal,go_rate,n_go,agg_z,ovt_z,composite,proj_wins12,note
-Florida State,Glenn Schumann,Georgia defensive coordinator,2026-12-01,none,,0,0.0,0.0,0.0,0.0,no FBS head-coaching or play-calling record: graded as average
-NC State,Philip Rivers,high school head coach (St. Michael Catholic),2026-12-01,none,,0,0.0,0.0,0.0,0.0,no FBS head-coaching or play-calling record: graded as average
-Baylor,Jeff Traylor,UTSA head coach,2026-12-01,solid,0.55,101,1.16,1.05,1.11,0.89,FBS head-coaching record graded
-Akron,Tim Tyrrell,high school head coach (Archbishop Hoban),2026-12-01,none,,0,0.0,0.0,0.0,0.0,no FBS head-coaching or play-calling record: graded as average
-Northern Illinois,Pete Rossomando,Lamar head coach (FCS),2026-12-01,none,,0,0.0,0.0,0.0,0.0,no FBS head-coaching or play-calling record: graded as average
-California,Ron Rivera,Cal general manager; former NFL head coach,2026-12-01,none,,0,0.0,0.0,0.0,0.0,no FBS head-coaching or play-calling record: graded as average
+team,coach,previous,recorded,signal,go_rate,n_go,agg_z,ovt_z,composite,proj_wins12,grade_conf,p_beat,note
+Florida State,Glenn Schumann,Georgia defensive coordinator,2026-12-01,none,,0,0.0,0.0,0.0,0.0,0.0,0.5,no FBS head-coaching or play-calling record: graded as average
+NC State,Philip Rivers,high school head coach (St. Michael Catholic),2026-12-01,none,,0,0.0,0.0,0.0,0.0,0.0,0.5,no FBS head-coaching or play-calling record: graded as average
+Baylor,Jeff Traylor,UTSA head coach,2026-12-01,solid,0.55,101,1.16,1.05,1.11,0.89,0.78,0.68,FBS head-coaching record graded
+Akron,Tim Tyrrell,high school head coach (Archbishop Hoban),2026-12-01,none,,0,0.0,0.0,0.0,0.0,0.0,0.5,no FBS head-coaching or play-calling record: graded as average
+Northern Illinois,Pete Rossomando,Lamar head coach (FCS),2026-12-01,none,,0,0.0,0.0,0.0,0.0,0.0,0.5,no FBS head-coaching or play-calling record: graded as average
+California,Ron Rivera,Cal general manager; former NFL head coach,2026-12-01,none,,0,0.0,0.0,0.0,0.0,0.0,0.5,no FBS head-coaching or play-calling record: graded as average

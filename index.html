@@ -467,7 +467,7 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
 
   <section class="card" id="search-card" data-tab="coaches" hidden>
     <h2>Coaching search board</h2>
-    <p class="note">Pick a school and see the head-coach candidates our numbers like, ranked on the only two coach measures that predicted how a coach did at a <b>new</b> school (2015–2026): <b>4th-down aggression</b> (how often his teams went for it when going was clearly the right call, from our Game Management Score) and <b>offense vs talent</b> (his offenses' EPA per play above what their recruiting talent predicted). <b>Composite</b> = the two combined; a coach with no record on a piece counts as average there. <b>Projected wins</b> = wins per 12 games above what the school's talent and recent history would produce with an average coach, from how the composite has predicted new hires (about half a win per point of composite; the composite is modest: it separated new hires by roughly one win between its top and bottom halves). <b>Realistic</b> = sitting head coaches at schools with less roster talent, coaches who are available, coaches not in an FBS head or coordinator job, and coordinators. Signal: <b>solid</b> = 30+ graded 4th-down chances and 3+ seasons; <b>thin</b> = some record; first-time head coaches from coordinator jobs are graded on offense only, and defensive coordinators, NFL and high school coaches have no graded record.</p>
+    <p class="note">Pick a school and see the head-coach candidates our numbers like, ranked on the only two coach measures that predicted how a coach did at a <b>new</b> school (2015–2026): <b>4th-down aggression</b> (how often his teams went for it when going was clearly the right call, from our Game Management Score) and <b>offense vs talent</b> (his offenses' EPA per play above what their recruiting talent predicted). <b>Composite</b> = the two combined; a coach with no record on a piece counts as average there. <b>Projected wins</b> = wins per 12 games above what the school's talent and recent history would produce with an average coach, from how the composite has predicted new hires (about half a win per point of composite; the composite is modest: it separated new hires by roughly one win between its top and bottom halves). <b>Realistic</b> = sitting head coaches at schools with less roster talent, coaches who are available, coaches not in an FBS head or coordinator job, and coordinators. First-time head coaches from coordinator jobs are graded on offense only; defensive coordinators, NFL and high school coaches have no graded record. <b>Projected wins (80% range)</b> = how unsure we are about the coach himself: a coach with a long, steady record gets a narrow range, a newer one a wide one. <b>Grade confidence</b> = how much of his grade comes from his own record rather than an assumption of average (about 75–85% for long-time head coaches, 30–50% for a couple of seasons, about 20% with no record). <b>Chance to beat expectation</b> = the chance his first three seasons at the new school beat what its talent and history predicted, including everything a coach can't control (injuries, close games, schedule), so even the best candidates rarely top 80%. <b>Recruiting vs school</b> = how his past classes compared with what those schools usually signed; shown but not scored, because so far it hasn't followed coaches to new schools.</p>
     <div class="controls">
       <label class="chk">School <select class="sb-school" aria-label="School"></select></label>
       <label class="chk"><input type="checkbox" class="sb-real" checked> Realistic only</label>
@@ -476,7 +476,7 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
     <p class="note" data-draw="sb-summary"></p>
     <div class="scroll">
       <table id="search-table">
-        <thead><tr><th>#</th><th class="l">Coach</th><th class="l">Now</th><th>Go rate when right</th><th class="hide-narrow">Aggression</th><th class="hide-narrow">Offense vs talent</th><th>Composite</th><th>Projected wins</th><th class="hide-narrow">Signal</th></tr></thead>
+        <thead><tr><th>#</th><th class="l">Coach</th><th class="l">Now</th><th class="hide-narrow">Go rate when right</th><th class="hide-narrow">Aggression</th><th class="hide-narrow">Offense vs talent</th><th>Composite</th><th>Projected wins (80% range)</th><th>Grade confidence</th><th>Chance to beat expectation</th><th class="hide-narrow">Recruiting vs school (not scored)</th></tr></thead>
         <tbody data-draw="sb-body" data-source="coach_candidates school_targets"></tbody>
       </table>
     </div>
@@ -487,7 +487,7 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
     <p class="note">Recorded December 1, 2026, before any of them coaches a game, so we can score these grades after the 2027 season. Same composite as the search board. Most of this year's hires have no FBS head-coaching or play-calling record to grade (high school, NFL, FCS and defensive-coordinator backgrounds), which is itself the story: those hires are bets the numbers can't price.</p>
     <div class="scroll">
       <table id="hires-table">
-        <thead><tr><th class="l">School</th><th class="l">Hire</th><th class="l hide-narrow">Previous job</th><th>Go rate when right</th><th>Composite</th><th>Projected wins</th><th class="l">Grade basis</th></tr></thead>
+        <thead><tr><th class="l">School</th><th class="l">Hire</th><th class="l hide-narrow">Previous job</th><th>Go rate when right</th><th>Composite</th><th>Projected wins</th><th>Grade confidence</th><th>Chance to beat expectation</th><th class="l hide-narrow">Grade basis</th></tr></thead>
         <tbody data-draw="hires-body" data-source="hires_2027"></tbody>
       </table>
     </div>
@@ -1130,7 +1130,7 @@ document.querySelectorAll('.cf .cs-season').forEach((el) => el.addEventListener(
 
 dash.draw('sb-body', (tbody) => {
   const c = dash.data('coach_candidates'), st = dash.data('school_targets');
-  if (c.status === 'error' || st.status === 'error') return CF.failRow(tbody, 9);
+  if (c.status === 'error' || st.status === 'error') return CF.failRow(tbody, 11);
   if (c.status !== 'ok' || st.status !== 'ok') return tbody.replaceChildren();
   const n = CF.num, sel = document.querySelector('.cf .sb-school');
   if (sel && !sel.options.length) {
@@ -1149,9 +1149,11 @@ dash.draw('sb-body', (tbody) => {
     const { tr, cell } = CF.makeRow(null);
     cell(i + 1); cell(r.coach, 'l team');
     cell(r.now_role === 'HC' || r.now_role === 'OC' ? `${r.now_role}, ${r.now_team}` : (r.now_team ? `${r.now_role} (${r.now_team})` : r.now_role), 'l');
-    cell(Number.isNaN(n(r.go_rate)) ? '—' : d3.format('.0%')(n(r.go_rate)));
+    cell(Number.isNaN(n(r.go_rate)) ? '—' : d3.format('.0%')(n(r.go_rate)), 'hide-narrow');
     cell(sg2(n(r.agg_z), 2), 'hide-narrow'); cell(sg2(n(r.ovt_z), 2), 'hide-narrow');
-    cell(sg2(n(r.composite), 2), 'big'); cell(sg2(n(r.proj_wins12), 1)); cell(r.signal, 'hide-narrow');
+    cell(sg2(n(r.composite), 2), 'big'); cell(`${sg2(n(r.proj_wins12), 1)} (${sg2(n(r.lo80), 1)} to ${sg2(n(r.hi80), 1)})`);
+    cell(d3.format('.0%')(n(r.grade_conf))); cell(d3.format('.0%')(n(r.p_beat)), 'big');
+    cell(Number.isNaN(n(r.recruit_vs_school)) ? '—' : sg2(n(r.recruit_vs_school), 2), 'hide-narrow');
     return tr;
   }));
 });
@@ -1164,14 +1166,14 @@ dash.draw('sb-summary', (el) => {
 document.querySelectorAll('.cf .sb-school, .cf .sb-real, .cf .sb-solid').forEach((el) => el.addEventListener('change', () => { dash.draw('sb-body'); dash.draw('sb-summary'); }));
 dash.draw('hires-body', (tbody) => {
   const s = dash.data('hires_2027');
-  if (s.status === 'error') return CF.failRow(tbody, 7);
+  if (s.status === 'error') return CF.failRow(tbody, 9);
   if (s.status !== 'ok') return tbody.replaceChildren();
   const n = CF.num;
   tbody.replaceChildren(...s.data.slice().sort((a, b) => n(b.composite) - n(a.composite)).map((r) => {
     const { tr, cell } = CF.makeRow(null);
     cell(r.team, 'l team'); cell(r.coach, 'l'); cell(r.previous, 'l hide-narrow');
     cell(Number.isNaN(n(r.go_rate)) ? '—' : d3.format('.0%')(n(r.go_rate)));
-    cell(sg2(n(r.composite), 2), 'big'); cell(sg2(n(r.proj_wins12), 1)); cell(r.note, 'l');
+    cell(sg2(n(r.composite), 2), 'big'); cell(sg2(n(r.proj_wins12), 1)); cell(d3.format('.0%')(n(r.grade_conf))); cell(d3.format('.0%')(n(r.p_beat)), 'big'); cell(r.note, 'l hide-narrow');
     return tr;
   }));
 });
