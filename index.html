@@ -92,6 +92,10 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
 .cf .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; vertical-align: middle; }
 .cf [data-dash-source-state=empty] { color: transparent; }
 .cf [data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
+.cf .grade { display: inline-block; min-width: 2.1em; text-align: center; font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); padding: 1px 6px; border: 1.5px solid var(--cds-chart-muted); border-radius: var(--cds-radius); vertical-align: middle; }
+.cf .tp-defs { margin-top: var(--cds-gap-md); } .cf .tp-defs summary { cursor: pointer; color: var(--color-fg); } .cf .tp-defs p { margin: var(--cds-gap-sm) 0 0; }
+.cf .lolli { min-height: 360px; }
+.cf .tp-range[hidden] { display: none; }
 .cf .fail { display: flex; align-items: center; justify-content: center; gap: var(--cds-gap-xs); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); min-height: 4rem; }
 .cf .fail::before { content: ""; width: .375rem; height: .375rem; border-radius: 50%; background: var(--color-bad); }
 </style>
@@ -406,35 +410,68 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
     <div class="pf-head">
       <div>
         <h2>Team profile</h2>
-        <p class="note">Opponent-adjusted efficiency this season. Percentiles compare with every rated FBS team; higher is better for both offense and defense.</p>
+        <p class="note"><span data-draw="tp-view">—</span> Letter grades and percentiles compare with every FBS team over the same games; higher is better on both sides of the ball. Garbage time is left out, as in the model.</p>
+        <p class="note tp-past-note" hidden>Past seasons: net rating and rank are the model's end-of-season numbers; everything else is from that season's FBS-vs-FBS games.</p>
       </div>
-      <select data-draw="team-select" data-source="teams" aria-label="Team"></select>
+      <div class="controls" style="margin: 0">
+        <select class="dash-select" data-draw="team-select" data-source="team_history" aria-label="Team"></select>
+        <select class="dash-select" data-draw="tp-season" aria-label="Season"></select>
+      </div>
+    </div>
+    <div class="controls tp-range" hidden>
+      <span class="chk">From</span>
+      <select class="dash-select" data-draw="tp-rf-s" aria-label="From season"></select>
+      <select class="dash-select" data-draw="tp-rf-w" aria-label="From week"></select>
+      <span class="chk">to</span>
+      <select class="dash-select" data-draw="tp-rt-s" aria-label="To season"></select>
+      <select class="dash-select" data-draw="tp-rt-w" aria-label="To week"></select>
     </div>
     <div class="tiles">
-      <div class="tile"><div class="label">Rank · net rating</div><div class="big">No. <span data-draw="tp-rank" data-source="teams" data-field="rank">—</span></div><div class="sub"><span data-draw="tp-net" data-source="teams" data-field="net_pts">—</span> pts vs an average FBS team · <span data-draw="tp-conf" data-source="teams" data-field="conf">—</span></div></div>
-      <div class="tile"><div class="label">Offense (EPA per play)</div><div class="big" data-draw="tp-off" data-source="teams" data-field="off_epa_total">—</div><div class="sub"><span data-draw="tp-off-p" data-source="teams" data-field="off_epa_total_pct">—</span>th percentile</div></div>
-      <div class="tile"><div class="label">Defense (EPA per play allowed)</div><div class="big" data-draw="tp-def" data-source="teams" data-field="def_epa_total">—</div><div class="sub"><span data-draw="tp-def-p" data-source="teams" data-field="def_epa_total_pct">—</span>th percentile</div></div>
+      <div class="tile"><div class="label">Net rating · rank</div><div class="big"><span class="grade" data-draw="tp-g-net">—</span> <span data-draw="tp-net">—</span></div><div class="sub" data-draw="tp-net-sub">—</div></div>
+      <div class="tile"><div class="label">Offense (EPA per play, opponent-adjusted)</div><div class="big"><span class="grade" data-draw="tp-g-off">—</span> <span data-draw="tp-off">—</span></div><div class="sub" data-draw="tp-off-sub">—</div></div>
+      <div class="tile"><div class="label">Defense (EPA per play allowed, opponent-adjusted)</div><div class="big"><span class="grade" data-draw="tp-g-def">—</span> <span data-draw="tp-def">—</span></div><div class="sub" data-draw="tp-def-sub">—</div></div>
+      <div class="tile"><div class="label">Tempo (plays per game)</div><div class="big" data-draw="tp-tempo">—</div><div class="sub" data-draw="tp-tempo-sub">—</div></div>
     </div>
-    <h3 class="note" style="margin-top: var(--cds-gap-md)">Percentile by phase</h3>
-    <div class="chartbox" data-draw="tp-chart" data-source="teams"></div>
+    <div class="two" style="margin-top: var(--cds-gap-md)">
+      <div><h3 class="note">Offense</h3><div class="chartbox lolli" data-draw="tp-ochart" data-source="team_stats"></div></div>
+      <div><h3 class="note">Defense</h3><div class="chartbox lolli" data-draw="tp-dchart" data-source="team_stats"></div></div>
+    </div>
+    <details class="note tp-defs">
+      <summary>What each row means</summary>
+      <p><b>The five factors</b> (Bill Connelly's): efficiency, explosiveness, finishing drives, field position and turnovers. <b>Success rate</b> = plays that gain 50% of the yards needed on 1st down, 70% on 2nd, all of them on 3rd or 4th (touchdowns count). <b>Explosive plays</b> = plays of 20+ yards. <b>Points per trip inside the 40</b> = points on drives that reached the opponent's 40 (touchdown 7, field goal 3). <b>Starting field position</b> = average start of a drive, in yards from the team's own goal line. <b>Turnovers</b> = interceptions plus fumbles lost.</p>
+      <p><b>Pass / rush EPA</b> = expected points added per dropback (sacks included) and per designed run, not adjusted for opponents. <b>Sack rate</b> = sacks per dropback. <b>Stuff rate</b> = runs stopped at or behind the line. <b>Scoring vs opponents' usual</b> = points per drive compared with what each opponent allowed (offense) or scored (defense) per drive in its other games that season: +20% means 20% more than those defenses usually give up. <b>Early-down pass rate</b> is style, not quality, so it has no grade. Defense rows are what opponents did against this defense; its grades are higher when opponents did worse.</p>
+      <p>Grades: A+ = 97th percentile and up, A 92nd, A− 87th, B+ 80th, B 70th, B− 62nd, C+ 54th, C 42nd, C− 34th, D+ 25th, D 15th, D− 8th, F below. Custom weeks: offense and defense are EPA per play adjusted for each opponent's season average and percentiles compare with FBS teams that played 3+ FBS games in the same weeks.</p>
+    </details>
+  </section>
+
+  <section class="card" id="team-history" data-tab="teams" hidden>
+    <h2>Rating by season</h2>
+    <p class="note">The model's end-of-season power rating each year (this season: today's), in points vs an average FBS team. Dashed lines mark a new head coach. Click a season to load it above. No 2020 season (COVID schedules).</p>
+    <div class="chartbox" data-draw="th-chart" data-source="team_history" style="min-height: 240px"></div>
+    <div class="scroll" style="max-height: 360px">
+      <table id="th-table" data-source="team_history" data-row-key="season">
+        <thead><tr><th class="l" data-field="season">Season</th><th class="l" data-field="hc">Head coach</th><th data-field="wins">Record</th><th data-field="rating">Rating</th><th data-field="rank">Rank</th></tr></thead>
+        <tbody data-draw="th-body"></tbody>
+      </table>
+    </div>
   </section>
 
   <section class="card" id="team-sched" data-tab="teams" hidden>
     <h2>Schedule</h2>
     <p class="note" data-draw="ts-coach" data-source="coaches teams"></p>
-    <p class="note"><span data-draw="ts-summary" data-source="team_games teams">—</span> Win chance for a finished game is what the model said before kickoff (using only earlier games); for an upcoming game it is today's number. Opponent ranks are current power-rating ranks.</p>
+    <p class="note"><span data-draw="ts-summary">—</span> Win chance and expected margin for a finished game are what the model said before kickoff, using only earlier games; for an upcoming game they are today's numbers. Opponent ranks are that season's final power ranks (this season: today's).</p>
     <div class="scroll">
       <table id="team-sched-table">
-        <thead><tr><th>Wk</th><th class="l">Date</th><th class="l">Opponent</th><th class="l">Result</th><th>Win chance</th><th>Expected margin</th></tr></thead>
-        <tbody data-draw="ts-body" data-source="team_games teams"></tbody>
+        <thead><tr><th>Wk</th><th class="l">Date</th><th class="l">Opponent</th><th class="l">Result</th><th>Win chance</th><th>Expected margin</th><th>Actual margin</th><th class="hide-narrow">vs expected</th></tr></thead>
+        <tbody data-draw="ts-body" data-source="team_games"></tbody>
       </table>
     </div>
   </section>
 
-  <section class="card" id="team-players" data-tab="teams" hidden>
+  <section class="card tp-cur-only" id="team-players" data-tab="teams" hidden>
     <h2>Players</h2>
-    <p class="note">Offensive skill players with enough snaps to rate, from the Players tab. Value = points per game a player adds over a typical backup at his position (quarterbacks and running backs; receivers are descriptive, from the plays where they were targeted). National rank is among all FBS players at the position. No defensive player data yet.</p>
-    <div data-draw="tpl-body" data-source="players teams"></div>
+    <p class="note">This season's offensive skill players with enough snaps to rate, from the Players tab. Value = points per game a player adds over a typical backup at his position (quarterbacks and running backs; receivers are descriptive, from the plays where they were targeted). National rank is among all FBS players at the position. Last season = his 2025 team on CFBD rosters: "returning", "from" another school, or "new" (freshman, from FCS or not on a 2025 FBS roster). No defensive player data yet.</p>
+    <div data-draw="tpl-body" data-source="players player_prev"></div>
   </section>
 
   <section class="card" id="coaches-card" data-tab="coaches" hidden>
@@ -960,85 +997,299 @@ document.querySelectorAll('.cf .pl-sort, .cf .pl-dir').forEach((el) => el.addEve
 plSortOpts();
 document.querySelectorAll('.cf .q-players').forEach((el) => el.addEventListener('input', () => dash.draw('players-body')));
 
-// team profile
-const pickedTeam = (rows) => { const t = dash.params().team; return rows.find((r) => r.team === t) || rows[0]; };
+// team page (2026-12-03, Kevin: football version of his CBB team page). Team-game stat sums from bayesian/build_team_pages.py.
+const TP = (() => {
+  const n = CF.num;
+  const CUT = [[97, 'A+'], [92, 'A'], [87, 'A-'], [80, 'B+'], [70, 'B'], [62, 'B-'], [54, 'C+'], [42, 'C'], [34, 'C-'], [25, 'D+'], [15, 'D'], [8, 'D-']];
+  const grade = (p) => { if (Number.isNaN(p) || p == null) return '—'; for (const [c, g] of CUT) if (p >= c) return g; return 'F'; };
+  const GCOL = { A: 'var(--color-ok)', B: 'var(--color-ok)', C: 'var(--color-fg-muted)', D: 'var(--color-warn)', F: 'var(--color-bad)' };
+  const gcol = (g) => GCOL[g[0]] || 'var(--cds-chart-muted)';
+  const ord = (p) => { if (Number.isNaN(p)) return '—'; const k = Math.round(p), m = k % 100; const s = (m >= 11 && m <= 13) ? 'th' : ({ 1: 'st', 2: 'nd', 3: 'rd' }[k % 10] || 'th'); return k + s + ' percentile'; };
+  const wk = (r) => (r.season_type === 'postseason' ? 30 : n(r.week));
+  const key = (s, w) => s * 100 + w;
+  const SEASONS = () => { const h = CF.rowsOf('team_history'); return h ? [...new Set(h.map((r) => n(r.season)))].sort((a, b) => b - a) : []; };
+  const CUR = () => { const s = SEASONS(); return s.length ? s[0] : 2026; };
+  const mode = () => { const v = dash.params().ts; return v == null || v === '' || v === 'cur' ? 'cur' : v === 'range' ? 'range' : Number(v); };
+  const rng = () => { const p = dash.params(), c = CUR(); return [n(p.rf) || key(c, 1), n(p.rt) || key(c, 30)]; };
+  const pct = (v, d = 0) => (Number.isNaN(v) ? '—' : d3.format('.' + d + 'f')(100 * v) + '%');
+  const sgn = (v, d = 2) => (Number.isNaN(v) || !Number.isFinite(v) ? '—' : (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(d));
+  // rows in the selected view: {rows, status}
+  function view() {
+    const m = mode(), c = CUR(), out = [];
+    const need = m === 'cur' ? [c] : m === 'range' ? (() => { const [a, b] = rng(); const s = []; for (let x = Math.floor(a / 100); x <= Math.floor(b / 100); x++) s.push(x); return s; })() : [m];
+    let status = 'ok';
+    if (need.includes(c)) { const s = dash.data('team_stats'); if (s.status !== 'ok') status = s.status === 'error' ? 'error' : 'loading'; else out.push(...s.data); }
+    if (need.some((x) => x < c)) { const s = dash.data('team_stats_hist'); if (s.status !== 'ok') status = s.status === 'error' ? 'error' : 'loading'; else out.push(...s.data.filter((r) => need.includes(n(r.season)))); }
+    if (m === 'range') { const [a, b] = rng(); return { rows: out.filter((r) => { const k = key(n(r.season), wk(r)); return k >= a && k <= b; }), status }; }
+    return { rows: out, status };
+  }
+  const SUMS = ['plays', 'epa', 'epa_adj', 'pass_plays', 'pass_epa', 'rush_plays', 'rush_epa', 'succ', 'expl', 'third', 'third_conv', 'sacks', 'stuffs', 'ed', 'ed_pass', 'to', 'drives', 'dpts', 'xpts', 'start_ytg', 'trips', 'trip_pts'];
+  function totals(rows) {
+    const T = new Map();
+    for (const r of rows) {
+      if (String(r.opp_fbs) !== 'True' || r.o_plays === '' || r.o_plays == null) continue;
+      let t = T.get(r.team); if (!t) { t = { team: r.team, g: 0, w: 0 }; T.set(r.team, t); }
+      t.g++; if (n(r.pts) > n(r.opp_pts)) t.w++;
+      for (const p of ['o_', 'd_']) for (const k of SUMS) { const v = n(r[p + k]); if (!Number.isNaN(v)) t[p + k] = (t[p + k] || 0) + v; }
+    }
+    const M = [];
+    for (const t of T.values()) {
+      const x = { team: t.team, g: t.g, w: t.w };
+      for (const [p, s] of [['o_', 'o'], ['d_', 'd']]) {
+        const v = (k) => t[p + k] || 0;
+        x[s + '_succ'] = v('succ') / v('plays'); x[s + '_expl'] = v('expl') / v('plays'); x[s + '_ptrip'] = v('trip_pts') / v('trips');
+        x[s + '_fp'] = 100 - v('start_ytg') / v('drives'); x[s + '_to'] = v('to') / t.g; x[s + '_pass'] = v('pass_epa') / v('pass_plays');
+        x[s + '_rush'] = v('rush_epa') / v('rush_plays'); x[s + '_third'] = v('third_conv') / v('third'); x[s + '_sack'] = v('sacks') / v('pass_plays');
+        x[s + '_stuff'] = v('stuffs') / v('rush_plays'); x[s + '_eff'] = v('dpts') / v('xpts') - 1; x[s + '_edp'] = v('ed_pass') / v('ed');
+        x[s + '_adj'] = v('epa_adj') / v('plays'); x[s + '_ppd'] = v('dpts') / v('drives');
+      }
+      x.tempo = (t.o_plays || 0) / t.g; x.net = x.o_adj - x.d_adj;
+      M.push(x);
+    }
+    return M;
+  }
+  let memo = { k: null, v: null };
+  function data() {          // {status, all, pool, me}
+    const v = view(); const team = teamName();
+    const k = [mode(), rng().join('-'), v.status, v.rows.length].join('|');
+    if (memo.k !== k) { const all = v.status === 'ok' ? totals(v.rows) : []; memo = { k, v: { status: v.status, all } }; }
+    const all = memo.v.all; const minG = mode() === 'range' ? Math.min(3, d3.max(all, (x) => x.g) || 1) : 1;
+    const pool = all.filter((x) => x.g >= minG);
+    return { status: memo.v.status, all, pool, me: all.find((x) => x.team === team) || null };
+  }
+  function pctOf(pool, k, v, low) {
+    const xs = pool.map((x) => x[k]).filter(Number.isFinite); if (!Number.isFinite(v) || !xs.length) return NaN;
+    const below = xs.filter((x) => x < v).length, eq = xs.filter((x) => x === v).length;
+    const p = 100 * (below + (eq + 1) / 2) / xs.length; return Math.round(low ? 100 - p : p);
+  }
+  // [label, key, format, lowIsGood (null = style, no grade)]
+  const f2 = (v) => sgn(v, 2), fp = (v) => (Number.isFinite(v) ? 'own ' + v.toFixed(1) : '—'), f1p = (v) => pct(v, 1), fe = (v) => (Number.isFinite(v) ? (v >= 0 ? '+' : '−') + Math.round(100 * Math.abs(v)) + '%' : '—');
+  const OFF = [['Success rate', 'o_succ', f1p, false], ['Explosive plays (20+ yds)', 'o_expl', f1p, false], ['Points per trip inside the 40', 'o_ptrip', (v) => (Number.isFinite(v) ? v.toFixed(2) : '—'), false],
+    ['Starting field position', 'o_fp', fp, false], ['Turnovers per game', 'o_to', (v) => (Number.isFinite(v) ? v.toFixed(1) : '—'), true],
+    ['Pass EPA per dropback', 'o_pass', f2, false], ['Rush EPA per carry', 'o_rush', f2, false], ['3rd-down conversions', 'o_third', f1p, false],
+    ['Sack rate', 'o_sack', f1p, true], ['Stuff rate', 'o_stuff', f1p, true], ["Scoring vs opponents' usual", 'o_eff', fe, false], ['Early-down pass rate (style)', 'o_edp', f1p, null]];
+  const DEF = [['Opp. success rate', 'd_succ', f1p, true], ['Opp. explosive plays', 'd_expl', f1p, true], ['Opp. points per trip inside the 40', 'd_ptrip', (v) => (Number.isFinite(v) ? v.toFixed(2) : '—'), true],
+    ['Opp. starting field position', 'd_fp', fp, true], ['Takeaways per game', 'd_to', (v) => (Number.isFinite(v) ? v.toFixed(1) : '—'), false],
+    ['Opp. pass EPA per dropback', 'd_pass', f2, true], ['Opp. rush EPA per carry', 'd_rush', f2, true], ['Opp. 3rd-down conversions', 'd_third', f1p, true],
+    ['Sack rate (defense)', 'd_sack', f1p, false], ['Stuff rate (defense)', 'd_stuff', f1p, false], ["Opp. scoring vs their usual", 'd_eff', fe, true], ['Opp. early-down pass rate (style)', 'd_edp', f1p, null]];
+  return { n, grade, gcol, ord, wk, key, SEASONS, CUR, mode, rng, pct, sgn, data, pctOf, OFF, DEF };
+})();
+const pickedTeam = (rows) => { const t = dash.params().team; return rows.find((r) => r.team === t) || rows.find((r) => r.team === 'Georgia') || rows[0]; };
+const teamName = () => { const h = CF.rowsOf('team_history'); if (!h || !h.length) return null; const t = dash.params().team; return h.some((r) => r.team === t) ? t : 'Georgia'; };
+
+dash.onData(() => {          // show / hide parts by view
+  const m = TP.mode();
+  document.querySelectorAll('.cf .tp-range').forEach((el) => { el.hidden = m !== 'range'; });
+  document.querySelectorAll('.cf .tp-past-note').forEach((el) => { el.hidden = m === 'cur'; });
+  const onTeams = (dash.params().tab || 'ratings') === 'teams';
+  document.querySelectorAll('.cf .tp-cur-only').forEach((el) => { el.hidden = !onTeams || m !== 'cur'; });
+});
+
 dash.draw('team-select', (sel) => {
-  const rows = CF.rowsOf('teams');
-  const names = rows ? rows.map((r) => r.team).sort((a, b) => a.localeCompare(b)) : [];
-  sel.replaceChildren(...names.map((n) => new Option(n, n)));
-  if (rows && rows.length) sel.value = pickedTeam(rows).team;
+  const h = CF.rowsOf('team_history');
+  const names = h ? [...new Set(h.filter((r) => TP.n(r.season) === TP.CUR()).map((r) => r.team))].sort((a, b) => a.localeCompare(b)) : [];
+  sel.replaceChildren(...names.map((x) => new Option(x, x)));
+  if (names.length) sel.value = teamName();
   sel.onchange = () => dash.setParams({ team: sel.value });
 });
-const tpOne = (name, fmt) => dash.draw(name, (el) => { const rows = CF.rowsOf('teams'); el.textContent = rows && rows.length ? fmt(pickedTeam(rows)) : '—'; });
-tpOne('tp-rank', (r) => CF.f0(CF.num(r.rank)));
-tpOne('tp-net', (r) => CF.sgn1(CF.num(r.net_pts)));
-tpOne('tp-conf', (r) => r.conf);
-tpOne('tp-off', (r) => CF.sgnE(CF.num(r.off_epa_total)));
-tpOne('tp-off-p', (r) => CF.f0(CF.num(r.off_epa_total_pct)));
-tpOne('tp-def', (r) => CF.sgnE(CF.num(r.def_epa_total)));
-tpOne('tp-def-p', (r) => CF.f0(CF.num(r.def_epa_total_pct)));
-dash.draw('tp-chart', (box) => {
+dash.draw('tp-season', (sel) => {
+  const c = TP.CUR(), ss = TP.SEASONS();
+  sel.replaceChildren(new Option(c + ' season (to date)', 'cur'), ...ss.filter((s) => s < c).map((s) => new Option(s + ' season', String(s))), new Option('Custom weeks…', 'range'));
+  const m = TP.mode(); sel.value = m === 'cur' ? 'cur' : String(m);
+  sel.onchange = () => dash.setParams({ ts: sel.value === 'cur' ? null : sel.value });
+});
+const WEEKS = [...d3.range(1, 17).map((w) => [w, 'Week ' + w]), [30, 'Bowls / playoff']];
+const rangeSel = (name, idx, part) => dash.draw(name, (sel) => {
+  const ss = TP.SEASONS(); const r = TP.rng(); const cur = r[idx];
+  if (part === 's') sel.replaceChildren(...ss.slice().reverse().map((s) => new Option(String(s), String(s))));
+  else sel.replaceChildren(...WEEKS.map(([w, l]) => new Option(l, String(w))));
+  sel.value = String(part === 's' ? Math.floor(cur / 100) : cur % 100);
+  sel.onchange = () => {
+    const r2 = TP.rng(); const s = part === 's' ? Number(sel.value) : Math.floor(r2[idx] / 100), w = part === 'w' ? Number(sel.value) : r2[idx] % 100;
+    r2[idx] = TP.key(s, w); dash.setParams({ rf: String(r2[0]), rt: String(r2[1]) });
+  };
+});
+rangeSel('tp-rf-s', 0, 's'); rangeSel('tp-rf-w', 0, 'w'); rangeSel('tp-rt-s', 1, 's'); rangeSel('tp-rt-w', 1, 'w');
+
+dash.draw('tp-view', (el) => {
+  const D = TP.data(), m = TP.mode(), t = teamName();
+  if (D.status === 'loading') { el.textContent = 'Loading…'; return; }
+  if (D.status === 'error') { el.textContent = 'Team stats failed to load.'; return; }
+  const what = m === 'cur' ? TP.CUR() + ' season to date' : m === 'range' ? 'Custom weeks' : m + ' season';
+  if (m === 'range' && TP.rng()[0] > TP.rng()[1]) { el.textContent = 'Pick a start that comes before the end.'; return; }
+  el.textContent = D.me ? `${what}: ${t}, ${D.me.g} FBS games (${D.me.w}–${D.me.g - D.me.w}), compared with ${D.pool.length} FBS teams.` : `${what}: ${t} has no FBS-vs-FBS games in this window.`;
+});
+// tiles
+function tileVals() {
+  const D = TP.data(), m = TP.mode(), t = teamName(), n = TP.n;
+  if (D.status !== 'ok') return null;
+  const me = D.me, out = { net: '—', gnet: NaN, netSub: '—', off: '—', goff: NaN, offSub: '—', def: '—', gdef: NaN, defSub: '—', tempo: '—', tempoSub: '—' };
+  if (m === 'cur' || typeof m === 'number') {
+    const h = CF.rowsOf('team_history') || []; const s = m === 'cur' ? TP.CUR() : m;
+    const hs = h.filter((r) => n(r.season) === s), r = hs.find((x) => x.team === t);
+    if (r) { out.net = 'No. ' + r.rank; out.netSub = TP.sgn(n(r.rating), 1) + ' pts vs an average FBS team (' + hs.length + ' teams)' + (m === 'cur' ? ', today' : ', end of season'); out.gnet = Math.round(100 * (1 - (n(r.rank) - 0.5) / hs.length)); }
+  } else if (me) {
+    const p = TP.pctOf(D.pool, 'net', me.net, false); out.gnet = p;
+    out.net = 'No. ' + (1 + D.pool.filter((x) => x.net > me.net).length); out.netSub = TP.sgn(me.net, 3) + ' EPA per play margin, opponent-adjusted (' + D.pool.length + ' teams)';
+  }
+  if (me) {
+    out.goff = TP.pctOf(D.pool, 'o_adj', me.o_adj, false); out.off = TP.sgn(me.o_adj, 3); out.offSub = TP.ord(out.goff);
+    out.gdef = TP.pctOf(D.pool, 'd_adj', me.d_adj, true); out.def = TP.sgn(me.d_adj, 3); out.defSub = TP.ord(out.gdef);
+    const pt = TP.pctOf(D.pool, 'tempo', me.tempo, false); out.tempo = me.tempo.toFixed(1); out.tempoSub = TP.ord(pt) + ' (faster = higher)';
+  }
+  return out;
+}
+const tpText = (name, f) => dash.draw(name, (el) => { const v = tileVals(); el.textContent = v ? f(v) : '—'; });
+tpText('tp-net', (v) => v.net); tpText('tp-net-sub', (v) => v.netSub); tpText('tp-off', (v) => v.off); tpText('tp-off-sub', (v) => v.offSub);
+tpText('tp-def', (v) => v.def); tpText('tp-def-sub', (v) => v.defSub); tpText('tp-tempo', (v) => v.tempo); tpText('tp-tempo-sub', (v) => v.tempoSub);
+const tpGrade = (name, k) => dash.draw(name, (el) => { const v = tileVals(); const g = v ? TP.grade(v[k]) : '—'; el.textContent = g; el.style.color = TP.gcol(g); el.style.borderColor = TP.gcol(g); });
+tpGrade('tp-g-net', 'gnet'); tpGrade('tp-g-off', 'goff'); tpGrade('tp-g-def', 'gdef');
+
+// lollipop charts: percentile (dot) with grade and value
+function lolli(box, list) {
   box.replaceChildren();
-  const rows = CF.rowsOf('teams');
-  if (!rows || !rows.length) return;
-  const r = pickedTeam(rows);
-  const items = [['Offense: passing', 'off_epa_pass_pct'], ['Offense: rushing', 'off_epa_rush_pct'], ['Offense: all plays', 'off_epa_total_pct'],
-                 ['Defense: passing', 'def_epa_pass_pct'], ['Defense: rushing', 'def_epa_rush_pct'], ['Defense: all plays', 'def_epa_total_pct']]
-    .map(([label, k]) => ({ label, v: CF.num(r[k]) }));
-  const W = Math.max(280, box.clientWidth), rowH = 28, H = items.length * rowH + 24;
-  const svg = d3.select(box).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`);
-  const probe = svg.append('text').attr('class', 'lab').text('Offense: all plays');
-  const left = probe.node().getComputedTextLength() + 12; probe.remove();
-  const x = d3.scaleLinear([0, 100], [left, W - 40]);
-  svg.append('g').selectAll('line').data([0, 25, 50, 75, 100]).join('line').attr('class', 'grid')
-    .attr('x1', (d) => x(d)).attr('x2', (d) => x(d)).attr('y1', 0).attr('y2', H - 20);
-  svg.append('g').selectAll('text').data([0, 50, 100]).join('text').attr('class', 'ax')
-    .attr('x', (d) => x(d)).attr('y', H - 6).attr('text-anchor', 'middle').text((d) => d);
-  const g = svg.append('g').selectAll('g').data(items).join('g').attr('transform', (d, i) => `translate(0, ${i * rowH})`);
-  g.append('text').attr('class', 'lab').attr('x', 0).attr('y', rowH / 2 + 4).text((d) => d.label);
-  g.append('rect').attr('x', x(0)).attr('y', rowH / 2 - 7).attr('height', 14).attr('rx', 3)
-    .attr('width', (d) => Math.max(0, x(Number.isNaN(d.v) ? 0 : d.v) - x(0)))
-    .style('fill', (d, i) => (i < 3 ? dash.colors[0] : dash.colors[1]));
-  g.append('text').attr('class', 'ax').attr('x', (d) => x(Number.isNaN(d.v) ? 0 : d.v) + 6).attr('y', rowH / 2 + 4).text((d) => (Number.isNaN(d.v) ? '—' : CF.f0(d.v)));
+  const D = TP.data();
+  if (D.status === 'error') { const d = document.createElement('div'); d.className = 'fail'; d.textContent = 'Failed to load team stats'; box.append(d); return; }
+  if (D.status !== 'ok' || !D.me) return;
+  const rows = list.map(([label, k, fmt, low]) => ({ label, v: D.me[k], txt: fmt(D.me[k]), p: low === null ? NaN : TP.pctOf(D.pool, k, D.me[k], low), style: low === null }));
+  const W = Math.max(280, box.clientWidth || 600), rh = 28, top = 20, R = 96;
+  const svg = d3.select(box).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${top + rows.length * rh + 4}`).attr('role', 'img').attr('aria-label', 'Percentile among FBS teams for each stat');
+  const probe = svg.append('text').attr('class', 'lab'); let L = 0; rows.forEach((r) => { probe.text(r.label); L = Math.max(L, probe.node().getComputedTextLength()); }); probe.remove();
+  L = Math.min(L + 12, W * 0.48);
+  const x = d3.scaleLinear([0, 100], [L, W - R]);
+  [0, 50, 100].forEach((t) => {
+    svg.append('line').attr('class', 'grid').attr('x1', x(t)).attr('x2', x(t)).attr('y1', top - 4).attr('y2', top + rows.length * rh).style('stroke-dasharray', t === 50 ? '3 3' : null);
+    svg.append('text').attr('class', 'ax').attr('x', x(t)).attr('y', top - 8).attr('text-anchor', 'middle').text(t);
+  });
+  const tip = d3.select(box).append('div').attr('class', 'tip').style('display', 'none');
+  rows.forEach((r, i) => {
+    const y = top + i * rh + rh / 2, g = TP.grade(r.p), col = TP.gcol(g);
+    const gr = svg.append('g');
+    gr.append('text').attr('class', 'lab').attr('x', 0).attr('y', y + 4).text(r.label);
+    if (!Number.isNaN(r.p)) {
+      gr.append('line').attr('x1', x(0)).attr('x2', x(r.p)).attr('y1', y).attr('y2', y).style('stroke', col).style('stroke-width', 2);
+      gr.append('circle').attr('cx', x(r.p)).attr('cy', y).attr('r', 6).style('fill', col);
+    } else gr.append('text').attr('class', 'ax').attr('x', x(0)).attr('y', y + 4).text('style, not graded');
+    gr.append('text').attr('class', 'lab').attr('x', W - R + 10).attr('y', y + 4).style('fill', col).style('font-weight', 600).text(r.style ? '' : g);
+    gr.append('text').attr('class', 'lab').attr('x', W).attr('y', y + 4).attr('text-anchor', 'end').text(r.txt);
+    gr.append('rect').attr('x', 0).attr('y', y - rh / 2).attr('width', W).attr('height', rh).style('fill', 'transparent')
+      .on('mousemove', (ev) => { const [mx, my] = d3.pointer(ev, box); tip.style('display', null).style('left', Math.min(mx + 12, W - 180) + 'px').style('top', (my + 12) + 'px').text(r.label + ': ' + r.txt + (r.style ? '' : ' · ' + TP.ord(r.p) + ' · ' + g)); })
+      .on('mouseleave', () => tip.style('display', 'none'));
+  });
+}
+dash.draw('tp-ochart', (box) => lolli(box, TP.OFF));
+dash.draw('tp-dchart', (box) => lolli(box, TP.DEF));
+
+// rating by season
+dash.draw('th-chart', (box) => {
+  box.replaceChildren();
+  const s = dash.data('team_history'); const t = teamName();
+  if (s.status === 'error') { const d = document.createElement('div'); d.className = 'fail'; d.textContent = 'Failed to load season history'; box.append(d); return; }
+  if (s.status !== 'ok' || !t) return;
+  const n = TP.n, rows = s.data.filter((r) => r.team === t).sort((a, b) => n(a.season) - n(b.season));
+  if (!rows.length) return;
+  const W = Math.max(280, box.clientWidth || 600), H = 230, m = { l: 40, r: 16, t: 30, b: 24 };
+  const x = d3.scalePoint(rows.map((r) => n(r.season)), [m.l, W - m.r]).padding(0.5);
+  const ys = rows.map((r) => n(r.rating)); const lo = Math.min(0, d3.min(ys)), hi = Math.max(0, d3.max(ys)), pad = (hi - lo) * 0.12 || 2;
+  const y = d3.scaleLinear([lo - pad, hi + pad], [H - m.b, m.t]).nice();
+  const svg = d3.select(box).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', t + ' power rating by season');
+  y.ticks(4).forEach((v) => {
+    svg.append('line').attr('class', 'grid').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(v)).attr('y2', y(v)).style('stroke', v === 0 ? 'var(--cds-chart-reference, var(--color-fg-muted))' : null);
+    svg.append('text').attr('class', 'ax').attr('x', m.l - 6).attr('y', y(v) + 4).attr('text-anchor', 'end').text(v > 0 ? '+' + v : v);
+  });
+  const step = x.step(), every = W < 480 ? 2 : 1;
+  rows.forEach((r, i) => { if (i % every === 0 || i === rows.length - 1) svg.append('text').attr('class', 'ax').attr('x', x(n(r.season))).attr('y', H - 6).attr('text-anchor', 'middle').text("'" + String(r.season).slice(2)); });
+  rows.forEach((r) => {
+    if (String(r.hc_change) !== 'True') return;
+    const xx = x(n(r.season)) - step / 2;
+    svg.append('line').attr('x1', xx).attr('x2', xx).attr('y1', m.t - 4).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference, var(--color-fg-muted))').style('stroke-dasharray', '4 3');
+    svg.append('text').attr('class', 'ax').attr('x', xx + 3).attr('y', m.t - 8).text(String(r.hc || '').split(' ').slice(-1)[0]);
+  });
+  svg.append('path').attr('d', d3.line().x((r) => x(n(r.season))).y((r) => y(n(r.rating)))(rows)).style('fill', 'none').style('stroke', dash.colors[0]).style('stroke-width', 2);
+  const tip = d3.select(box).append('div').attr('class', 'tip').style('display', 'none');
+  const sel = TP.mode();
+  rows.forEach((r) => {
+    const isSel = (sel === 'cur' && n(r.season) === TP.CUR()) || sel === n(r.season);
+    svg.append('circle').attr('cx', x(n(r.season))).attr('cy', y(n(r.rating))).attr('r', isSel ? 7 : 5).style('fill', isSel ? dash.colors[0] : 'var(--color-panel)').style('stroke', dash.colors[0]).style('stroke-width', 2).style('cursor', 'pointer')
+      .on('mousemove', (ev) => { const [mx, my] = d3.pointer(ev, box); tip.style('display', null).style('left', Math.min(mx + 12, W - 200) + 'px').style('top', (my + 12) + 'px').text(`${r.season}: ${TP.sgn(n(r.rating), 1)} (No. ${r.rank}), ${r.wins}–${r.losses}, ${r.hc || 'coach n/a'}`); })
+      .on('mouseleave', () => tip.style('display', 'none'))
+      .on('click', () => dash.setParams({ ts: n(r.season) === TP.CUR() ? null : String(r.season) }));
+  });
 });
-
-
-
-// team schedule + players (2026-11-09)
-const pct0 = (p) => (Number.isNaN(p) ? '—' : p > 0.99 ? '>99%' : p < 0.01 ? '<1%' : Math.round(100 * p) + '%');
-const teamName = () => { const rows = CF.rowsOf('teams'); return rows && rows.length ? pickedTeam(rows).team : null; };
-const tgRows = () => { const s = dash.data('team_games'); const t = teamName(); return s && s.status === 'ok' && t ? s.data.filter((r) => r.team === t) : null; };
-dash.draw('ts-summary', (el) => {
-  const g = tgRows(); if (!g) { el.textContent = ''; return; }
-  const n = CF.num, fin = g.filter((r) => r.status === 'final'), up = g.filter((r) => r.status !== 'final');
-  const w = fin.filter((r) => r.result === 'W').length, l = fin.filter((r) => r.result === 'L').length;
-  const ex = d3.sum(fin, (r) => n(r.win_prob)), exu = d3.sum(up, (r) => n(r.win_prob));
-  el.textContent = `${teamName()} is ${w}–${l}; the model expected ${CF.f1(ex)} wins from these games before they were played.` +
-    (up.length ? ` ${up.length} left, worth ${CF.f1(exu)} expected wins.` : '');
-});
-dash.draw('ts-body', (tbody) => {
-  const s = dash.data('team_games');
-  if (s.status === 'error') return CF.failRow(tbody, 6);
-  const g = tgRows(); if (!g) return tbody.replaceChildren();
-  const n = CF.num;
-  tbody.replaceChildren(...g.map((r) => {
-    const { tr, cell } = CF.makeRow(null);
-    cell(r.season_type === 'postseason' ? 'Post' : CF.intOr(n(r.week)));
-    cell(r.date, 'l');
-    const rk = n(r.opp_rank);
-    const opp = (r.site === 'away' ? '@ ' : r.site === 'neutral' ? 'vs ' : '') + r.opp + (r.opp_fcs === 'True' ? ' (FCS)' : Number.isNaN(rk) ? '' : ` (No. ${rk})`);
-    cell(opp, 'l team');
-    if (r.status === 'final') cell(`${r.result} ${CF.intOr(n(r.pts))}–${CF.intOr(n(r.opp_pts))}`, 'l ' + (r.result === 'W' ? 'up' : r.result === 'L' ? 'down' : ''));
-    else cell('—', 'l');
-    cell(pct0(n(r.win_prob)), r.status === 'final' ? '' : 'big');
-    const m = n(r.exp_margin); cell(Number.isNaN(m) ? '—' : CF.sgn1(m));
+dash.draw('th-body', (tbody) => {
+  const s = dash.data('team_history'); const t = teamName();
+  if (s.status === 'error') return CF.failRow(tbody, 5);
+  if (s.status !== 'ok' || !t) return tbody.replaceChildren();
+  const n = TP.n, rows = s.data.filter((r) => r.team === t).sort((a, b) => n(b.season) - n(a.season));
+  tbody.replaceChildren(...rows.map((r) => {
+    const { tr, cell } = CF.makeRow(r.season);
+    cell(r.season + (n(r.season) === TP.CUR() ? ' (to date)' : ''), 'l');
+    cell((r.hc || '—') + (String(r.hc_change) === 'True' ? ' (new)' : ''), 'l team');
+    cell(r.wins + '–' + r.losses); cell(TP.sgn(n(r.rating), 1)); cell(CF.intOr(n(r.rank)));
+    tr.style.cursor = 'pointer'; tr.addEventListener('click', () => dash.setParams({ ts: n(r.season) === TP.CUR() ? null : String(r.season) }));
     return tr;
   }));
 });
+
+// schedule (this season: team_games, with upcoming games; past seasons / custom weeks: team stats rows)
+const pct0 = (p) => (Number.isNaN(p) ? '—' : p > 0.99 ? '>99%' : p < 0.01 ? '<1%' : Math.round(100 * p) + '%');
+function schedRows() {
+  const t = teamName(), m = TP.mode(), n = TP.n; if (!t) return { status: 'loading', rows: [] };
+  if (m === 'cur') {
+    const s = dash.data('team_games'); if (s.status !== 'ok') return { status: s.status, rows: [] };
+    return { status: 'ok', rows: s.data.filter((r) => r.team === t).map((r) => ({ wk: r.season_type === 'postseason' ? 'Post' : CF.intOr(n(r.week)), date: r.date, site: r.site, opp: r.opp, fcs: r.opp_fcs === 'True', rank: n(r.opp_rank), final: r.status === 'final', pts: n(r.pts), opp_pts: n(r.opp_pts), wp: n(r.win_prob), em: n(r.exp_margin) })) };
+  }
+  const h = CF.rowsOf('team_history') || []; const rk = new Map(h.map((r) => [r.team + '|' + r.season, n(r.rank)]));
+  const s = m === 'range' ? null : m; const need = [];
+  const c = TP.CUR(); let rows = [], status = 'ok';
+  const add = (id, f) => { const d = dash.data(id); if (d.status !== 'ok') status = d.status; else rows.push(...d.data.filter(f)); };
+  if (m === 'range') { const [a, b] = TP.rng(); const inR = (r) => r.team === t && TP.key(n(r.season), TP.wk(r)) >= a && TP.key(n(r.season), TP.wk(r)) <= b; if (Math.floor(b / 100) >= c) add('team_stats', inR); if (Math.floor(a / 100) < c) add('team_stats_hist', inR); }
+  else add(s === c ? 'team_stats' : 'team_stats_hist', (r) => r.team === t && n(r.season) === s);
+  rows.sort((a, b) => (a.date || '').localeCompare(b.date || ''));
+  const fmtD = d3.utcFormat('%a %b %-d'), fmtY = d3.utcFormat('%b %-d, %Y'), pd = d3.utcParse('%Y-%m-%d');
+  return { status, rows: rows.map((r) => ({ wk: r.season_type === 'postseason' ? 'Post' : CF.intOr(n(r.week)), date: r.date ? (m === 'range' ? fmtY : fmtD)(pd(r.date)) : '', site: r.site, opp: r.opp, fcs: String(r.opp_fbs) !== 'True', rank: rk.get(r.opp + '|' + r.season), final: true, pts: n(r.pts), opp_pts: n(r.opp_pts), wp: n(r.win_prob), em: n(r.exp_margin) })) };
+}
+dash.draw('ts-coach', (el) => {
+  const s = dash.data('coaches'); const t = teamName();
+  if (TP.mode() !== 'cur' || !s || s.status !== 'ok' || !t) { el.textContent = ''; return; }
+  const r = s.data.find((x) => x.team === t); if (!r) { el.textContent = ''; return; }
+  const n = CF.num;
+  const side = (lab, name, isHc) => `${lab}: ${isHc === 'True' ? r.hc + ' (HC)' : (name || '—')}`;
+  el.textContent = `Head coach ${r.hc}: ${sg2(n(r.cewae_avg))} wins above talent per season, ${sg2(n(r.beyond_per12), 2)} wins beyond the stats per 12 games (${CF.intOr(n(r.seasons))} seasons). ` +
+    side('OC', r.oc, r.oc_is_hc) + ' · ' + side('DC', r.dc, r.dc_is_hc) + '.';
+});
+dash.draw('ts-summary', (el) => {
+  const S = schedRows(); if (S.status !== 'ok' || !S.rows.length) { el.textContent = ''; return; }
+  const fin = S.rows.filter((r) => r.final && !Number.isNaN(r.pts)), up = S.rows.filter((r) => !r.final);
+  const w = fin.filter((r) => r.pts > r.opp_pts).length, l = fin.filter((r) => r.pts < r.opp_pts).length;
+  const ex = d3.sum(fin, (r) => (Number.isNaN(r.wp) ? 0 : r.wp)), exu = d3.sum(up, (r) => (Number.isNaN(r.wp) ? 0 : r.wp));
+  const beat = d3.mean(fin.filter((r) => !Number.isNaN(r.em)), (r) => (r.pts - r.opp_pts) - r.em);
+  el.textContent = `${teamName()} went ${w}–${l}${l + w < fin.length ? '–' + (fin.length - w - l) : ''} in these games; the model expected ${CF.f1(ex)} wins before they were played` +
+    (Number.isFinite(beat) ? `, and it beat the expected margin by ${TP.sgn(beat, 1)} points a game on average.` : '.') + (up.length ? ` ${up.length} left, worth ${CF.f1(exu)} expected wins.` : '');
+});
+dash.draw('ts-body', (tbody) => {
+  const S = schedRows();
+  if (S.status === 'error') return CF.failRow(tbody, 8);
+  if (S.status !== 'ok') return tbody.replaceChildren();
+  tbody.replaceChildren(...S.rows.map((r) => {
+    const { tr, cell } = CF.makeRow(null);
+    cell(r.wk); cell(r.date, 'l');
+    cell((r.site === 'away' ? '@ ' : r.site === 'neutral' ? 'vs ' : '') + r.opp + (r.fcs ? ' (FCS)' : Number.isFinite(r.rank) ? ` (No. ${r.rank})` : ''), 'l team');
+    if (r.final && !Number.isNaN(r.pts)) { const res = r.pts > r.opp_pts ? 'W' : r.pts < r.opp_pts ? 'L' : 'T'; cell(`${res} ${CF.intOr(r.pts)}–${CF.intOr(r.opp_pts)}`, 'l ' + (res === 'W' ? 'up' : res === 'L' ? 'down' : '')); }
+    else cell('—', 'l');
+    cell(pct0(r.wp), r.final ? '' : 'big');
+    cell(Number.isNaN(r.em) ? '—' : CF.sgn1(r.em));
+    const act = r.pts - r.opp_pts; cell(r.final && !Number.isNaN(act) ? CF.sgn1(act) : '—');
+    const d = act - r.em; cell(r.final && Number.isFinite(d) ? CF.sgn1(d) : '—', 'hide-narrow ' + (r.final && Number.isFinite(d) ? (d >= 0 ? 'up' : 'down') : ''));
+    return tr;
+  }));
+});
+
 dash.draw('tpl-body', (box) => {
   const s = dash.data('players'); const t = teamName();
   if (s.status === 'error') { box.innerHTML = '<div class="fail">Failed to load player data</div>'; return; }
   if (s.status !== 'ok' || !t) { box.replaceChildren(); return; }
+  const pp = dash.data('player_prev'); const prev = new Map(pp.status === 'ok' ? pp.data.map((x) => [String(x.player_id), x.team_prev]) : []);
   const n = CF.num, dec = (v, k) => (Number.isNaN(v) ? '—' : d3.format('.' + k + 'f')(v)), pc = (v) => (Number.isNaN(v) ? '—' : Math.round(100 * v) + '%');
   const groups = [
     ['QB', 'Quarterbacks', ['Style'], (r) => [r.archetype ? r.archetype + (n(r.archetype_p) < 0.6 ? ' (lean)' : '') : '—']],
@@ -1050,12 +1301,14 @@ dash.draw('tpl-body', (box) => {
     const h = document.createElement('h3'); h.className = 'note'; h.style.marginTop = 'var(--cds-gap-md)'; h.textContent = label; parts.push(h);
     if (!rows.length) { const p = document.createElement('p'); p.className = 'note'; p.textContent = 'No qualifying players.'; parts.push(p); continue; }
     const tb = document.createElement('table');
-    tb.innerHTML = '<thead><tr><th class="l">Player</th><th class="l">Pos</th><th>Natl rank</th><th class="hide-narrow">G</th><th class="l hide-narrow">Usage</th><th>Value / game</th><th class="hide-narrow">Raw EPA / play</th><th>Adj EPA / play</th><th class="hide-narrow">Share</th>' +
+    tb.innerHTML = '<thead><tr><th class="l">Player</th><th class="l">Pos</th><th class="l">Last season</th><th>Natl rank</th><th class="hide-narrow">G</th><th class="l hide-narrow">Usage</th><th>Value / game</th><th class="hide-narrow">Raw EPA / play</th><th>Adj EPA / play</th><th class="hide-narrow">Share</th>' +
       extra.map((e) => `<th${e === 'Style' ? ' class="l"' : ''}>${e}</th>`).join('') + '</tr></thead><tbody></tbody>';
     const body = tb.querySelector('tbody');
     rows.forEach((r) => {
       const { tr, cell } = CF.makeRow(r.player_id);
-      cell(r.player, 'l team'); cell(r.pos, 'l'); cell(CF.intOr(n(r.pos_rank))); cell(CF.intOr(n(r.games)), 'hide-narrow'); cell(r.usage, 'l hide-narrow');
+      cell(r.player, 'l team'); cell(r.pos, 'l');
+      const pv = prev.get(String(r.player_id)); cell(!pv ? 'new' : pv === t ? 'returning' : 'from ' + pv, 'l');
+      cell(CF.intOr(n(r.pos_rank))); cell(CF.intOr(n(r.games)), 'hide-narrow'); cell(r.usage, 'l hide-narrow');
       cell(CF.sgn1(n(r.value_pg)), 'big'); cell(CF.sgnE(n(r.epa_play)), 'hide-narrow'); cell(CF.sgnE(n(r.adj))); cell(pc(n(r.share)), 'hide-narrow');
       fx(r).forEach((v) => cell(v, extra[0] === 'Style' ? 'l' : ''));
       body.append(tr);
@@ -1096,15 +1349,6 @@ dash.draw('coaches-body', (tbody) => {
 });
 document.querySelectorAll('.cf .q-coaches').forEach((el) => el.addEventListener('input', () => dash.draw('coaches-body')));
 document.querySelectorAll('.cf .co-sort').forEach((el) => el.addEventListener('change', () => dash.draw('coaches-body')));
-dash.draw('ts-coach', (el) => {
-  const s = dash.data('coaches'); const t = teamName();
-  if (!s || s.status !== 'ok' || !t) { el.textContent = ''; return; }
-  const r = s.data.find((x) => x.team === t); if (!r) { el.textContent = ''; return; }
-  const n = CF.num;
-  const side = (lab, name, isHc) => `${lab}: ${isHc === 'True' ? r.hc + ' (HC)' : (name || '—')}`;
-  el.textContent = `Head coach ${r.hc}: ${sg2(n(r.cewae_avg))} wins above talent per season, ${sg2(n(r.beyond_per12), 2)} wins beyond the stats per 12 games (${CF.intOr(n(r.seasons))} seasons). ` +
-    side('OC', r.oc, r.oc_is_hc) + ' · ' + side('DC', r.dc, r.dc_is_hc) + '.';
-});
 
 // coach seasons (2026-11-15)
 dash.draw('cseason-body', (tbody) => {
