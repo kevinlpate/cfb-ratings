@@ -1,11 +1,6 @@
 game_id,day,time_et,game,favorite,win_prob,win_prob_num,margin,kalshi_p,diff_pp,side_team,side_buy,side_gap,kalshi_state,kalshi_volume,kalshi_asof_utc,vegas_p,qb_flag
-401869535,Fri Dec 4,6:00 PM,Jacksonville State @ Liberty,Liberty,81%,0.8143830360999054,13.3,,,,,,started,,2026-12-04T23:48:44+00:00,,
-401869546,Fri Dec 4,7:00 PM,Louisiana Tech @ Georgia Southern,Georgia Southern,68%,0.6814127553476143,6.9,0.615,6.6,Georgia Southern,0.62,0.041,live,308724.62,2026-12-04T23:48:44+00:00,0.596,
-401869542,Fri Dec 4,8:00 PM,San Diego State @ Boise State,Boise State,85%,0.850509473131859,15.3,0.865,-1.4,San Diego State,0.13,0.009,live,152869.0,2026-12-04T23:48:44+00:00,0.875,San Diego State: Stone Saunders led last game (usual Jayden Denegal)
-401869533,Fri Dec 4,8:00 PM,Texas Tech vs Utah,Utah,58%,0.5811432992670318,3.0,0.525,5.6,Utah,0.53,0.031,live,2549008.05,2026-12-04T23:48:44+00:00,0.542,Texas Tech: Thomas Castellanos led last game (usual Will Hammond)
-401874049,Fri Dec 4,9:00 PM,North Dakota State @ New Mexico,New Mexico,74%,0.7443869533186791,9.7,0.755,-1.1,North Dakota State,0.25,-0.014,live,88225.37,2026-12-04T23:48:44+00:00,0.746,New Mexico: Luke Moga led last game (usual Toa Faavae); North Dakota State: Preston Brown led last game (usual Nathan Hayes)
-401869536,Sat Dec 5,12:00 PM,Toledo vs Buffalo,Toledo,69%,0.6913213600381493,7.4,0.725,-3.4,Buffalo,0.27,0.019,live,10072.36,2026-12-04T23:48:44+00:00,0.699,
-401858318,Sat Dec 5,12:00 PM,Wake Forest vs Miami,Wake Forest,56%,0.5604910762633059,2.3,0.415,14.5,Wake Forest,0.42,0.12,live,174063.48,2026-12-04T23:48:44+00:00,0.417,Miami: WR Malachi Toney (ankle surgery) out until the playoff; 40% of Miami offensive EPA on his touches in 2026 (12/game)
-401869545,Sat Dec 5,4:00 PM,Texas vs Georgia,Georgia,72%,0.7206385585105249,8.7,0.745,-2.4,Texas,0.26,-0.001,live,804244.21,2026-12-04T23:48:44+00:00,0.699,
-401869532,Sat Dec 5,8:00 PM,North Texas @ UTSA,UTSA,54%,0.5393383500654473,1.5,0.645,-10.6,North Texas,0.36,0.081,live,18567.78,2026-12-04T23:48:44+00:00,0.623,North Texas: James Tyre led last game (usual Tayven Jackson)
-401869534,Sat Dec 5,8:00 PM,UCLA vs Indiana,Indiana,76%,0.7632367541330436,10.7,0.845,-8.2,UCLA,0.16,0.067,live,127271.94,2026-12-04T23:48:44+00:00,0.835,
+401869536,Sat Dec 5,12:00 PM,Toledo vs Buffalo,Toledo,69%,0.6898451087703686,7.4,0.725,-3.5,Buffalo,0.28,0.01,live,24266.5,2026-12-05T14:07:13+00:00,0.699,
+401858318,Sat Dec 5,12:00 PM,Wake Forest vs Miami,Wake Forest,56%,0.5598622148815452,2.3,0.425,13.5,Wake Forest,0.43,0.11,live,538641.29,2026-12-05T14:07:13+00:00,0.417,Miami: WR Malachi Toney (ankle surgery) out until the playoff; 40% of Miami offensive EPA on his touches in 2026 (12/game)
+401869545,Sat Dec 5,4:00 PM,Texas vs Georgia,Georgia,72%,0.71877141168813,8.7,0.745,-2.6,Texas,0.26,0.001,live,1006619.72,2026-12-05T14:07:13+00:00,0.723,
+401869532,Sat Dec 5,8:00 PM,North Texas @ UTSA,UTSA,54%,0.5389217894878867,1.5,0.655,-11.6,North Texas,0.36,0.081,live,27368.39,2026-12-05T14:07:13+00:00,0.623,North Texas: James Tyre led last game (usual Tayven Jackson)
+401869534,Sat Dec 5,8:00 PM,UCLA vs Indiana,Indiana,76%,0.760893285762791,10.7,0.845,-8.4,UCLA,0.16,0.069,live,160691.33,2026-12-05T14:07:13+00:00,0.835,

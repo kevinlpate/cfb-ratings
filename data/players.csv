@@ -487,7 +487,7 @@ WR/TE,6,Collin Dixon,WR,Illinois,Big Ten,12,129 targets,8.13,0.693,0.756,-0.064,
 WR/TE,7,Isaiah Mizell,WR,Arizona,Big 12,11,78 targets,7.66,1.093,1.08,0.014,0.17,,,,12.2,7.2,15.0,descriptive,5198318
 WR/TE,8,Jesse Legree,WR,Oregon State,Pac-12,12,122 targets,7.19,0.769,0.708,0.061,0.244,,,,12.8,8.4,14.1,descriptive,5289510
 WR/TE,9,Reed Harris,WR,Arizona State,Big 12,12,135 targets,7.15,0.627,0.635,-0.008,0.295,,,,12.3,5.6,5.5,descriptive,5031157
-WR/TE,10,Rasean Jones,WR,Boise State,Mountain West,11,86 targets,7.15,0.954,0.914,0.04,0.242,,,,12.1,5.9,17.5,descriptive,5290573
+WR/TE,10,Rasean Jones,WR,Boise State,Mountain West,11,86 targets,7.15,0.954,0.914,0.04,0.242,,,,12.1,6.2,15.7,descriptive,5290573
 WR/TE,11,Easton Messer,WR,Florida Atlantic,American Athletic,12,115 targets,7.1,0.783,0.741,0.042,0.225,,,,8.3,5.7,15.5,descriptive,4914830
 WR/TE,12,Jackson Harris,WR,LSU,SEC,12,85 targets,6.82,0.867,0.963,-0.096,0.176,,,,10.3,6.6,12.9,descriptive,5114311
 WR/TE,13,Jordan Shipp,WR,North Carolina,ACC,12,100 targets,6.49,0.735,0.779,-0.044,0.243,,,,10.5,3.8,17.2,descriptive,5079687
@@ -501,7 +501,7 @@ WR/TE,20,Chase Sowell,WR,Penn State,Big Ten,11,74 targets,6.01,0.846,0.894,-0.04
 WR/TE,21,Joseph Williams,WR,Colorado,Big 12,12,108 targets,5.99,0.631,0.666,-0.035,0.281,,,,7.6,9.5,0.3,descriptive,5189530
 WR/TE,22,Umari Hatcher,WR,Syracuse,ACC,12,127 targets,5.97,0.55,0.564,-0.014,0.265,,,,12.7,6.4,4.9,descriptive,4691315
 WR/TE,23,Amare Thomas,WR,Houston,Big 12,12,93 targets,5.94,0.811,0.766,0.044,0.245,,,,7.6,8.5,8.6,descriptive,5077060
-WR/TE,24,Makai Jackson,WR,Liberty,Conference USA,11,54 targets,5.94,1.223,1.209,0.014,0.189,,,,12.7,7.9,26.2,descriptive,5088336
+WR/TE,24,Makai Jackson,WR,Liberty,Conference USA,11,54 targets,5.94,1.223,1.209,0.014,0.189,,,,12.6,7.7,21.4,descriptive,5088336
 WR/TE,25,Chris Marshall,WR,Arkansas,SEC,11,107 targets,5.88,0.485,0.605,-0.12,0.249,,,,10.4,5.6,3.3,descriptive,4717430
 WR/TE,26,Griffin Wilde,WR,Northwestern,Big Ten,12,80 targets,5.85,0.875,0.878,-0.003,0.236,,,,11.7,4.8,15.9,descriptive,5154734
 WR/TE,27,Joshua Derry,WR,UCF,Big 12,12,85 targets,5.75,0.774,0.812,-0.038,0.218,,,,8.9,8.4,8.1,descriptive,5153889
@@ -535,7 +535,7 @@ WR/TE,54,Reginald Vick Jr,WR,Colorado State,Mountain West,8,51 targets,4.32,0.65
 WR/TE,55,Legend Glasker,WR,BYU,Big 12,12,71 targets,4.32,0.718,0.73,-0.012,0.209,,,,10.0,8.6,14.7,descriptive,5279329
 WR/TE,56,Deuce Alexander,WR,Ole Miss,SEC,12,95 targets,4.32,0.454,0.545,-0.091,0.21,,,,11.3,3.9,3.4,descriptive,5152158
 WR/TE,57,Gio Richardson,WR,Arizona,Big 12,8,71 targets,4.31,0.424,0.485,-0.062,0.155,,,,8.2,6.4,13.8,descriptive,5217700
-WR/TE,58,Eli Finley,TE,Louisiana Tech,Conference USA,12,80 targets,4.27,0.68,0.641,0.039,0.211,,,,7.7,4.9,18.3,descriptive,5121453
+WR/TE,58,Eli Finley,TE,Louisiana Tech,Conference USA,12,80 targets,4.27,0.68,0.641,0.039,0.211,,,,7.7,5.1,13.0,descriptive,5121453
 WR/TE,59,Micah Gilbert,WR,Notre Dame,FBS Independents,12,64 targets,4.24,0.78,0.795,-0.015,0.169,,,,12.2,4.6,11.6,descriptive,5079475
 WR/TE,60,Kari Ashley,TE,TCU,Big 12,11,77 targets,4.2,0.623,0.6,0.023,0.173,,,,6.1,6.8,10.4,descriptive,5391236
 WR/TE,61,Jeremiah McClellan,WR,Oregon,Big Ten,6,26 targets,4.17,0.912,0.963,-0.05,0.059,,,,13.5,8.5,13.0,descriptive,5079519
@@ -548,16 +548,16 @@ WR/TE,67,Lotzeir Brooks,WR,Alabama,SEC,11,54 targets,4.02,0.804,0.819,-0.015,0.1
 WR/TE,68,Wayne Harris,WR,Kent State,Mid-American,12,97 targets,3.98,0.607,0.493,0.115,0.253,,,,11.5,6.4,5.9,descriptive,5147053
 WR/TE,69,Rodshaun Dorsey,WR,Georgia State,Sun Belt,12,66 targets,3.98,0.773,0.723,0.05,0.179,,,,15.3,5.9,4.3,descriptive,5225013
 WR/TE,70,Sam Pickett III,WR,App State,Sun Belt,12,81 targets,3.96,0.64,0.587,0.053,0.197,,,,13.3,3.7,6.7,descriptive,5300543
-WR/TE,71,Kenny Johnson,WR,Texas Tech,Big 12,12,75 targets,3.96,0.645,0.633,0.012,0.215,,,,14.4,3.4,8.0,descriptive,4923295
+WR/TE,71,Kenny Johnson,WR,Texas Tech,Big 12,12,75 targets,3.96,0.645,0.633,0.012,0.215,,,,14.8,3.1,9.6,descriptive,4923295
 WR/TE,72,Semaj Morgan,WR,UCLA,Big Ten,12,76 targets,3.93,0.6,0.621,-0.02,0.223,,,,9.4,5.1,12.0,descriptive,4899366
 WR/TE,73,Chase Hendricks,WR,California,ACC,12,112 targets,3.93,0.409,0.421,-0.012,0.217,,,,6.8,5.0,9.7,descriptive,4921110
 WR/TE,74,Jordan Allen,WR,Georgia Tech,ACC,12,71 targets,3.93,0.639,0.664,-0.025,0.189,,,,7.4,5.5,12.0,descriptive,5141362
-WR/TE,75,Alex Taylor,WR,Georgia Southern,Sun Belt,12,85 targets,3.93,0.532,0.554,-0.022,0.19,,,,11.0,2.3,6.1,descriptive,5079736
+WR/TE,75,Alex Taylor,WR,Georgia Southern,Sun Belt,12,85 targets,3.93,0.532,0.554,-0.022,0.19,,,,11.0,2.6,6.4,descriptive,5079736
 WR/TE,76,Colton Hinton,WR,Coastal Carolina,Sun Belt,10,46 targets,3.92,0.863,0.852,0.01,0.117,,,,14.4,5.1,14.3,descriptive,5153389
 WR/TE,77,Talyn Taylor,WR,Georgia,SEC,11,45 targets,3.91,0.91,0.955,-0.045,0.136,,,,14.7,7.7,21.7,descriptive,5141671
 WR/TE,78,Isaiah Sategna,WR,Oklahoma,SEC,12,96 targets,3.88,0.417,0.485,-0.068,0.246,,,,8.6,6.1,0.0,descriptive,5080703
 WR/TE,79,Ryan Wingo,WR,Texas,SEC,12,85 targets,3.88,0.453,0.547,-0.094,0.215,,,,7.4,7.0,4.5,descriptive,5218633
-WR/TE,80,Braden Pegan,WR,Utah,Big 12,12,90 targets,3.86,0.531,0.514,0.017,0.24,,,,13.6,4.8,4.0,descriptive,4869422
+WR/TE,80,Braden Pegan,WR,Utah,Big 12,12,90 targets,3.86,0.531,0.514,0.017,0.24,,,,14.4,4.7,5.8,descriptive,4869422
 WR/TE,81,Luke Dehnicke,TE,Northwestern,Big Ten,8,42 targets,3.82,0.643,0.727,-0.085,0.124,,,,11.5,5.9,8.3,descriptive,5328488
 WR/TE,82,Donovan Hamilton,WR,Ball State,Mid-American,11,61 targets,3.81,0.702,0.688,0.014,0.156,,,,9.7,2.8,9.0,descriptive,5191056
 WR/TE,83,Keenan Jackson,WR,NC State,ACC,10,53 targets,3.81,0.728,0.718,0.01,0.13,,,,13.1,4.4,9.5,descriptive,5079524
@@ -589,21 +589,21 @@ WR/TE,108,Jacory Barney Jr.,WR,Nebraska,Big Ten,12,74 targets,3.42,0.532,0.555,-
 WR/TE,109,Trent Walker,WR,Houston,Big 12,12,68 targets,3.42,0.64,0.603,0.037,0.179,,,,10.7,4.1,4.1,descriptive,4879567
 WR/TE,110,Ed Small,WR,TCU,Big 12,12,82 targets,3.41,0.518,0.499,0.019,0.185,,,,9.2,3.9,6.6,descriptive,5200482
 WR/TE,111,Dylan Gary,WR,Kennesaw State,Conference USA,11,73 targets,3.41,0.512,0.513,-0.001,0.172,,,,11.6,3.6,6.9,descriptive,5081089
-WR/TE,112,Jalen Mickens,WR,Louisiana Tech,Conference USA,12,87 targets,3.4,0.485,0.47,0.015,0.23,,,,7.6,6.5,9.5,descriptive,5218381
+WR/TE,112,Jalen Mickens,WR,Louisiana Tech,Conference USA,12,87 targets,3.4,0.485,0.47,0.015,0.23,,,,7.3,6.4,9.3,descriptive,5218381
 WR/TE,113,Caleb Cunningham,WR,Ole Miss,SEC,8,36 targets,3.4,0.824,0.756,0.068,0.079,,,,12.3,4.1,13.8,descriptive,5224178
 WR/TE,114,Nazeviah Burris,WR,Arkansas State,Sun Belt,10,37 targets,3.4,0.892,0.919,-0.027,0.099,,,,10.1,4.1,10.4,descriptive,4877014
 WR/TE,115,Cam Coleman,WR,Texas,SEC,11,49 targets,3.4,0.662,0.762,-0.1,0.124,,,,14.6,3.5,4.1,descriptive,5079376
 WR/TE,116,Corey Scott,WR,James Madison,Sun Belt,11,65 targets,3.4,0.627,0.575,0.053,0.165,,,,13.1,2.4,6.7,descriptive,5165803
 WR/TE,117,Kyler Kasper,WR,BYU,Big 12,12,76 targets,3.38,0.504,0.533,-0.029,0.224,,,,13.4,2.9,2.2,descriptive,4870876
 WR/TE,118,Brendan Jenkins,WR,South Alabama,Sun Belt,12,82 targets,3.36,0.476,0.492,-0.016,0.254,,,,13.1,4.4,-2.7,descriptive,5156183
-WR/TE,119,Deondre Johnson,WR,Jacksonville State,Conference USA,12,58 targets,3.36,0.725,0.694,0.031,0.171,,,,15.6,7.2,3.8,descriptive,5069231
+WR/TE,119,Deondre Johnson,WR,Jacksonville State,Conference USA,12,58 targets,3.36,0.725,0.694,0.031,0.171,,,,15.2,7.0,2.7,descriptive,5069231
 WR/TE,120,Max Reese,TE,North Texas,American Athletic,11,50 targets,3.35,0.766,0.737,0.029,0.126,,,,8.7,5.7,8.4,descriptive,4827049
 WR/TE,121,Kyle Koch,WR,North Texas,American Athletic,7,40 targets,3.32,0.665,0.581,0.084,0.101,,,,10.7,4.5,14.3,descriptive,5194308
 WR/TE,122,Landon Sides,WR,East Carolina,American Athletic,9,68 targets,3.32,0.477,0.439,0.038,0.167,,,,10.1,4.4,6.6,descriptive,5122006
 WR/TE,123,Lawayne McCoy,WR,Louisville,ACC,10,71 targets,3.31,0.459,0.466,-0.007,0.193,,,,13.8,4.5,2.3,descriptive,5086096
 WR/TE,124,Daunte Bacheyie,TE,Syracuse,ACC,12,46 targets,3.3,0.814,0.861,-0.047,0.096,,,,9.6,5.5,4.6,descriptive,5210515
 WR/TE,125,Emmett Mosley V,WR,Texas,SEC,12,64 targets,3.28,0.526,0.615,-0.089,0.162,,,,10.4,6.6,6.2,descriptive,5079613
-WR/TE,126,River Helms,TE,Georgia Southern,Sun Belt,12,52 targets,3.27,0.72,0.755,-0.035,0.116,,,,6.6,5.9,11.1,descriptive,4698179
+WR/TE,126,River Helms,TE,Georgia Southern,Sun Belt,12,52 targets,3.27,0.72,0.755,-0.035,0.116,,,,6.5,6.9,6.2,descriptive,4698179
 WR/TE,127,Kyle Frendt,TE,Wyoming,Mountain West,10,31 targets,3.26,1.105,1.051,0.054,0.106,,,,8.9,8.5,25.4,descriptive,5215395
 WR/TE,128,AJ Williams III,WR,New Mexico State,Conference USA,12,73 targets,3.25,0.55,0.535,0.015,0.182,,,,13.4,3.8,-3.3,descriptive,5295460
 WR/TE,129,Jackson Harper,WR,Colorado State,Mountain West,10,62 targets,3.25,0.519,0.524,-0.004,0.144,,,,7.5,6.1,-2.5,descriptive,5077803
@@ -613,7 +613,7 @@ WR/TE,132,Mike Matthews,WR,Tennessee,SEC,10,63 targets,3.22,0.544,0.511,0.032,0.
 WR/TE,133,Chris Hunter,WR,Arizona,Big 12,10,47 targets,3.18,0.631,0.677,-0.046,0.103,,,,11.8,4.7,6.3,descriptive,5093837
 WR/TE,134,Clayton Coppock,WR,Coastal Carolina,Sun Belt,11,47 targets,3.18,0.738,0.744,-0.005,0.12,,,,11.8,3.8,13.0,descriptive,5265446
 WR/TE,135,Willie Rodriguez,TE,Kentucky,SEC,12,83 targets,3.18,0.4,0.459,-0.059,0.222,,,,5.9,5.2,11.2,descriptive,5136838
-WR/TE,136,Marcus Calwise Jr.,WR,Louisiana Tech,Conference USA,10,52 targets,3.17,0.604,0.609,-0.005,0.137,,,,9.5,6.6,9.2,descriptive,5224217
+WR/TE,136,Marcus Calwise Jr.,WR,Louisiana Tech,Conference USA,10,52 targets,3.17,0.604,0.609,-0.005,0.137,,,,10.1,6.7,7.5,descriptive,5224217
 WR/TE,137,Jack Foley,WR,Wake Forest,ACC,12,52 targets,3.16,0.788,0.729,0.06,0.144,,,,13.8,8.1,6.1,descriptive,5239156
 WR/TE,138,Jermane Hayes,WR,Memphis,American Athletic,12,64 targets,3.15,0.709,0.59,0.119,0.174,,,,11.0,5.3,13.6,descriptive,5264658
 WR/TE,139,Carson Clark,WR,San José State,Mountain West,13,130 targets,3.15,0.332,0.315,0.017,0.29,,,,10.3,3.2,9.1,descriptive,5161012
@@ -629,21 +629,21 @@ WR/TE,148,Aidan Mizell,WR,UCLA,Big Ten,10,41 targets,3.05,0.694,0.745,-0.051,0.1
 WR/TE,149,Jalen Smith,WR,Minnesota,Big Ten,11,60 targets,3.05,0.489,0.56,-0.071,0.145,,,,13.7,3.6,-2.2,descriptive,5144962
 WR/TE,150,Zach Williams,WR,USC,Big Ten,12,34 targets,3.05,0.97,1.076,-0.107,0.08,,,,9.5,5.9,18.4,descriptive,5146757
 WR/TE,151,Kayden Dixon-Wyatt,WR,USC,Big Ten,12,64 targets,3.03,0.456,0.569,-0.113,0.151,,,,13.6,4.3,8.8,descriptive,5161013
-WR/TE,152,Akeem Wright,WR,Boise State,Mountain West,12,45 targets,3.03,0.828,0.807,0.022,0.126,,,,12.8,5.2,8.1,descriptive,5120669
+WR/TE,152,Akeem Wright,WR,Boise State,Mountain West,12,45 targets,3.03,0.828,0.807,0.022,0.126,,,,12.5,4.8,10.2,descriptive,5120669
 WR/TE,153,Tim Burns Jr.,WR,Sam Houston,Conference USA,11,53 targets,3.0,0.681,0.624,0.058,0.125,,,,13.2,5.6,-4.0,descriptive,5296832
 WR/TE,154,Cole Keller,TE,James Madison,Sun Belt,12,39 targets,2.99,0.963,0.92,0.043,0.099,,,,9.4,7.2,17.8,descriptive,5301871
 WR/TE,155,Preston Douglas,TE,NC State,ACC,11,48 targets,2.98,0.664,0.683,-0.019,0.117,,,,9.1,4.3,12.4,descriptive,5215337
 WR/TE,156,Craig Dandridge,WR,Georgia,SEC,12,42 targets,2.97,0.817,0.85,-0.032,0.127,,,,10.8,6.3,18.6,descriptive,5263766
 WR/TE,157,Elija Lofton,TE,Miami,ACC,10,44 targets,2.96,0.58,0.673,-0.093,0.102,,,,6.6,8.4,8.1,descriptive,5079503
 WR/TE,158,Chris Lofton,WR,App State,Sun Belt,11,61 targets,2.96,0.562,0.534,0.028,0.148,,,,13.5,3.5,10.4,descriptive,5092352
-WR/TE,159,Josh Dallas,WR,Georgia Southern,Sun Belt,12,73 targets,2.96,0.44,0.487,-0.046,0.163,,,,4.3,5.2,18.1,descriptive,4838527
-WR/TE,160,Jaylon Hawkins,WR,San Diego State,Mountain West,9,53 targets,2.96,0.54,0.502,0.037,0.155,,,,17.1,4.6,6.4,descriptive,5216639
+WR/TE,159,Josh Dallas,WR,Georgia Southern,Sun Belt,12,73 targets,2.96,0.44,0.487,-0.046,0.163,,,,4.1,6.0,18.5,descriptive,4838527
+WR/TE,160,Jaylon Hawkins,WR,San Diego State,Mountain West,9,53 targets,2.96,0.54,0.502,0.037,0.155,,,,17.8,4.6,7.4,descriptive,5216639
 WR/TE,161,Shamar Porter,WR,UConn,FBS Independents,11,39 targets,2.96,0.884,0.834,0.05,0.111,,,,14.7,8.8,9.6,descriptive,4870959
 WR/TE,162,DJ Epps,WR,West Virginia,Big 12,12,64 targets,2.93,0.549,0.55,-0.001,0.221,,,,14.4,9.6,1.5,descriptive,5082584
 WR/TE,163,Tra'Mar Harris,WR,Purdue,Big Ten,10,28 targets,2.93,0.981,1.047,-0.067,0.067,,,,13.4,3.9,23.6,descriptive,5146739
 WR/TE,164,Rico Scott,WR,Alabama,SEC,12,66 targets,2.93,0.47,0.532,-0.062,0.177,,,,11.3,4.9,2.6,descriptive,5079714
 WR/TE,165,Chrishon Mccray,WR,Michigan State,Big Ten,12,65 targets,2.93,0.438,0.54,-0.103,0.174,,,,6.1,5.6,8.0,descriptive,4869599
-WR/TE,166,Matt Wagner,TE,Boise State,Mountain West,12,58 targets,2.91,0.596,0.603,-0.007,0.163,,,,6.3,4.4,10.0,descriptive,5080888
+WR/TE,166,Matt Wagner,TE,Boise State,Mountain West,12,58 targets,2.91,0.596,0.603,-0.007,0.163,,,,6.1,4.4,5.7,descriptive,5080888
 WR/TE,167,Marquis Johnson,WR,Mississippi State,SEC,12,61 targets,2.91,0.47,0.572,-0.102,0.15,,,,10.8,3.4,8.0,descriptive,5076106
 WR/TE,168,Ryan Williams,WR,Alabama,SEC,10,51 targets,2.91,0.521,0.57,-0.049,0.137,,,,9.6,6.1,6.7,descriptive,5141711
 WR/TE,169,Cameron Seldon,WR,South Florida,American Athletic,5,30 targets,2.9,0.469,0.483,-0.014,0.167,,,,9.7,6.2,8.9,descriptive,4870941
@@ -652,7 +652,7 @@ WR/TE,171,Treyshun Hurry,WR,Louisville,ACC,12,75 targets,2.87,0.486,0.459,0.027,
 WR/TE,172,Marcellus Jackson,WR,UL Monroe,Sun Belt,10,49 targets,2.87,0.543,0.586,-0.042,0.129,,,,4.1,8.0,7.6,descriptive,5382869
 WR/TE,173,Dakorien Moore,WR,Oregon,Big Ten,12,96 targets,2.84,0.276,0.355,-0.079,0.217,,,,9.1,5.9,6.6,descriptive,5141586
 WR/TE,174,Eric Olsen,TE,Oregon State,Pac-12,12,62 targets,2.84,0.659,0.549,0.11,0.124,,,,7.5,5.6,18.3,descriptive,5088952
-WR/TE,175,Cade Keith,TE,New Mexico,Mountain West,12,46 targets,2.82,0.722,0.736,-0.015,0.171,,,,9.3,4.3,19.6,descriptive,5219572
+WR/TE,175,Cade Keith,TE,New Mexico,Mountain West,12,46 targets,2.82,0.722,0.736,-0.015,0.171,,,,9.2,4.1,18.7,descriptive,5219572
 WR/TE,176,Aaron Gregory,WR,Texas A&M,SEC,10,39 targets,2.81,0.675,0.721,-0.046,0.101,,,,12.4,3.6,1.4,descriptive,5158998
 WR/TE,177,JaVonnie Gibson,WR,Cincinnati,Big 12,11,64 targets,2.81,0.549,0.483,0.066,0.187,,,,11.8,4.7,8.8,descriptive,5229489
 WR/TE,178,Cooper Hoch,WR,San José State,Mountain West,8,47 targets,2.78,0.536,0.473,0.064,0.105,,,,11.9,3.3,4.3,descriptive,5151342
@@ -686,7 +686,7 @@ WR/TE,205,Branden Ganashamoorthy,WR,Washington State,Pac-12,11,85 targets,2.5,0.
 WR/TE,206,Kenny Darby,WR,Kentucky,SEC,12,81 targets,2.5,0.311,0.37,-0.059,0.217,,,,7.7,6.1,11.0,descriptive,5215172
 WR/TE,207,Chris Dawn Jr.,WR,Texas State,Sun Belt,12,91 targets,2.49,0.381,0.328,0.053,0.244,,,,10.9,5.3,3.7,descriptive,5077873
 WR/TE,208,Kaleb Edwards,TE,Alabama,SEC,11,25 targets,2.48,1.054,1.093,-0.039,0.067,,,,8.3,6.6,24.4,descriptive,5142591
-WR/TE,209,Luke Gilbert,TE,Jacksonville State,Conference USA,12,43 targets,2.48,0.748,0.692,0.055,0.126,,,,5.0,8.9,10.9,descriptive,5265478
+WR/TE,209,Luke Gilbert,TE,Jacksonville State,Conference USA,12,43 targets,2.48,0.748,0.692,0.055,0.126,,,,4.8,8.5,11.3,descriptive,5265478
 WR/TE,210,Leon Haughton Jr.,TE,Old Dominion,Sun Belt,12,61 targets,2.48,0.54,0.488,0.053,0.142,,,,7.8,3.5,9.1,descriptive,4832875
 WR/TE,211,Garrett Oakley,TE,Kansas State,Big 12,9,39 targets,2.47,0.669,0.569,0.1,0.102,,,,6.1,6.9,7.8,descriptive,4804882
 WR/TE,212,Jaylon Domingeaux,WR,Wisconsin,Big Ten,7,28 targets,2.45,0.601,0.613,-0.011,0.094,,,,12.1,3.6,9.6,descriptive,5154809
@@ -698,7 +698,7 @@ WR/TE,217,Aeryn Hampton,WR,Oregon State,Pac-12,4,26 targets,2.42,0.518,0.372,0.1
 WR/TE,218,Jaron Tibbs,WR,Kansas State,Big 12,12,91 targets,2.41,0.355,0.318,0.037,0.239,,,,9.9,2.9,5.7,descriptive,5078225
 WR/TE,219,Baron Naone,TE,Washington,Big Ten,10,30 targets,2.41,0.762,0.803,-0.041,0.064,,,,8.4,5.1,11.2,descriptive,5164338
 WR/TE,220,Dalen Penson,WR,Georgia Tech,ACC,11,54 targets,2.41,0.49,0.49,0.0,0.144,,,,11.5,5.0,10.5,descriptive,5199859
-WR/TE,221,Creed Whittemore,WR,Utah,Big 12,12,51 targets,2.4,0.574,0.564,0.01,0.136,,,,14.1,4.8,7.6,descriptive,4871040
+WR/TE,221,Creed Whittemore,WR,Utah,Big 12,12,51 targets,2.4,0.574,0.564,0.01,0.136,,,,13.4,5.7,6.1,descriptive,4871040
 WR/TE,222,Quanell Farrakhan Jr.,WR,Colorado,Big 12,8,29 targets,2.4,0.581,0.661,-0.08,0.076,,,,8.3,5.5,20.7,descriptive,5141445
 WR/TE,223,Chauncy Cobb,WR,Arkansas State,Sun Belt,12,60 targets,2.39,0.446,0.478,-0.032,0.161,,,,6.2,5.7,14.9,descriptive,5085496
 WR/TE,224,Winn Sharp,WR,Bowling Green,Mid-American,8,37 targets,2.39,0.648,0.517,0.132,0.119,,,,8.1,4.9,8.5,descriptive,5193284
@@ -710,13 +710,13 @@ WR/TE,229,Yannick Smith,WR,SMU,ACC,10,54 targets,2.35,0.426,0.434,-0.009,0.126,,
 WR/TE,230,Ben Black,WR,Rutgers,Big Ten,12,36 targets,2.35,0.712,0.782,-0.069,0.102,,,,17.9,2.4,7.1,descriptive,5147046
 WR/TE,231,Jaleel Skinner,TE,Louisville,ACC,11,35 targets,2.33,0.827,0.732,0.095,0.095,,,,4.7,10.1,11.1,descriptive,4685560
 WR/TE,232,Cam Pickett,WR,Kansas,Big 12,10,69 targets,2.33,0.295,0.337,-0.043,0.191,,,,7.5,4.6,6.4,descriptive,4869603
-WR/TE,233,Noah Bennee,TE,Utah,Big 12,10,30 targets,2.31,0.792,0.771,0.021,0.08,,,,8.8,8.4,13.2,descriptive,4900351
+WR/TE,233,Noah Bennee,TE,Utah,Big 12,10,30 targets,2.31,0.792,0.771,0.021,0.08,,,,8.9,7.6,14.3,descriptive,4900351
 WR/TE,234,Brayden Munroe,WR,Kennesaw State,Conference USA,12,64 targets,2.3,0.416,0.432,-0.016,0.151,,,,10.9,6.6,-1.9,descriptive,5168788
 WR/TE,235,Tyren Hornes,WR,UCF,Big 12,12,53 targets,2.28,0.459,0.515,-0.057,0.136,,,,9.8,5.7,12.2,descriptive,5385726
 WR/TE,236,Jonathan Stafford Jr.,WR,Western Kentucky,Conference USA,12,96 targets,2.27,0.311,0.284,0.027,0.205,,,,5.0,5.0,1.5,descriptive,5290902
 WR/TE,237,Nahzae Cox,WR,Kansas,Big 12,12,48 targets,2.24,0.516,0.561,-0.045,0.133,,,,24.0,1.6,0.1,descriptive,5296407
 WR/TE,238,Decker DeGraaf,TE,Washington,Big Ten,12,36 targets,2.2,0.668,0.734,-0.066,0.077,,,,7.5,6.0,16.5,descriptive,5079373
-WR/TE,239,Jamari Person,WR,Liberty,Conference USA,12,40 targets,2.2,0.698,0.659,0.04,0.14,,,,11.2,6.1,17.0,descriptive,5117836
+WR/TE,239,Jamari Person,WR,Liberty,Conference USA,12,40 targets,2.2,0.698,0.659,0.04,0.14,,,,11.0,6.0,16.8,descriptive,5117836
 WR/TE,240,Jeremiah Jones-Thomas,WR,South Alabama,Sun Belt,9,37 targets,2.17,0.503,0.529,-0.026,0.115,,,,6.8,5.9,6.5,descriptive,5295064
 WR/TE,241,Jacob Harris,TE,Wisconsin,Big Ten,12,43 targets,2.17,0.596,0.605,-0.009,0.144,,,,6.9,10.0,-4.7,descriptive,5122018
 WR/TE,242,Dyzier Carter,WR,Rutgers,Big Ten,10,36 targets,2.16,0.508,0.6,-0.092,0.102,,,,12.6,1.6,7.5,descriptive,5158988
@@ -724,11 +724,11 @@ WR/TE,243,Damarion Witten,WR,Miami (OH),Mid-American,10,30 targets,2.16,0.817,0.
 WR/TE,244,Luke Lindenmeyer,TE,Nebraska,Big Ten,12,66 targets,2.15,0.347,0.39,-0.044,0.158,,,,5.3,5.4,3.3,descriptive,5081107
 WR/TE,245,Derek Eusebio,WR,Arizona State,Big 12,6,41 targets,2.14,0.241,0.313,-0.072,0.09,,,,5.9,2.9,-2.2,descriptive,5159831
 WR/TE,246,Demick Starling,WR,Utah State,Mountain West,8,29 targets,2.13,0.581,0.589,-0.008,0.075,,,,18.2,4.0,-1.1,descriptive,4613165
-WR/TE,247,Bailen George,WR,New Mexico,Mountain West,11,57 targets,2.13,0.423,0.411,0.013,0.212,,,,11.0,8.6,2.8,descriptive,5326947
+WR/TE,247,Bailen George,WR,New Mexico,Mountain West,11,57 targets,2.13,0.423,0.411,0.013,0.212,,,,10.3,7.8,-2.5,descriptive,5326947
 WR/TE,248,Hunter Tipton,TE,Memphis,American Athletic,11,52 targets,2.12,0.467,0.448,0.018,0.142,,,,7.0,8.1,6.3,descriptive,5220352
 WR/TE,249,Zay Robinson,WR,Penn State,Big Ten,11,26 targets,2.12,0.916,0.896,0.02,0.07,,,,12.9,5.1,17.4,descriptive,5296212
 WR/TE,250,Nate Roberts,TE,Ohio State,Big Ten,12,26 targets,2.12,0.931,0.977,-0.045,0.064,,,,8.8,4.4,7.9,descriptive,5141656
-WR/TE,251,Jamill Williams,WR,Jacksonville State,Conference USA,11,45 targets,2.11,0.625,0.517,0.108,0.132,,,,1.6,8.7,13.9,descriptive,5087930
+WR/TE,251,Jamill Williams,WR,Jacksonville State,Conference USA,11,45 targets,2.11,0.625,0.517,0.108,0.132,,,,1.5,8.4,11.4,descriptive,5087930
 WR/TE,252,Justus Ross-Simmons,WR,Syracuse,ACC,11,42 targets,2.1,0.509,0.551,-0.041,0.088,,,,12.7,2.3,2.5,descriptive,4910239
 WR/TE,253,Dashawn Martin,WR,Virginia,ACC,12,59 targets,2.1,0.422,0.426,-0.004,0.164,,,,14.1,3.7,6.3,descriptive,5222394
 WR/TE,254,Noah Jennings,WR,Minnesota,Big Ten,12,81 targets,2.09,0.273,0.31,-0.037,0.196,,,,11.9,4.1,-7.4,descriptive,5164749
@@ -736,7 +736,7 @@ WR/TE,255,Ty Harding,WR,Massachusetts,FBS Independents,8,44 targets,2.09,0.554,0
 WR/TE,256,Cody Jackson,WR,Iowa State,Big 12,8,27 targets,2.09,0.624,0.618,0.006,0.082,,,,14.4,8.2,5.8,descriptive,4875853
 WR/TE,257,Walker Lyons,TE,BYU,Big 12,12,64 targets,2.07,0.354,0.388,-0.034,0.188,,,,7.3,5.2,5.3,descriptive,5221043
 WR/TE,258,Darrius Clemons,WR,Washington State,Pac-12,7,30 targets,2.05,0.507,0.479,0.027,0.076,,,,10.9,2.2,6.7,descriptive,4685297
-WR/TE,259,Cameron Bates,WR,Boise State,Mountain West,9,25 targets,2.05,0.699,0.738,-0.039,0.07,,,,6.5,2.7,4.5,descriptive,5157187
+WR/TE,259,Cameron Bates,WR,Boise State,Mountain West,9,25 targets,2.05,0.699,0.738,-0.039,0.07,,,,6.5,2.7,1.6,descriptive,5157187
 WR/TE,260,Mekhi Anderson,WR,UTSA,American Athletic,12,52 targets,2.03,0.582,0.468,0.115,0.138,,,,7.9,5.4,9.2,descriptive,5194309
 WR/TE,261,Trenton Chaney,WR,Louisiana,Sun Belt,9,27 targets,2.02,0.684,0.672,0.012,0.094,,,,12.1,5.4,22.5,descriptive,5222654
 WR/TE,262,Jabari Smith,WR,Ball State,Mid-American,7,32 targets,2.01,0.43,0.44,-0.01,0.082,,,,7.2,4.3,-11.2,descriptive,5078533
@@ -751,7 +751,7 @@ WR/TE,270,DJ Allen,WR,UTSA,American Athletic,9,41 targets,1.95,0.559,0.429,0.13,
 WR/TE,271,Jonah Burton,WR,Duke,ACC,12,53 targets,1.95,0.489,0.442,0.047,0.134,,,,12.7,4.4,3.4,descriptive,4879192
 WR/TE,272,Cataurus Hicks,WR,Pittsburgh,ACC,12,72 targets,1.95,0.436,0.325,0.111,0.172,,,,14.8,6.8,2.0,descriptive,5102556
 WR/TE,273,Jayden Savoury,TE,Michigan State,Big Ten,8,39 targets,1.95,0.319,0.399,-0.08,0.105,,,,5.2,5.5,5.2,descriptive,5214448
-WR/TE,274,Talyn Shettron,WR,Louisiana Tech,Conference USA,10,35 targets,1.92,0.556,0.548,0.008,0.092,,,,11.1,5.2,10.9,descriptive,4685517
+WR/TE,274,Talyn Shettron,WR,Louisiana Tech,Conference USA,10,35 targets,1.92,0.556,0.548,0.008,0.092,,,,11.2,5.0,12.8,descriptive,4685517
 WR/TE,275,Brady Hunt,TE,South Carolina,SEC,11,36 targets,1.92,0.437,0.585,-0.148,0.089,,,,5.8,4.1,11.9,descriptive,4683210
 WR/TE,276,Michael Scott,WR,James Madison,Sun Belt,11,43 targets,1.91,0.537,0.488,0.049,0.109,,,,9.3,5.1,11.8,descriptive,5214955
 WR/TE,277,Taimane Purcell,TE,California,ACC,10,36 targets,1.91,0.499,0.53,-0.031,0.07,,,,6.1,7.1,1.0,descriptive,5217177
@@ -769,7 +769,7 @@ WR/TE,288,Cameron Flowers,WR,Western Kentucky,Conference USA,9,32 targets,1.85,0
 WR/TE,289,AJ Wilson,WR,UTSA,American Athletic,12,47 targets,1.84,0.536,0.471,0.066,0.124,,,,12.6,5.8,-0.9,descriptive,5084802
 WR/TE,290,Bryson Williams,WR,Michigan State,Big Ten,9,27 targets,1.84,0.525,0.612,-0.087,0.072,,,,18.1,4.2,-2.8,descriptive,5211482
 WR/TE,291,Marshaun Brown,WR,Nevada,Mountain West,11,45 targets,1.83,0.361,0.447,-0.086,0.137,,,,15.4,3.3,0.4,descriptive,5103836
-WR/TE,292,Darius Copeland,WR,Liberty,Conference USA,12,38 targets,1.81,0.634,0.573,0.062,0.133,,,,13.2,5.9,10.7,descriptive,5162399
+WR/TE,292,Darius Copeland,WR,Liberty,Conference USA,12,38 targets,1.81,0.634,0.573,0.062,0.133,,,,13.8,5.5,11.0,descriptive,5162399
 WR/TE,293,TK Keyes,WR,Troy,Sun Belt,10,38 targets,1.81,0.47,0.476,-0.005,0.1,,,,13.1,8.9,-12.0,descriptive,5148784
 WR/TE,294,Kaleb Webb,WR,Maryland,Big Ten,12,62 targets,1.8,0.359,0.348,0.011,0.149,,,,11.0,4.7,2.5,descriptive,4838556
 WR/TE,295,Gavin Grover,TE,Cincinnati,Big 12,10,25 targets,1.78,0.741,0.714,0.028,0.073,,,,4.8,6.3,15.2,descriptive,5079429
@@ -780,7 +780,7 @@ WR/TE,299,Jordan Onovughe,WR,Stanford,ACC,9,27 targets,1.76,0.623,0.585,0.038,0.
 WR/TE,300,George Dimopoulos,WR,Northern Illinois,Mid-American,11,42 targets,1.75,0.446,0.459,-0.013,0.097,,,,9.0,6.1,3.4,descriptive,5193277
 WR/TE,301,Evan Stewart,WR,Oregon,Big Ten,10,58 targets,1.74,0.244,0.301,-0.057,0.131,,,,7.3,6.8,3.2,descriptive,4685565
 WR/TE,302,Daniel Blood,WR,Washington State,Pac-12,12,68 targets,1.72,0.331,0.304,0.026,0.172,,,,9.0,3.8,6.8,descriptive,5119307
-WR/TE,303,Terrance Carter,TE,Texas Tech,Big 12,10,50 targets,1.72,0.385,0.344,0.041,0.143,,,,7.8,3.3,1.5,descriptive,4867887
+WR/TE,303,Terrance Carter,TE,Texas Tech,Big 12,10,50 targets,1.72,0.385,0.344,0.041,0.143,,,,7.8,3.3,0.9,descriptive,4867887
 WR/TE,304,Kyle Mcneal,WR,Florida International,Conference USA,11,47 targets,1.71,0.403,0.4,0.003,0.111,,,,7.0,4.3,7.6,descriptive,5121664
 WR/TE,305,Chris Barnes,WR,Oklahoma State,Big 12,10,28 targets,1.7,0.575,0.606,-0.031,0.06,,,,12.9,5.7,4.7,descriptive,5148822
 WR/TE,306,Joshisa Trader,WR,NC State,ACC,9,33 targets,1.69,0.45,0.46,-0.01,0.081,,,,12.3,5.2,-6.4,descriptive,5079745
@@ -827,7 +827,7 @@ WR/TE,346,Jasen Lopez,WR,Florida State,ACC,8,50 targets,1.5,0.225,0.24,-0.015,0.
 WR/TE,347,Jermaine Bishop Jr.,WR,Texas,SEC,11,38 targets,1.5,0.331,0.434,-0.103,0.096,,,,4.7,7.0,4.6,descriptive,5161011
 WR/TE,348,Trech Kekahuna,WR,North Carolina,ACC,12,48 targets,1.5,0.371,0.374,-0.003,0.117,,,,6.5,4.8,2.1,descriptive,5077266
 WR/TE,349,Jediyah Willoughby,WR,UConn,FBS Independents,12,36 targets,1.49,0.546,0.496,0.05,0.102,,,,13.7,6.3,5.4,descriptive,5125750
-WR/TE,350,Coy Eakin,WR,Texas Tech,Big 12,9,34 targets,1.47,0.427,0.389,0.038,0.097,,,,8.5,2.3,11.8,descriptive,4916941
+WR/TE,350,Coy Eakin,WR,Texas Tech,Big 12,9,34 targets,1.47,0.427,0.389,0.038,0.097,,,,9.7,3.3,5.4,descriptive,4916941
 WR/TE,351,Ja'Cory Thomas,WR,Vanderbilt,SEC,11,31 targets,1.46,0.453,0.52,-0.066,0.076,,,,12.1,5.1,-0.4,descriptive,5295920
 WR/TE,352,Chauncey Magwood,WR,Purdue,Big Ten,12,51 targets,1.46,0.214,0.344,-0.13,0.123,,,,9.1,2.3,-13.3,descriptive,4431647
 WR/TE,353,Tyrell Henry,WR,Wisconsin,Big Ten,12,58 targets,1.46,0.333,0.301,0.032,0.195,,,,4.6,7.7,-2.6,descriptive,4714046
@@ -854,9 +854,9 @@ WR/TE,373,Jaylen Andrews,WR,Buffalo,Mid-American,11,42 targets,1.36,0.386,0.356,
 WR/TE,374,Devin Alves,WR,Hawai'i,Mountain West,11,55 targets,1.35,0.257,0.27,-0.014,0.1,,,,12.7,4.5,-6.7,descriptive,4917119
 WR/TE,375,Braeden Wisloski,WR,James Madison,Sun Belt,11,55 targets,1.35,0.317,0.27,0.047,0.139,,,,8.6,6.1,4.1,descriptive,5078227
 WR/TE,376,Kyan Berry-Johnson,WR,Sam Houston,Conference USA,7,25 targets,1.34,0.436,0.375,0.061,0.059,,,,5.8,4.3,2.0,descriptive,5142319
-WR/TE,377,Ricky Johnson,WR,Utah,Big 12,12,37 targets,1.34,0.471,0.434,0.038,0.099,,,,16.4,3.8,4.4,descriptive,5132652
+WR/TE,377,Ricky Johnson,WR,Utah,Big 12,12,37 targets,1.34,0.471,0.434,0.038,0.099,,,,16.8,3.8,1.6,descriptive,5132652
 WR/TE,378,Keaton Kubecka,WR,Kansas,Big 12,10,34 targets,1.34,0.395,0.393,0.002,0.094,,,,10.4,4.3,10.6,descriptive,4924150
-WR/TE,379,Nathan Acevedo,WR,San Diego State,Mountain West,12,57 targets,1.34,0.318,0.281,0.037,0.167,,,,9.7,3.8,2.0,descriptive,5082315
+WR/TE,379,Nathan Acevedo,WR,San Diego State,Mountain West,12,57 targets,1.34,0.318,0.281,0.037,0.167,,,,9.9,3.5,-1.0,descriptive,5082315
 WR/TE,380,Bryson Rodgers,WR,South Florida,American Athletic,5,26 targets,1.33,0.138,0.257,-0.118,0.144,,,,7.8,5.0,1.1,descriptive,4870927
 WR/TE,381,Myles Libman,WR,New Mexico State,Conference USA,11,40 targets,1.32,0.364,0.364,-0.0,0.1,,,,9.9,4.0,-1.2,descriptive,5156057
 WR/TE,382,Preston Howard,TE,Maryland,Big Ten,10,30 targets,1.32,0.433,0.441,-0.008,0.072,,,,6.8,4.3,7.4,descriptive,4685393
@@ -881,7 +881,7 @@ WR/TE,400,Colin Chase,WR,Temple,American Athletic,12,59 targets,1.21,0.253,0.246
 WR/TE,401,Javon Robinson,WR,Utah State,Mountain West,11,58 targets,1.21,0.234,0.229,0.005,0.15,,,,10.2,6.4,-5.5,descriptive,5158829
 WR/TE,402,Kevin Roche Jr.,TE,Georgia Tech,ACC,9,56 targets,1.2,0.202,0.193,0.009,0.149,,,,7.4,2.5,3.9,descriptive,5215629
 WR/TE,403,A.J. Little,WR,Southern Miss,Sun Belt,10,35 targets,1.19,0.381,0.339,0.042,0.078,,,,11.4,4.2,-2.5,descriptive,5153318
-WR/TE,404,Micah Hudson,WR,Texas Tech,Big 12,11,38 targets,1.18,0.377,0.341,0.036,0.109,,,,14.1,4.3,-3.9,descriptive,5079492
+WR/TE,404,Micah Hudson,WR,Texas Tech,Big 12,11,38 targets,1.18,0.377,0.341,0.036,0.109,,,,14.8,4.1,-4.2,descriptive,5079492
 WR/TE,405,Braylon Staley,WR,Tennessee,SEC,12,75 targets,1.16,0.146,0.186,-0.04,0.234,,,,6.8,4.3,2.4,descriptive,5132629
 WR/TE,406,Isaiah Johnson,WR,Cincinnati,Big 12,12,47 targets,1.16,0.354,0.296,0.058,0.137,,,,7.3,6.5,-1.7,descriptive,5225509
 WR/TE,407,Kameran Shanks,WR,Wake Forest,ACC,12,40 targets,1.15,0.44,0.346,0.094,0.111,,,,9.9,5.3,-0.6,descriptive,5121666
@@ -890,7 +890,7 @@ WR/TE,409,Jeremiah Hasley,TE,Duke,ACC,12,74 targets,1.15,0.245,0.187,0.058,0.187
 WR/TE,410,Braylon Isom,WR,Miami (OH),Mid-American,11,48 targets,1.15,0.307,0.263,0.044,0.151,,,,15.4,2.9,-3.7,descriptive,5141795
 WR/TE,411,Isaiah Horton,WR,Texas A&M,SEC,12,74 targets,1.14,0.116,0.185,-0.069,0.192,,,,12.6,2.3,-7.1,descriptive,4685383
 WR/TE,412,Cam Thompson,WR,Northern Illinois,Mid-American,7,29 targets,1.14,0.214,0.275,-0.061,0.067,,,,12.7,2.3,-1.1,descriptive,5083748
-WR/TE,413,DJ Darling,WR,New Mexico,Mountain West,11,32 targets,1.12,0.458,0.385,0.073,0.119,,,,17.6,4.2,4.5,descriptive,5282659
+WR/TE,413,DJ Darling,WR,New Mexico,Mountain West,11,32 targets,1.12,0.458,0.385,0.073,0.119,,,,17.8,4.2,1.8,descriptive,5282659
 WR/TE,414,Tiaquelin Mims,WR,UAB,American Athletic,12,55 targets,1.12,0.295,0.244,0.051,0.168,,,,10.5,5.8,-6.5,descriptive,5092470
 WR/TE,415,Moussa Barry,WR,Western Kentucky,Conference USA,12,42 targets,1.11,0.33,0.317,0.013,0.09,,,,11.6,3.8,0.3,descriptive,5095915
 WR/TE,416,Caden Piening,TE,UCF,Big 12,12,37 targets,1.1,0.309,0.358,-0.049,0.095,,,,7.8,3.7,-4.0,descriptive,5148656
@@ -925,12 +925,12 @@ WR/TE,444,Jamarion McDougle,WR,Ball State,Mid-American,12,63 targets,0.97,0.163,
 WR/TE,445,Jaden Bray,WR,West Virginia,Big 12,8,27 targets,0.94,0.296,0.279,0.017,0.093,,,,15.0,4.9,-5.7,descriptive,4683719
 WR/TE,446,EJ Reid,WR,UAB,American Athletic,12,54 targets,0.94,0.239,0.209,0.03,0.165,,,,6.9,5.0,0.2,descriptive,5219011
 WR/TE,447,Jayden McGowan,WR,Baylor,Big 12,10,33 targets,0.94,0.267,0.285,-0.018,0.068,,,,15.6,9.5,-8.3,descriptive,4883774
-WR/TE,448,Ben Ford,WR,Boise State,Mountain West,10,25 targets,0.94,0.439,0.376,0.063,0.07,,,,8.8,1.5,10.1,descriptive,4714341
+WR/TE,448,Ben Ford,WR,Boise State,Mountain West,10,25 targets,0.94,0.439,0.376,0.063,0.07,,,,9.0,1.4,9.0,descriptive,4714341
 WR/TE,449,Jaylen Hampton,WR,Charlotte,American Athletic,10,52 targets,0.9,0.2,0.174,0.026,0.138,,,,9.5,3.6,-14.1,descriptive,5156879
 WR/TE,450,Drew Wagner,WR,Northwestern,Big Ten,12,55 targets,0.9,0.179,0.196,-0.017,0.162,,,,4.9,4.1,7.9,descriptive,5222752
 WR/TE,451,Devin Mccuin,WR,Ohio State,Big Ten,11,57 targets,0.88,0.098,0.17,-0.072,0.141,,,,12.6,3.6,2.4,descriptive,5076952
 WR/TE,452,Javarius Green,WR,Boston College,ACC,12,66 targets,0.88,0.218,0.16,0.059,0.194,,,,6.5,6.7,-8.7,descriptive,5146747
-WR/TE,453,Andre Greene Jr.,WR,Georgia Southern,Sun Belt,12,59 targets,0.88,0.156,0.178,-0.023,0.132,,,,10.1,3.3,-1.6,descriptive,4685364
+WR/TE,453,Andre Greene Jr.,WR,Georgia Southern,Sun Belt,12,59 targets,0.88,0.156,0.178,-0.023,0.132,,,,10.0,3.2,-2.7,descriptive,4685364
 WR/TE,454,Zion Taylor,WR,Western Kentucky,Conference USA,10,37 targets,0.87,0.234,0.236,-0.002,0.079,,,,5.7,6.7,0.7,descriptive,4921322
 WR/TE,455,Dominique McKenzie,WR,San José State,Mountain West,9,27 targets,0.87,0.28,0.29,-0.01,0.06,,,,17.7,5.2,-15.6,descriptive,5219662
 WR/TE,456,Carson Kent,TE,Pittsburgh,ACC,12,53 targets,0.87,0.304,0.196,0.108,0.127,,,,4.7,5.8,-5.7,descriptive,5083135
@@ -947,10 +947,10 @@ WR/TE,466,Tastean Reddicks,WR,UNLV,Mountain West,10,41 targets,0.79,0.187,0.192,
 WR/TE,467,Jovanni Bermudez,WR,Temple,American Athletic,11,51 targets,0.78,0.109,0.168,-0.059,0.169,,,,11.1,6.4,-10.9,descriptive,4726152
 WR/TE,468,Carver Cheeks,WR,UTEP,Conference USA,11,43 targets,0.78,0.204,0.199,0.006,0.139,,,,11.9,4.3,1.6,descriptive,5168770
 WR/TE,469,Brayden Trimble,WR,Illinois,Big Ten,12,50 targets,0.77,0.152,0.184,-0.032,0.126,,,,9.1,6.1,-2.7,descriptive,5211769
-WR/TE,470,Ronnel Johnson,WR,Jacksonville State,Conference USA,12,41 targets,0.75,0.233,0.221,0.012,0.121,,,,11.2,3.5,-10.0,descriptive,5161162
+WR/TE,470,Ronnel Johnson,WR,Jacksonville State,Conference USA,12,41 targets,0.75,0.233,0.221,0.012,0.121,,,,11.5,3.5,-10.8,descriptive,5161162
 WR/TE,471,Juju Preston,WR,Clemson,ACC,9,27 targets,0.75,0.257,0.251,0.006,0.067,,,,6.3,5.9,-6.8,descriptive,5156116
 WR/TE,472,Bert Emanuel Jr.,WR,San Diego State,Mountain West,8,25 targets,0.74,0.314,0.236,0.078,0.073,,,,15.4,5.7,5.0,descriptive,4916888
-WR/TE,473,Darius Cannon,WR,Jacksonville State,Conference USA,12,48 targets,0.74,0.242,0.184,0.057,0.141,,,,6.4,8.6,4.3,descriptive,5160197
+WR/TE,473,Darius Cannon,WR,Jacksonville State,Conference USA,12,48 targets,0.74,0.242,0.184,0.057,0.141,,,,5.5,8.7,6.0,descriptive,5160197
 WR/TE,474,Isaiah Thacker,WR,Ball State,Mid-American,9,37 targets,0.73,0.213,0.178,0.035,0.094,,,,9.3,7.5,-7.8,descriptive,5078053
 WR/TE,475,Clint Walker,TE,Buffalo,Mid-American,11,43 targets,0.73,0.169,0.187,-0.018,0.12,,,,7.4,2.9,-8.3,descriptive,5387612
 WR/TE,476,Anthony Ivey,WR,San José State,Mountain West,11,30 targets,0.72,0.27,0.264,0.006,0.067,,,,12.8,3.4,-1.8,descriptive,4685396
@@ -1027,7 +1027,7 @@ WR/TE,546,Charlie Coenen,WR,Wyoming,Mountain West,12,32 targets,-0.14,0.049,-0.0
 WR/TE,547,Raiden Vines-Bright,WR,Arizona State,Big 12,10,30 targets,-0.16,-0.064,-0.052,-0.012,0.066,,,,9.7,7.1,-8.9,descriptive,5164362
 WR/TE,548,Zion Ragins,WR,Mississippi State,SEC,12,51 targets,-0.16,-0.131,-0.038,-0.093,0.126,,,,11.5,3.6,-11.3,descriptive,5079643
 WR/TE,549,Justin Ruffin Jr.,WR,Central Michigan,Mid-American,9,38 targets,-0.17,0.03,-0.041,0.071,0.137,,,,9.2,5.6,-8.2,descriptive,5295488
-WR/TE,550,Jordan Napier,WR,San Diego State,Mountain West,12,40 targets,-0.18,-0.023,-0.053,0.03,0.117,,,,9.2,7.0,-11.8,descriptive,4918108
+WR/TE,550,Jordan Napier,WR,San Diego State,Mountain West,12,40 targets,-0.18,-0.023,-0.053,0.03,0.117,,,,9.4,6.9,-12.8,descriptive,4918108
 WR/TE,551,Terrell Crosby Jr.,WR,Toledo,Mid-American,10,38 targets,-0.21,0.061,-0.055,0.115,0.102,,,,7.6,7.2,5.4,descriptive,4812374
 WR/TE,552,Nyziah Hunter,WR,Nebraska,Big Ten,12,40 targets,-0.24,-0.056,-0.071,0.015,0.095,,,,3.0,5.5,7.6,descriptive,5078312
 WR/TE,553,Connor Cravaack,TE,Akron,Mid-American,11,27 targets,-0.29,-0.108,-0.119,0.011,0.072,,,,2.8,4.8,11.4,descriptive,5157315
