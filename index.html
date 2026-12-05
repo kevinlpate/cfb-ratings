@@ -94,7 +94,7 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
 .cf [data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
 .cf .grade { display: inline-block; min-width: 2.1em; text-align: center; font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); padding: 1px 6px; border: 1.5px solid var(--cds-chart-muted); border-radius: var(--cds-radius); vertical-align: middle; }
 .cf .tp-defs { margin-top: var(--cds-gap-md); } .cf .tp-defs summary { cursor: pointer; color: var(--color-fg); } .cf .tp-defs p { margin: var(--cds-gap-sm) 0 0; }
-.cf .lolli { min-height: 360px; }
+.cf .lolli { min-height: 500px; } .cf .lolli-s { min-height: 200px; }
 .cf .tp-range[hidden] { display: none; }
 .cf .fail { display: flex; align-items: center; justify-content: center; gap: var(--cds-gap-xs); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); min-height: 4rem; }
 .cf .fail::before { content: ""; width: .375rem; height: .375rem; border-radius: 50%; background: var(--color-bad); }
@@ -436,11 +436,15 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
       <div><h3 class="note">Offense</h3><div class="chartbox lolli" data-draw="tp-ochart" data-source="team_stats"></div></div>
       <div><h3 class="note">Defense</h3><div class="chartbox lolli" data-draw="tp-dchart" data-source="team_stats"></div></div>
     </div>
+    <div class="two" style="margin-top: var(--cds-gap-md)">
+      <div><h3 class="note">Margins (offense minus what the defense allows)</h3><div class="chartbox lolli lolli-s" data-draw="tp-nchart" data-source="team_stats"></div></div>
+      <div></div>
+    </div>
     <details class="note tp-defs">
       <summary>What each row means</summary>
-      <p><b>The five factors</b> (Bill Connelly's): efficiency, explosiveness, finishing drives, field position and turnovers. <b>Success rate</b> = plays that gain 50% of the yards needed on 1st down, 70% on 2nd, all of them on 3rd or 4th (touchdowns count). <b>Explosive plays</b> = plays of 20+ yards. <b>Points per trip inside the 40</b> = points on drives that reached the opponent's 40 (touchdown 7, field goal 3). <b>Starting field position</b> = average start of a drive, in yards from the team's own goal line. <b>Turnovers</b> = interceptions plus fumbles lost.</p>
-      <p><b>Pass / rush EPA</b> = expected points added per dropback (sacks included) and per designed run, not adjusted for opponents. <b>Sack rate</b> = sacks per dropback. <b>Stuff rate</b> = runs stopped at or behind the line. <b>Scoring vs opponents' usual</b> = points per drive compared with what each opponent allowed (offense) or scored (defense) per drive in its other games that season: +20% means 20% more than those defenses usually give up. <b>Early-down pass rate</b> is style, not quality, so it has no grade. Defense rows are what opponents did against this defense; its grades are higher when opponents did worse.</p>
-      <p>Grades: A+ = 97th percentile and up, A 92nd, A− 87th, B+ 80th, B 70th, B− 62nd, C+ 54th, C 42nd, C− 34th, D+ 25th, D 15th, D− 8th, F below. Custom weeks: offense and defense are EPA per play adjusted for each opponent's season average and percentiles compare with FBS teams that played 3+ FBS games in the same weeks.</p>
+      <p><b>The five factors</b> (Bill Connelly's): efficiency, explosiveness, finishing drives, field position and turnovers. <b>Success rate</b> = plays that gain 50% of the yards needed on 1st down, 70% on 2nd, all of them on 3rd or 4th (touchdowns count). <b>Explosive plays</b> = plays of 20+ yards. <b>Scoring chances</b> = drives that reached the opponent's 40 or scored (close to Parker Fleming's Eckel drives, which also need a first down inside the 40); <b>points per scoring chance</b> = points on those drives (touchdown 7, field goal 3). <b>Late downs</b> = 3rd and 4th downs, converted when the play gains the line to gain or scores. <b>Early-down EPA</b> = EPA per play on 1st and 2nd down. <b>Starting field position</b> = average start of a drive, in yards from the team's own goal line. <b>Turnovers</b> = interceptions plus fumbles lost.</p>
+      <p><b>EPA per dropback / run</b> = expected points added per dropback (sacks included) and per designed run, not adjusted for opponents; the success rates are split the same way. <b>Sack rate</b> = sacks per dropback. <b>Stuff rate</b> = runs stopped at or behind the line. <b>Scoring vs opponents' usual</b> = points per drive compared with what each opponent allowed (offense) or scored (defense) per drive in its other games that season: +20% means 20% more than those defenses usually give up. <b>Early-down pass rate</b> is style, not quality, so it has no grade. Defense rows are what opponents did against this defense; its grades are higher when opponents did worse.</p>
+      <p><b>Margins</b> = the offense's number minus the same number for its opponents (turnovers: takeaways minus giveaways). The # beside each grade is the team's rank among FBS teams. Grades: A+ = 97th percentile and up, A 92nd, A− 87th, B+ 80th, B 70th, B− 62nd, C+ 54th, C 42nd, C− 34th, D+ 25th, D 15th, D− 8th, F below. Custom weeks: offense and defense are EPA per play adjusted for each opponent's season average and percentiles compare with FBS teams that played 3+ FBS games in the same weeks.</p>
     </details>
   </section>
 
@@ -1023,7 +1027,7 @@ const TP = (() => {
     if (m === 'range') { const [a, b] = rng(); return { rows: out.filter((r) => { const k = key(n(r.season), wk(r)); return k >= a && k <= b; }), status }; }
     return { rows: out, status };
   }
-  const SUMS = ['plays', 'epa', 'epa_adj', 'pass_plays', 'pass_epa', 'rush_plays', 'rush_epa', 'succ', 'expl', 'third', 'third_conv', 'sacks', 'stuffs', 'ed', 'ed_pass', 'to', 'drives', 'dpts', 'xpts', 'start_ytg', 'trips', 'trip_pts'];
+  const SUMS = ['plays', 'epa', 'epa_adj', 'pass_plays', 'pass_epa', 'rush_plays', 'rush_epa', 'succ', 'expl', 'third', 'third_conv', 'sacks', 'stuffs', 'ed', 'ed_pass', 'to', 'late', 'late_conv', 'pass_succ', 'rush_succ', 'ed_epa', 'drives', 'dpts', 'xpts', 'start_ytg', 'trips', 'trip_pts'];
   function totals(rows) {
     const T = new Map();
     for (const r of rows) {
@@ -1042,8 +1046,11 @@ const TP = (() => {
         x[s + '_rush'] = v('rush_epa') / v('rush_plays'); x[s + '_third'] = v('third_conv') / v('third'); x[s + '_sack'] = v('sacks') / v('pass_plays');
         x[s + '_stuff'] = v('stuffs') / v('rush_plays'); x[s + '_eff'] = v('dpts') / v('xpts') - 1; x[s + '_edp'] = v('ed_pass') / v('ed');
         x[s + '_adj'] = v('epa_adj') / v('plays'); x[s + '_ppd'] = v('dpts') / v('drives');
+        x[s + '_psr'] = v('pass_succ') / v('pass_plays'); x[s + '_rsr'] = v('rush_succ') / v('rush_plays'); x[s + '_ede'] = v('ed_epa') / v('ed');
+        x[s + '_late'] = v('late_conv') / v('late'); x[s + '_opp'] = v('trips') / v('drives');
       }
       x.tempo = (t.o_plays || 0) / t.g; x.net = x.o_adj - x.d_adj;
+      x.m_sr = x.o_succ - x.d_succ; x.m_ppd = x.o_ppd - x.d_ppd; x.m_fp = x.o_fp - x.d_fp; x.m_to = x.d_to - x.o_to; x.m_opp = x.o_opp - x.d_opp;
       M.push(x);
     }
     return M;
@@ -1064,15 +1071,23 @@ const TP = (() => {
   }
   // [label, key, format, lowIsGood (null = style, no grade)]
   const f2 = (v) => sgn(v, 2), fp = (v) => (Number.isFinite(v) ? 'own ' + v.toFixed(1) : '—'), f1p = (v) => pct(v, 1), fe = (v) => (Number.isFinite(v) ? (v >= 0 ? '+' : '−') + Math.round(100 * Math.abs(v)) + '%' : '—');
-  const OFF = [['Success rate', 'o_succ', f1p, false], ['Explosive plays (20+ yds)', 'o_expl', f1p, false], ['Points per trip inside the 40', 'o_ptrip', (v) => (Number.isFinite(v) ? v.toFixed(2) : '—'), false],
-    ['Starting field position', 'o_fp', fp, false], ['Turnovers per game', 'o_to', (v) => (Number.isFinite(v) ? v.toFixed(1) : '—'), true],
-    ['Pass EPA per dropback', 'o_pass', f2, false], ['Rush EPA per carry', 'o_rush', f2, false], ['3rd-down conversions', 'o_third', f1p, false],
-    ['Sack rate', 'o_sack', f1p, true], ['Stuff rate', 'o_stuff', f1p, true], ["Scoring vs opponents' usual", 'o_eff', fe, false], ['Early-down pass rate (style)', 'o_edp', f1p, null]];
-  const DEF = [['Opp. success rate', 'd_succ', f1p, true], ['Opp. explosive plays', 'd_expl', f1p, true], ['Opp. points per trip inside the 40', 'd_ptrip', (v) => (Number.isFinite(v) ? v.toFixed(2) : '—'), true],
-    ['Opp. starting field position', 'd_fp', fp, true], ['Takeaways per game', 'd_to', (v) => (Number.isFinite(v) ? v.toFixed(1) : '—'), false],
-    ['Opp. pass EPA per dropback', 'd_pass', f2, true], ['Opp. rush EPA per carry', 'd_rush', f2, true], ['Opp. 3rd-down conversions', 'd_third', f1p, true],
-    ['Sack rate (defense)', 'd_sack', f1p, false], ['Stuff rate (defense)', 'd_stuff', f1p, false], ["Opp. scoring vs their usual", 'd_eff', fe, true], ['Opp. early-down pass rate (style)', 'd_edp', f1p, null]];
-  return { n, grade, gcol, ord, wk, key, SEASONS, CUR, mode, rng, pct, sgn, data, pctOf, OFF, DEF };
+  const f2s = (v) => (Number.isFinite(v) ? v.toFixed(2) : '—'), f1 = (v) => (Number.isFinite(v) ? v.toFixed(1) : '—');
+  const pp = (v) => (Number.isFinite(v) ? (v >= 0 ? '+' : '−') + (100 * Math.abs(v)).toFixed(1) + ' pts' : '—');
+  const OFF = [['Success rate', 'o_succ', f1p, false], ['Success rate: dropbacks', 'o_psr', f1p, false], ['Success rate: runs', 'o_rsr', f1p, false],
+    ['Explosive plays (20+ yds)', 'o_expl', f1p, false], ['EPA per dropback', 'o_pass', f2, false], ['EPA per run', 'o_rush', f2, false],
+    ['Early-down EPA per play', 'o_ede', f2, false], ['Late-down conversions (3rd & 4th)', 'o_late', f1p, false],
+    ['Scoring chances per drive', 'o_opp', f1p, false], ['Points per scoring chance', 'o_ptrip', f2s, false], ['Points per drive', 'o_ppd', f2s, false],
+    ['Starting field position', 'o_fp', fp, false], ['Turnovers per game', 'o_to', f1, true], ['Sack rate', 'o_sack', f1p, true], ['Stuff rate', 'o_stuff', f1p, true],
+    ["Scoring vs opponents' usual", 'o_eff', fe, false], ['Early-down pass rate (style)', 'o_edp', f1p, null]];
+  const DEF = [['Opp. success rate', 'd_succ', f1p, true], ['Opp. success rate: dropbacks', 'd_psr', f1p, true], ['Opp. success rate: runs', 'd_rsr', f1p, true],
+    ['Opp. explosive plays', 'd_expl', f1p, true], ['Opp. EPA per dropback', 'd_pass', f2, true], ['Opp. EPA per run', 'd_rush', f2, true],
+    ['Opp. early-down EPA per play', 'd_ede', f2, true], ['Opp. late-down conversions', 'd_late', f1p, true],
+    ['Opp. scoring chances per drive', 'd_opp', f1p, true], ['Opp. points per scoring chance', 'd_ptrip', f2s, true], ['Opp. points per drive', 'd_ppd', f2s, true],
+    ['Opp. starting field position', 'd_fp', fp, true], ['Takeaways per game', 'd_to', f1, false], ['Sack rate (defense)', 'd_sack', f1p, false], ['Stuff rate (defense)', 'd_stuff', f1p, false],
+    ["Opp. scoring vs their usual", 'd_eff', fe, true], ['Opp. early-down pass rate (style)', 'd_edp', f1p, null]];
+  const NET = [['EPA per play margin (opp.-adjusted)', 'net', (v) => sgn(v, 3), false], ['Success rate margin', 'm_sr', pp, false], ['Points per drive margin', 'm_ppd', (v) => sgn(v, 2), false],
+    ['Scoring chances per drive margin', 'm_opp', pp, false], ['Net field position (yards)', 'm_fp', (v) => sgn(v, 1), false], ['Turnover margin per game', 'm_to', (v) => sgn(v, 1), false]];
+  return { n, grade, gcol, ord, wk, key, SEASONS, CUR, mode, rng, pct, sgn, data, pctOf, OFF, DEF, NET };
 })();
 const pickedTeam = (rows) => { const t = dash.params().team; return rows.find((r) => r.team === t) || rows.find((r) => r.team === 'Georgia') || rows[0]; };
 const teamName = () => { const h = CF.rowsOf('team_history'); if (!h || !h.length) return null; const t = dash.params().team; return h.some((r) => r.team === t) ? t : 'Georgia'; };
@@ -1151,8 +1166,9 @@ function lolli(box, list) {
   const D = TP.data();
   if (D.status === 'error') { const d = document.createElement('div'); d.className = 'fail'; d.textContent = 'Failed to load team stats'; box.append(d); return; }
   if (D.status !== 'ok' || !D.me) return;
-  const rows = list.map(([label, k, fmt, low]) => ({ label, v: D.me[k], txt: fmt(D.me[k]), p: low === null ? NaN : TP.pctOf(D.pool, k, D.me[k], low), style: low === null }));
-  const W = Math.max(280, box.clientWidth || 600), rh = 28, top = 20, R = 96;
+  const rows = list.map(([label, k, fmt, low]) => ({ label, v: D.me[k], txt: fmt(D.me[k]), p: low === null ? NaN : TP.pctOf(D.pool, k, D.me[k], low), style: low === null,
+    rk: (low === null || !Number.isFinite(D.me[k])) ? '' : '#' + (1 + D.pool.filter((x) => Number.isFinite(x[k]) && (low ? x[k] < D.me[k] : x[k] > D.me[k])).length) }));
+  const W = Math.max(280, box.clientWidth || 600), rh = 28, top = 20, R = 140;
   const svg = d3.select(box).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${top + rows.length * rh + 4}`).attr('role', 'img').attr('aria-label', 'Percentile among FBS teams for each stat');
   const probe = svg.append('text').attr('class', 'lab'); let L = 0; rows.forEach((r) => { probe.text(r.label); L = Math.max(L, probe.node().getComputedTextLength()); }); probe.remove();
   L = Math.min(L + 12, W * 0.48);
@@ -1171,14 +1187,16 @@ function lolli(box, list) {
       gr.append('circle').attr('cx', x(r.p)).attr('cy', y).attr('r', 6).style('fill', col);
     } else gr.append('text').attr('class', 'ax').attr('x', x(0)).attr('y', y + 4).text('style, not graded');
     gr.append('text').attr('class', 'lab').attr('x', W - R + 10).attr('y', y + 4).style('fill', col).style('font-weight', 600).text(r.style ? '' : g);
+    gr.append('text').attr('class', 'ax').attr('x', W - R + 36).attr('y', y + 4).text(r.rk);
     gr.append('text').attr('class', 'lab').attr('x', W).attr('y', y + 4).attr('text-anchor', 'end').text(r.txt);
     gr.append('rect').attr('x', 0).attr('y', y - rh / 2).attr('width', W).attr('height', rh).style('fill', 'transparent')
-      .on('mousemove', (ev) => { const [mx, my] = d3.pointer(ev, box); tip.style('display', null).style('left', Math.min(mx + 12, W - 180) + 'px').style('top', (my + 12) + 'px').text(r.label + ': ' + r.txt + (r.style ? '' : ' · ' + TP.ord(r.p) + ' · ' + g)); })
+      .on('mousemove', (ev) => { const [mx, my] = d3.pointer(ev, box); tip.style('display', null).style('left', Math.min(mx + 12, W - 180) + 'px').style('top', (my + 12) + 'px').text(r.label + ': ' + r.txt + (r.style ? '' : ' · ' + r.rk.replace('#', 'No. ') + ' of ' + D.pool.length + ' · ' + TP.ord(r.p) + ' · ' + g)); })
       .on('mouseleave', () => tip.style('display', 'none'));
   });
 }
 dash.draw('tp-ochart', (box) => lolli(box, TP.OFF));
 dash.draw('tp-dchart', (box) => lolli(box, TP.DEF));
+dash.draw('tp-nchart', (box) => lolli(box, TP.NET));
 
 // rating by season
 dash.draw('th-chart', (box) => {
