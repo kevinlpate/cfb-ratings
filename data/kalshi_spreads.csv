@@ -1,3 +1,2 @@
 game_id,day,time_et,game,qb_flag,vegas_line,our_line,bet,price,fair_vegas,gap_vs_vegas,our_cover,volume,state,asof_utc
-401874421,Sat Dec 12,12:00 PM,TBD vs TBD,,,,,,,,,,no Vegas line,2026-12-06T03:48:57+00:00
-401862844,Sat Dec 12,3:00 PM,Navy vs Army,,Army -1.5,,Army +1.5,0.52,0.569,0.029,,2306.14,live,2026-12-06T03:48:57+00:00
+401862844,Sat Dec 12,3:00 PM,Navy vs Army,,Navy +1.5,Navy -1.0,Army +1.5,0.51,0.569,0.039,0.5,2340.74,live,2026-12-06T15:57:51+00:00

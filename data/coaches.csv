@@ -1,132 +1,132 @@
 team,hc,seasons,teams,wins,losses,cewae_avg,cewae_l_avg,cewae_shrunk,cewae_last4,war_avg,beyond_per12,beyond_per12_raw,close_w,close_l,recruiting,oc,oc_is_hc,oc_seasons,ocwae,dc,dc_is_hc,dc_seasons,dcwae
-Indiana,Curt Cignetti,5,"Indiana, James Madison",56.0,9.0,4.391,4.55,2.745,4.391,7.023,0.311,1.267,16.0,4.0,-0.243,Mike Shanahan,False,4.0,0.053,Bryant Haines,False,3.0,0.789
-Michigan,Kyle Whittingham,11,"Michigan, Utah",96.0,49.0,1.982,2.078,1.557,1.116,4.614,0.335,0.797,27.0,29.0,-0.301,Jason Beck,False,3.0,0.023,Jay Hill,False,4.0,-0.164
-Louisville,Jeff Brohm,11,"Louisville, Purdue, Western Kentucky",90.0,52.0,1.764,1.85,1.386,1.243,4.396,0.113,0.272,30.0,30.0,0.104,Brian Brohm,False,8.0,0.021,Mark Ivey,False,,
-UCLA,Bob Chesney,3,"James Madison, UCLA",31.0,8.0,2.754,2.782,1.377,2.754,5.386,0.099,0.608,6.0,3.0,-0.56,Dean Kennedy,False,2.0,0.009,Colin Hitschler,False,1.0,0.434
-Iowa,Kirk Ferentz,11,Iowa,102.0,43.0,1.747,2.116,1.373,0.728,4.379,0.738,1.756,34.0,26.0,,Tim Lester,False,3.0,-0.0,Phil Parker,False,10.0,0.668
-Florida,Jon Sumrall,5,"Florida, Troy, Tulane",51.0,17.0,2.191,2.487,1.369,2.191,4.823,0.429,1.691,19.0,4.0,0.039,Buster Faulkner,False,8.0,0.034,Brad White,False,6.0,0.048
-Georgia,Kirby Smart,10,Georgia,120.0,20.0,1.763,1.934,1.356,2.321,4.395,0.397,0.964,24.0,12.0,0.405,Mike Bobo,False,4.0,0.027,Glenn Schumann,False,4.0,0.257
-Oregon,Dan Lanning,5,Oregon,56.0,12.0,2.043,2.097,1.277,2.043,4.674,0.25,0.987,13.0,7.0,0.278,Drew Mehringer,False,1.0,-0.023,Chris Hampton,False,2.0,0.063
-Tennessee,Josh Heupel,8,"Tennessee, UCF",77.0,26.0,1.671,1.668,1.215,1.529,4.303,0.102,0.3,13.0,13.0,-0.047,Joey Halzle,False,3.0,0.031,Jim Knowles,False,10.0,0.784
-LSU,Lane Kiffin,9,"Florida Atlantic, LSU, Ole Miss",86.0,32.0,1.614,1.707,1.211,2.0,4.246,0.116,0.313,17.0,15.0,0.06,Charlie Weis Jr.,False,6.0,0.028,Blake Baker,False,8.0,0.274
-Alabama,Kalen DeBoer,5,"Alabama, Washington",54.0,14.0,1.845,2.194,1.153,1.845,4.476,0.413,1.628,18.0,8.0,-0.183,Ryan Grubb,False,5.0,0.026,Kane Wommack,False,4.0,0.364
-Ohio State,Ryan Day,8,Ohio State,93.0,16.0,1.457,1.757,1.06,1.457,4.089,0.156,0.443,11.0,9.0,0.017,Arthur Smith,False,,,Matt Patricia,False,1.0,0.329
-Boise State,Spencer Danielson,3,Boise State,31.0,9.0,1.891,2.026,0.945,1.891,4.523,0.163,0.978,7.0,3.0,-0.393,Nate Potter,False,1.0,-0.002,Erick Chinander,False,1.0,0.255
-BYU,Kalani Sitake,10,BYU,82.0,46.0,1.21,1.219,0.931,1.85,3.842,0.317,0.813,30.0,23.0,0.156,Aaron Roderick,False,7.0,0.008,Kelly Poppings,False,,
-Missouri,Eli Drinkwitz,7,"App State, Missouri",61.0,30.0,1.328,1.523,0.93,0.875,3.96,0.237,0.758,18.0,14.0,0.343,Chip Lindsey,False,9.0,0.014,Corey Batoon,False,7.0,0.622
-USC,Lincoln Riley,9,"Oklahoma, USC",91.0,29.0,1.219,1.403,0.914,0.388,3.851,0.341,0.908,34.0,15.0,-0.141,Luke Huard,False,1.0,0.021,Gary Patterson,False,,
-Clemson,Dabo Swinney,11,Clemson,124.0,29.0,1.14,1.568,0.896,-0.185,3.772,0.384,0.886,34.0,14.0,,Chad Morris,False,,,Tom Allen,False,4.0,0.369
-Minnesota,PJ Fleck,11,"Minnesota, Western Michigan",89.0,52.0,1.135,1.2,0.892,0.349,3.767,0.347,0.839,32.0,18.0,0.442,Greg Harbaugh Jr.,False,2.0,-0.008,Danny Collins,False,1.0,-0.106
-Liberty,Jamey Chadwell,8,"Coastal Carolina, Liberty",64.0,36.0,1.214,1.179,0.883,1.42,3.845,0.093,0.278,21.0,18.0,0.068,Newland Isaac,False,5.0,0.019,Shawn Quinn,False,,
-Kennesaw State,Jerry Mack,2,Kennesaw State,16.0,10.0,2.181,2.274,0.872,2.181,4.813,0.089,0.773,8.0,4.0,0.185,Mitch Militello,False,1.0,0.003,Marc Mattoli,False,1.0,0.053
-Texas A&M,Mike Elko,5,"Duke, Texas A&M",40.0,24.0,1.375,1.455,0.859,1.375,4.006,0.165,0.679,11.0,11.0,-0.154,Holmon Wiggins,False,,,Lyle Hemphill,False,3.0,0.31
-SMU,Rhett Lashlee,5,SMU,45.0,21.0,1.268,1.37,0.792,1.268,3.899,0.091,0.368,10.0,11.0,0.451,Rob likens,False,,,Maurice Crum Jr.,False,1.0,-0.139
-UConn,Jason Candle,10,"Toledo, UConn",81.0,48.0,0.975,0.998,0.75,0.97,3.607,-0.037,-0.093,21.0,25.0,-0.015,Nunzio Campanile,False,,,Ryan Manalac,False,,
-Notre Dame,Marcus Freeman,5,Notre Dame,54.0,12.0,1.147,1.15,0.717,1.147,3.779,0.126,0.507,8.0,8.0,-0.01,Mike Denbrock,False,7.0,0.04,Chris Ash,False,1.0,0.131
-New Mexico,Jason Eck,2,New Mexico,19.0,6.0,1.77,1.818,0.708,1.77,4.402,0.079,0.707,7.0,4.0,0.229,Luke Schleusner,False,1.0,0.004,Spence Nowinsky,False,5.0,0.226
-Penn State,Matt Campbell,11,"Iowa State, Penn State, Toledo",80.0,58.0,0.871,0.946,0.684,0.753,3.503,0.063,0.153,29.0,37.0,0.248,Taylor Mouser,False,2.0,0.006,D'Anton Lynn,False,3.0,-0.122
-Florida State,Mike Norvell,10,"Florida State, Memphis",78.0,51.0,0.847,0.995,0.651,0.03,3.478,0.054,0.136,23.0,22.0,-0.475,Tim Harris Jr.,False,1.0,0.01,Tony White,False,5.0,0.325
-Memphis,Charles Huff,6,"Marshall, Memphis, Southern Miss",47.0,30.0,0.937,0.882,0.624,1.018,3.568,0.002,0.009,16.0,10.0,-0.086,Kevin Decker,False,4.0,0.001,Lance Guidery,False,,
-UTSA,Jeff Traylor,6,UTSA,56.0,23.0,0.913,1.229,0.608,0.147,3.545,0.321,1.133,21.0,10.0,-0.128,Rick Bowie,False,1.0,0.004,Jess Loepp,False,2.0,0.17
-Pittsburgh,Pat Narduzzi,11,Pittsburgh,80.0,62.0,0.705,0.552,0.554,0.253,3.337,-0.028,-0.068,30.0,31.0,,Kade Bell,False,2.0,-0.006,Cory Sanders,False,,
-Texas Tech,Joey McGuire,5,Texas Tech,46.0,19.0,0.873,1.011,0.545,0.873,3.505,0.235,0.96,16.0,5.0,0.367,Mack Leftwich,False,3.0,0.018,Shiel Wood,False,3.0,0.489
-Virginia Tech,James Franklin,11,"Penn State, Virginia Tech",103.0,43.0,0.688,0.939,0.54,0.783,3.32,0.285,0.676,24.0,26.0,1.191,Ty Howle,False,,,Brent Pry,False,5.0,0.79
-Southern Miss,Blake Anderson,9,"Arkansas State, Southern Miss, Utah State",67.0,49.0,0.717,0.838,0.537,-0.237,3.349,0.141,0.383,19.0,16.0,0.032,Kyle Cefalo,False,2.0,0.007,Joe Bolden,False,,
-Arkansas,Ryan Silverfield,6,"Arkansas, Memphis",46.0,30.0,0.789,0.745,0.526,1.165,3.421,0.134,0.485,15.0,16.0,0.062,Tim Cramsey,False,7.0,0.023,Ron Roberts,False,6.0,-0.268
-Western Kentucky,Tyson Helton,7,Western Kentucky,56.0,37.0,0.748,0.855,0.524,0.437,3.38,0.099,0.313,15.0,16.0,-0.263,Brodie Reeder,False,,,Davis Merritt,False,,
-UNLV,Dan Mullen,8,"Florida, Mississippi State, UNLV",69.0,35.0,0.708,0.708,0.515,0.614,3.34,0.102,0.297,23.0,16.0,0.292,Corey Dennis,False,1.0,0.013,Paul Guenther,False,1.0,-0.02
-Houston,Willie Fritz,11,"Georgia Southern, Houston, Tulane",79.0,59.0,0.639,0.409,0.502,2.166,3.271,0.106,0.26,29.0,24.0,-0.016,Slade Nagle,False,2.0,0.005,Austin Armstrong,False,5.0,-0.015
-Purdue,Barry Odom,8,"Missouri, Purdue, UNLV",50.0,52.0,0.682,0.422,0.496,0.834,3.313,-0.223,-0.661,11.0,18.0,-0.418,Josh Henson,False,4.0,0.021,Kevin Kane,False,6.0,-0.144
-Wake Forest,Jake Dickert,5,"Wake Forest, Washington State",40.0,23.0,0.751,0.776,0.469,0.751,3.383,0.078,0.327,13.0,10.0,-0.146,Rob Ezell,False,2.0,-0.001,Scottie Hazelton,False,7.0,0.341
-NC State,Dave Doeren,11,NC State,81.0,59.0,0.587,0.56,0.461,0.612,3.219,0.123,0.298,25.0,23.0,,Kurt Roper,False,3.0,0.002,DJ Eliot,False,6.0,-0.042
-Georgia Tech,Brent Key,4,Georgia Tech,26.0,25.0,0.778,0.847,0.445,0.778,3.41,-0.105,-0.517,11.0,9.0,-0.1,George Godsey,False,,,Jason Semore,False,3.0,-0.166
-Wisconsin,Luke Fickell,9,"Cincinnati, Wisconsin",72.0,43.0,0.56,0.65,0.42,-0.672,3.192,0.254,0.695,19.0,10.0,0.047,Jeff Grimes,False,7.0,-0.001,Mike Tressel,False,10.0,0.181
-TCU,Sonny Dykes,10,"California, SMU, TCU",76.0,50.0,0.544,0.871,0.418,0.45,3.176,0.109,0.281,32.0,25.0,-0.194,Gordan Sammis,False,,,Andy Avalos,False,5.0,0.112
-Miami,Mario Cristobal,8,"Miami, Oregon",77.0,30.0,0.534,0.59,0.388,0.088,3.166,0.155,0.445,24.0,18.0,0.302,Shannon Dawson,False,7.0,0.04,Corey Hetherman,False,2.0,0.326
-North Texas,Neal Brown,10,"North Texas, Troy, West Virginia",71.0,52.0,0.459,0.652,0.353,-0.257,3.091,0.236,0.62,30.0,16.0,-0.117,Matt Powledge,False,,,Bradley Dale Peveto,False,3.0,-0.059
-Illinois,Bret Bielema,9,"Arkansas, Illinois",62.0,51.0,0.441,0.432,0.331,1.216,3.073,0.122,0.337,27.0,22.0,-0.153,Barry Lunney,False,4.0,0.02,Bobby Hauck,False,,
-Central Michigan,Matt Drinkall,2,Central Michigan,13.0,12.0,0.777,0.757,0.311,0.777,3.409,0.029,0.26,3.0,4.0,-0.208,Jim Chapin,False,1.0,-0.007,Shawn Cronin,False,,
-Charlotte,Tim Albin,6,"Charlotte, Ohio",36.0,41.0,0.448,0.545,0.299,0.91,3.08,0.083,0.298,14.0,11.0,-0.094,Todd Fitch,False,6.0,-0.051,Nate Faanes,False,1.0,-0.368
-Florida International,Willie Simmons,2,Florida International,12.0,13.0,0.737,0.761,0.295,0.737,3.369,-0.03,-0.27,3.0,5.0,-0.216,Nick Coleman,False,1.0,-0.006,Jovan Dewitt,False,4.0,-0.125
-East Carolina,Blake Harrell,2,East Carolina,16.0,9.0,0.625,0.616,0.25,0.625,3.256,0.046,0.41,7.0,4.0,-0.195,Jordan Davis,False,3.0,0.031,Jordon Hankins,False,1.0,-0.035
-Stanford,Tavita Pritchard,1,Stanford,7.0,5.0,0.968,0.968,0.242,0.968,3.6,0.127,2.242,3.0,0.0,-0.178,Terry Heffernan,False,,,Kris Richard,False,,
-Old Dominion,Ricky Rahne,6,Old Dominion,33.0,42.0,0.35,0.168,0.233,0.455,2.982,-0.258,-0.946,15.0,20.0,-0.273,Kody Cook,False,,,Blake Seiler,False,6.0,0.326
-Miami (OH),Chuck Martin,11,Miami (OH),75.0,67.0,0.294,0.295,0.231,1.256,2.926,0.112,0.269,23.0,31.0,,Chuck Martin,True,,,Bill Brechin,False,4.0,0.08
-Fresno State,Matt Entz,2,Fresno State,15.0,10.0,0.553,0.663,0.221,0.553,3.185,0.136,1.228,3.0,4.0,-0.34,Josh Davis,False,1.0,-0.01,Nick Benedetto,False,2.0,0.275
-Arizona State,Kenny Dillingham,4,Arizona State,28.0,23.0,0.37,0.342,0.211,0.37,3.002,0.018,0.091,13.0,10.0,-0.701,Marcus Arroyo,False,5.0,0.004,Brian Ward,False,10.0,-0.017
-West Virginia,Rich Rodriguez,7,"Arizona, Jacksonville State, West Virginia",44.0,43.0,0.275,0.163,0.192,1.192,2.907,0.064,0.21,16.0,16.0,-0.128,Rich Rodriguez,True,2.0,-0.019,Zac Alley,False,4.0,0.198
-Texas,Steve Sarkisian,7,"Texas, USC",66.0,28.0,0.274,0.199,0.191,1.568,2.905,0.156,0.487,19.0,19.0,0.008,Kyle Flood,False,5.0,0.008,Will Muschamp,False,1.0,-0.057
-Oklahoma,Brent Venables,5,Oklahoma,40.0,24.0,0.282,0.268,0.176,0.282,2.914,0.077,0.316,14.0,12.0,-0.226,Ben Arbuckle,False,4.0,0.011,Todd Bates,False,1.0,0.447
-Jacksonville State,Charles Kelly,2,Jacksonville State,18.0,8.0,0.362,0.399,0.145,0.362,2.994,0.146,1.268,9.0,5.0,0.647,Taylor Housewright,False,,,Brian Williams,False,4.0,0.116
-Duke,Manny Diaz,5,"Duke, Miami",38.0,26.0,0.221,0.266,0.138,1.387,2.853,0.113,0.467,19.0,13.0,-0.096,Jonathan Brewer,False,2.0,0.001,Jonathan Patke,False,3.0,-0.046
-Temple,KC Keeler,4,"Sam Houston, Temple",20.0,28.0,0.221,0.221,0.126,0.221,2.852,0.032,0.163,12.0,13.0,-0.162,Tyler Walker,False,1.0,-0.002,Brian Smith,False,7.0,-0.204
-Auburn,Alex Golesh,4,"Auburn, South Florida",31.0,20.0,0.219,0.26,0.125,0.219,2.851,0.17,0.838,9.0,4.0,-0.492,Joel Gordon,False,3.0,0.01,DJ Durkin,False,6.0,0.332
-Oklahoma State,Eric Morris,4,"North Texas, Oklahoma State",31.0,20.0,0.15,0.329,0.086,0.15,2.781,0.097,0.476,11.0,10.0,-0.368,Sean Brophy,False,,,Skyler Cassity,False,2.0,-0.069
-Texas State,GJ Kinne,4,Texas State,30.0,21.0,0.126,0.051,0.072,0.126,2.758,-0.169,-0.831,8.0,15.0,-0.093,Landon Keopple,False,1.0,0.009,Will Windham,False,2.0,-0.15
-Louisiana,Michael Desormeaux,5,Louisiana,37.0,28.0,0.115,0.236,0.072,0.115,2.747,0.09,0.367,12.0,16.0,-0.244,Tim Legar,False,4.0,-0.008,Jim Salgado,False,2.0,-0.404
-Utah State,Bronco Mendenhall,9,"BYU, New Mexico, Utah State, Virginia",55.0,58.0,0.077,0.239,0.058,-0.334,2.709,0.033,0.092,19.0,21.0,0.219,Robert Anae,False,9.0,0.011,Nick Howell,False,10.0,-0.462
-Nebraska,Matt Rhule,9,"Baylor, Nebraska, Temple",65.0,52.0,0.068,0.128,0.051,-0.948,2.7,-0.105,-0.285,19.0,27.0,-0.08,Dana Holgorsen,False,1.0,0.013,Rob Aurich,False,1.0,0.299
-Western Michigan,Lance Taylor,4,Western Michigan,27.0,23.0,0.045,0.071,0.026,0.045,2.677,0.169,0.846,9.0,8.0,-0.564,Walt Bell,False,6.0,-0.013,Greer Martini,False,,
-Iowa State,Jimmy Rogers,2,"Iowa State, Washington State",13.0,12.0,0.039,0.002,0.016,0.039,2.671,-0.037,-0.333,3.0,5.0,-0.268,Tyler Roehl,False,,,Jesse Bobbit,False,1.0,0.004
-James Madison,Billy Napier,8,"Florida, James Madison, Louisiana",63.0,41.0,0.018,0.25,0.013,-1.58,2.65,0.142,0.415,19.0,12.0,0.011,Cam Aiken,False,,,Robert Bala,False,,
-Kent State,Mark Carney,2,Kent State,8.0,16.0,-0.008,-0.068,-0.003,-0.008,2.624,-0.088,-0.817,4.0,5.0,-0.031,Clay Patterson,False,1.0,-0.019,Cherokee Valeria,False,1.0,-0.06
-Ohio,John Hauser,1,Ohio,8.0,4.0,-0.024,-0.024,-0.006,-0.024,2.607,0.059,1.04,5.0,2.0,0.372,Scott Isphording,False,4.0,0.009,Kurt Mattix,False,2.0,-0.093
-Cincinnati,Mark Speir,1,Cincinnati,6.0,6.0,-0.027,-0.027,-0.007,-0.027,2.605,0.058,1.03,3.0,2.0,-0.239,Pete Thomas,False,,,Nate Woody,False,4.0,-0.388
-Coastal Carolina,Ryan Beard,1,Coastal Carolina,4.0,8.0,-0.027,-0.027,-0.007,-0.027,2.604,-0.06,-1.062,2.0,4.0,0.16,Nick Petrino,False,,,LD Scott,False,,
-Washington State,Kirby Moore,1,Washington State,3.0,9.0,-0.03,-0.03,-0.007,-0.03,2.602,-0.07,-1.242,1.0,2.0,-0.323,Matt Miller,False,,,Trent Bray,False,2.0,-0.021
-Kansas,Lance Leipold,11,"Buffalo, Kansas",61.0,75.0,-0.01,-0.145,-0.008,0.161,2.622,-0.339,-0.838,16.0,31.0,0.173,Jim Zebrowski,False,1.0,0.009,DK McDonald,False,1.0,-0.104
-Toledo,Mike Jacobs,1,Toledo,10.0,2.0,-0.03,-0.03,-0.008,-0.03,2.602,0.032,0.567,4.0,0.0,-0.232,Chris Reisert,False,,,Jahmal Brown,False,,
-Oregon State,JaMarcus Shephard,1,Oregon State,7.0,5.0,-0.034,-0.034,-0.008,-0.034,2.598,-0.03,-0.533,1.0,1.0,-0.376,Mitch Dahlen,False,,,Mike MacIntyre,False,2.0,0.012
-Northern Illinois,Rob Harley,1,Northern Illinois,1.0,11.0,-0.035,-0.035,-0.009,-0.035,2.597,-0.06,-1.061,1.0,3.0,0.164,Tony Peterson,False,3.0,-0.01,Rob Harley,True,5.0,-0.398
-Kentucky,Will Stein,1,Kentucky,8.0,4.0,-0.035,-0.035,-0.009,-0.035,2.597,0.131,2.318,4.0,1.0,0.063,Joe Sloan,False,4.0,-0.009,Jay Bateman,False,4.0,0.342
-California,Tosh Lupoi,1,California,4.0,8.0,-0.04,-0.04,-0.01,-0.04,2.592,0.049,0.861,2.0,1.0,-0.27,Jordan Somerville,False,,,Michael Hutchings,False,,
-Utah,Morgan Scalley,1,Utah,12.0,0.0,-0.04,-0.04,-0.01,-0.04,2.592,0.084,1.485,4.0,0.0,0.338,Kevin McGiven,False,7.0,0.021,Colton Swan,False,,
-Kansas State,Collin Klein,1,Kansas State,4.0,8.0,-0.044,-0.044,-0.011,-0.044,2.588,-0.09,-1.594,0.0,3.0,-0.039,Sean Gleeson,False,2.0,-0.008,Jordan Peterson,False,1.0,-0.221
-Ole Miss,Pete Golding,1,Ole Miss,8.0,4.0,-0.059,-0.059,-0.015,-0.059,2.573,0.004,0.071,2.0,2.0,-0.098,John David Baker,False,1.0,0.012,Bryan Brown,False,5.0,0.124
-UAB,Alex Mortenson,1,UAB,6.0,6.0,-0.06,-0.06,-0.015,-0.06,2.572,-0.04,-0.709,2.0,2.0,,Alex Mortenson,True,,,Todd Grantham,False,7.0,-0.314
-South Florida,Brian Hartline,1,South Florida,7.0,5.0,-0.075,-0.075,-0.019,-0.075,2.557,0.06,1.057,2.0,3.0,-0.209,Tim Beck,False,9.0,0.031,Josh Aldridge,False,2.0,0.121
-Washington,Jedd Fisch,6,"Arizona, Washington",39.0,36.0,-0.105,-0.179,-0.07,0.574,2.527,-0.124,-0.456,14.0,15.0,-0.259,Jedd Fisch,True,1.0,0.013,Ryan Walters,False,7.0,0.8
-Rice,Scott Abell,2,Rice,7.0,18.0,-0.268,-0.296,-0.107,-0.268,2.364,-0.032,-0.289,4.0,6.0,-0.056,Vince Munch,False,1.0,-0.019,Jon Kay,False,1.0,-0.12
-Troy,Gerad Parker,3,Troy,16.0,22.0,-0.218,-0.267,-0.109,-0.218,2.414,-0.015,-0.096,6.0,5.0,,Adam Austin,False,,,Dontae Wright,False,,
-Marshall,Tony Gibson,2,Marshall,12.0,12.0,-0.287,-0.412,-0.115,-0.287,2.345,0.123,1.146,6.0,6.0,-0.622,Rod Smith,False,5.0,0.015,Brad Lambert,False,4.0,-0.279
-Northwestern,David Braun,4,Northwestern,26.0,24.0,-0.208,-0.071,-0.119,-0.208,2.424,0.078,0.39,12.0,9.0,-0.668,Chip Kelly,False,1.0,0.015,Tim McGarigle,False,2.0,-0.113
-South Alabama,Major Applewhite,5,"Houston, South Alabama",33.0,29.0,-0.253,-0.379,-0.158,-0.576,2.379,-0.137,-0.579,11.0,14.0,-0.055,Major Applewhite,True,4.0,0.005,Todd Orlando,False,8.0,-0.085
-South Carolina,Shane Beamer,6,South Carolina,39.0,36.0,-0.274,-0.169,-0.182,-0.219,2.358,0.07,0.258,12.0,12.0,-0.013,Kandal Briles,False,,,Clayton White,False,8.0,0.071
-Virginia,Tony Elliott,5,Virginia,29.0,31.0,-0.294,-0.414,-0.184,-0.294,2.337,0.015,0.063,12.0,13.0,-0.634,Desmond Kitchings,False,4.0,-0.009,John Rudzinski,False,3.0,0.124
-UL Monroe,Bryant Vincent,4,"UAB, UL Monroe",17.0,32.0,-0.333,-0.505,-0.19,-0.333,2.299,-0.218,-1.106,6.0,11.0,-0.282,Jesse Montalto,False,,,Troy Reffett,False,5.0,-0.718
-Baylor,Dave Aranda,6,Baylor,40.0,36.0,-0.312,-0.203,-0.208,-1.107,2.32,-0.06,-0.217,11.0,15.0,-0.381,Jay Spavital,False,2.0,0.016,Joe Klanderman,False,5.0,0.33
-Eastern Michigan,Chris Creighton,11,Eastern Michigan,62.0,75.0,-0.266,-0.122,-0.209,-0.576,2.366,0.063,0.155,32.0,33.0,,Mike Piatkowski,False,2.0,0.002,Kasey Teegardin,False,,
-Buffalo,Pete Lembo,4,"Ball State, Buffalo",26.0,23.0,-0.492,-0.385,-0.281,0.124,2.139,0.326,1.655,11.0,8.0,0.041,Tony Tokarz,False,,,Brian Dougherty,False,,
-Colorado State,Jim Mora,8,"Colorado State, UCLA, UConn",48.0,53.0,-0.391,-0.565,-0.285,0.75,2.241,-0.115,-0.344,20.0,20.0,0.497,Pryce Tracy,False,,,Tyson Summers,False,4.0,-0.123
-Syracuse,Fran Brown,3,Syracuse,18.0,19.0,-0.579,-0.329,-0.29,-0.579,2.052,0.069,0.44,12.0,6.0,0.073,Jeff Nixon,False,2.0,-0.006,Vince Keheres,False,5.0,0.596
-San José State,Ken Niumatalolo,3,San José State,15.0,23.0,-0.6,-0.691,-0.3,-0.6,2.032,-0.253,-1.585,7.0,11.0,-0.249,Craig Stutzmann,False,2.0,0.006,Bojay Fillimoeatu,False,,
-Michigan State,Pat Fitzgerald,8,"Michigan State, Northwestern",47.0,54.0,-0.416,-0.222,-0.302,-2.259,2.216,0.043,0.129,18.0,17.0,0.528,Nick Sheridan,False,2.0,0.006,Joe Rossi,False,7.0,0.221
-Rutgers,Greg Schiano,6,Rutgers,31.0,44.0,-0.46,-0.372,-0.307,-0.485,2.172,0.089,0.327,13.0,13.0,0.162,Kirk Ciarrocca,False,10.0,0.005,Travis Johansen,False,,
-Ball State,Mike Uremovich,2,Ball State,7.0,17.0,-0.791,-0.792,-0.316,-0.791,1.841,0.001,0.007,4.0,4.0,-0.225,Mike Uremovich,True,4.0,-0.019,Jeff Knowles,False,3.0,-0.298
-San Diego State,Sean Lewis,7,"Kent State, San Diego State",39.0,49.0,-0.473,-0.531,-0.331,-0.532,2.159,0.036,0.118,19.0,17.0,0.024,Matt Johnson,False,1.0,-0.022,Demetrius Sumler,False,,
-Vanderbilt,Clark Lea,6,Vanderbilt,30.0,44.0,-0.511,-0.482,-0.341,-0.055,2.12,0.03,0.11,14.0,11.0,-0.239,Tim Beck,False,9.0,0.031,Steve Gregory,False,2.0,-0.111
-North Carolina,Bill Belichick,2,North Carolina,10.0,14.0,-0.901,-0.978,-0.36,-0.901,1.731,-0.141,-1.315,4.0,7.0,-0.919,Bobby Petrino,False,3.0,0.027,Stephen Belichick,False,2.0,0.01
-App State,Dowell Loggains,2,App State,12.0,13.0,-0.941,-0.918,-0.376,-0.941,1.691,0.046,0.415,9.0,6.0,0.116,Mike Anthony,False,,,DJ Smith,False,1.0,-0.25
-Florida Atlantic,Zack Kittley,2,Florida Atlantic,12.0,12.0,-1.048,-1.028,-0.419,-1.048,1.584,0.009,0.086,4.0,2.0,-0.211,Zack Kittley,True,,,Brett Dewhurst,False,1.0,-0.314
-Bowling Green,Eddie George,2,Bowling Green,7.0,16.0,-1.113,-1.122,-0.445,-1.113,1.519,-0.074,-0.721,3.0,7.0,-0.031,Greg Nosal,False,1.0,-0.0,Joe Bowden,False,,
-Tulsa,Tre Lamb,2,Tulsa,11.0,13.0,-1.127,-1.178,-0.451,-1.127,1.505,-0.115,-1.075,3.0,7.0,-0.09,Kevin Barbay,False,4.0,-0.02,Josh Reardon,False,1.0,-0.156
-Boston College,Bill O'Brien,3,Boston College,14.0,23.0,-0.948,-0.998,-0.474,-0.948,1.684,-0.098,-0.627,6.0,8.0,-0.256,Bill O'Brien,True,2.0,0.011,Ted Roof,False,8.0,0.026
-Wyoming,Jay Sawvel,3,Wyoming,14.0,22.0,-0.998,-1.04,-0.499,-0.998,1.634,-0.03,-0.198,6.0,8.0,-0.231,Christian Taylor,False,,,Aaron Bohl,False,2.0,0.117
-Sam Houston,Phil Longo,2,Sam Houston,3.0,21.0,-1.423,-1.397,-0.569,-1.423,1.209,-0.136,-1.266,2.0,5.0,0.095,Zack Patterson,False,1.0,-0.016,Freddie Aughtry-Lindsay,False,1.0,-0.21
-Colorado,Deion Sanders,4,Colorado,21.0,28.0,-1.009,-1.068,-0.577,-1.009,1.622,-0.145,-0.738,8.0,11.0,0.777,Brennan Marion,False,2.0,0.008,Chris Marve,False,2.0,0.247
-Georgia Southern,Clay Helton,10,"Georgia Southern, USC",73.0,55.0,-0.8,-0.696,-0.615,0.039,1.832,0.038,0.096,26.0,20.0,-0.098,Ryan Aplin,False,3.0,0.006,Mike Mutz,False,,
-Hawai'i,Timmy Chang,5,"""Hawaii""",26.0,37.0,-1.145,-1.088,-0.716,-1.145,1.487,-0.052,-0.219,9.0,14.0,-0.531,Anthony Arceneaux,False,1.0,-0.003,Dennis Thurman,False,2.0,-0.052
-Maryland,Mike Locksley,7,Maryland,38.0,49.0,-1.034,-1.115,-0.724,-0.572,1.598,-0.196,-0.647,11.0,15.0,-0.145,Clint Trickett,False,1.0,0.002,Ted Monachino,False,1.0,-0.054
-Middle Tennessee,Derek Mason,8,"Middle Tennessee, Vanderbilt",37.0,61.0,-1.038,-1.071,-0.755,-1.557,1.594,-0.041,-0.125,18.0,17.0,-0.026,Anthony Scelfo,False,,,Brian Stewart,False,4.0,-0.419
-UCF,Scott Frost,8,"Nebraska, UCF",46.0,51.0,-1.085,-1.39,-0.789,-1.04,1.547,-0.396,-1.212,15.0,28.0,0.127,Steve Cooper,False,1.0,-0.004,Alex Grinch,False,7.0,-0.277
-Arizona,Brent Brennan,9,"Arizona, San José State",49.0,62.0,-1.085,-1.085,-0.814,0.279,1.547,-0.031,-0.088,16.0,20.0,-0.193,Seth Doege,False,2.0,0.0,Danny Gonzales,False,4.0,0.22
-Louisiana Tech,Sonny Cumbie,5,Louisiana Tech,28.0,34.0,-1.317,-1.442,-0.823,-1.317,1.315,-0.072,-0.302,7.0,14.0,-0.44,Nathan Young,False,,,Luke Olson,False,2.0,0.112
-Mississippi State,Jeff Lebby,3,Mississippi State,12.0,25.0,-1.738,-1.821,-0.869,-1.738,0.894,-0.143,-0.918,4.0,6.0,-0.475,Jeff Lebby,True,4.0,0.026,Coleman Hutzler,False,2.0,-0.244
-UTEP,Scotty Waldren,3,UTEP,6.0,30.0,-1.764,-1.886,-0.882,-1.764,0.868,-0.319,-2.09,2.0,8.0,0.198,Lanear Simpson,False,,,Kyle Beyer,False,,
-New Mexico State,Tony Sanchez,8,"New Mexico State, UNLV",30.0,65.0,-1.276,-1.319,-0.928,-0.994,1.356,-0.246,-0.765,14.0,20.0,0.097,David Yost,False,6.0,-0.026,Joe Morris,False,2.0,0.031
-Akron,Joe Moorhead,7,"Akron, Mississippi State",29.0,57.0,-1.393,-1.695,-0.975,-2.088,1.239,-0.43,-1.429,10.0,19.0,0.218,Joe Moorhead,True,3.0,0.025,Tim Tibesar,False,6.0,-0.252
-Nevada,Jeff Choate,3,Nevada,11.0,26.0,-1.992,-2.201,-0.996,-1.992,0.64,-0.206,-1.321,5.0,11.0,-0.302,David Gilbertson,False,1.0,-0.014,Kane Ioane,False,2.0,-0.011
-Massachusetts,Joe Harasymiak,2,Massachusetts,5.0,18.0,-2.493,-2.49,-0.997,-2.493,0.139,-0.17,-1.653,1.0,5.0,0.142,Max Warner,False,3.0,-0.006,Jared Keyte,False,1.0,-0.273
-Arkansas State,Butch Jones,9,"Arkansas State, Tennessee",53.0,60.0,-1.533,-1.401,-1.15,-1.001,1.099,0.265,0.733,22.0,28.0,-0.131,Garrett Altman,False,,,Griff McCarley,False,1.0,-0.334
-Tulane,Will Hall,5,"Southern Miss, Tulane",20.0,41.0,-2.325,-2.428,-1.453,-2.109,0.306,-0.119,-0.51,9.0,7.0,-0.096,Russ Callaway,False,1.0,0.001,Tyler Polk,False,,
-Georgia State,Dell McGee,3,Georgia State,9.0,27.0,-2.96,-3.026,-1.48,-2.96,-0.328,-0.264,-1.727,3.0,9.0,0.007,Hue Jackson,False,1.0,-0.007,Cam Clark,False,,
+Indiana,Curt Cignetti,5.0,"Indiana, James Madison",57.0,9.0,4.391,4.55,2.745,4.391,7.023,0.159,0.642,16.0,4.0,-0.243,Mike Shanahan,False,4.0,0.053,Bryant Haines,False,3.0,0.789
+Michigan,Kyle Whittingham,11.0,"Michigan, Utah",96.0,49.0,1.982,2.078,1.557,1.116,4.614,0.089,0.211,27.0,29.0,-0.301,Jason Beck,False,3.0,0.023,Jay Hill,False,4.0,-0.164
+Louisville,Jeff Brohm,11.0,"Louisville, Purdue, Western Kentucky",90.0,52.0,1.764,1.85,1.386,1.243,4.396,0.178,0.429,30.0,30.0,0.104,Brian Brohm,False,8.0,0.021,Mark Ivey,False,,
+UCLA,Bob Chesney,3.0,"James Madison, UCLA",31.0,9.0,2.754,2.782,1.377,2.754,5.386,-0.022,-0.133,6.0,3.0,-0.56,Dean Kennedy,False,2.0,0.009,Colin Hitschler,False,1.0,0.434
+Iowa,Kirk Ferentz,11.0,Iowa,102.0,43.0,1.747,2.116,1.373,0.728,4.379,0.184,0.437,34.0,26.0,,Tim Lester,False,3.0,-0.0,Phil Parker,False,10.0,0.668
+Florida,Jon Sumrall,5.0,"Florida, Troy, Tulane",51.0,17.0,2.191,2.487,1.369,2.191,4.823,0.163,0.642,19.0,4.0,0.039,Buster Faulkner,False,8.0,0.034,Brad White,False,6.0,0.048
+Georgia,Kirby Smart,10.0,Georgia,121.0,20.0,1.763,1.934,1.356,2.321,4.395,0.232,0.561,24.0,12.0,0.405,Mike Bobo,False,4.0,0.027,Glenn Schumann,False,4.0,0.257
+Oregon,Dan Lanning,5.0,Oregon,56.0,12.0,2.043,2.097,1.277,2.043,4.674,0.071,0.28,13.0,7.0,0.278,Drew Mehringer,False,1.0,-0.023,Chris Hampton,False,2.0,0.063
+Tennessee,Josh Heupel,8.0,"Tennessee, UCF",77.0,26.0,1.671,1.668,1.215,1.529,4.303,-0.082,-0.24,13.0,13.0,-0.047,Joey Halzle,False,3.0,0.031,Jim Knowles,False,10.0,0.784
+LSU,Lane Kiffin,9.0,"Florida Atlantic, LSU, Ole Miss",86.0,32.0,1.614,1.707,1.211,2.0,4.246,-0.031,-0.083,17.0,15.0,0.06,Charlie Weis Jr.,False,6.0,0.028,Blake Baker,False,8.0,0.274
+Alabama,Kalen DeBoer,5.0,"Alabama, Washington",64.0,17.0,1.845,2.194,1.153,1.845,4.476,0.159,0.553,22.0,10.0,-0.183,Ryan Grubb,False,5.0,0.026,Kane Wommack,False,4.0,0.364
+Ohio State,Ryan Day,8.0,Ohio State,93.0,16.0,1.457,1.757,1.06,1.457,4.089,-0.0,-0.0,11.0,9.0,0.017,Arthur Smith,False,,,Matt Patricia,False,1.0,0.329
+Boise State,Spencer Danielson,3.0,Boise State,32.0,9.0,1.891,2.026,0.945,1.891,4.523,0.125,0.737,7.0,3.0,-0.393,Nate Potter,False,1.0,-0.002,Erik Chinander,False,6.0,0.311
+BYU,Kalani Sitake,10.0,BYU,82.0,46.0,1.21,1.219,0.931,1.85,3.842,0.25,0.641,30.0,23.0,0.156,Aaron Roderick,False,7.0,0.008,Kelly Poppinga,False,,
+Missouri,Eli Drinkwitz,7.0,"App State, Missouri",61.0,30.0,1.328,1.523,0.93,0.875,3.96,0.066,0.212,18.0,14.0,0.343,Chip Lindsey,False,9.0,0.014,Corey Batoon,False,7.0,0.622
+USC,Lincoln Riley,9.0,"Oklahoma, USC",91.0,29.0,1.219,1.403,0.914,0.388,3.851,0.273,0.728,34.0,15.0,-0.141,Luke Huard,False,1.0,0.021,Gary Patterson,False,,
+Clemson,Dabo Swinney,11.0,Clemson,124.0,29.0,1.14,1.568,0.896,-0.185,3.772,0.101,0.232,34.0,14.0,,Chad Morris,False,,,Tom Allen,False,4.0,0.369
+Minnesota,PJ Fleck,11.0,"Minnesota, Western Michigan",89.0,52.0,1.135,1.2,0.892,0.349,3.767,0.176,0.425,32.0,18.0,0.442,Greg Harbaugh Jr.,False,2.0,-0.008,Danny Collins,False,1.0,-0.106
+Liberty,Jamey Chadwell,8.0,"Coastal Carolina, Liberty",64.0,37.0,1.214,1.179,0.883,1.42,3.845,0.055,0.163,21.0,19.0,0.068,Newland Isaac,False,5.0,0.019,Shawn Quinn,False,,
+Kennesaw State,Jerry Mack,2.0,Kennesaw State,16.0,10.0,2.181,2.274,0.872,2.181,4.813,0.074,0.642,8.0,4.0,0.185,Mitch Militello,False,1.0,0.003,Marc Mattoli,False,1.0,0.053
+Texas A&M,Mike Elko,5.0,"Duke, Texas A&M",40.0,24.0,1.375,1.455,0.859,1.375,4.006,-0.12,-0.494,11.0,11.0,-0.154,Holmon Wiggins,False,,,Lyle Hemphill,False,3.0,0.31
+SMU,Rhett Lashlee,5.0,SMU,45.0,21.0,1.268,1.37,0.792,1.268,3.899,-0.025,-0.102,10.0,11.0,0.451,Rob Likens,False,4.0,0.007,Maurice Crum Jr.,False,1.0,-0.139
+UConn,Jason Candle,10.0,"Toledo, UConn",81.0,48.0,0.975,0.998,0.75,0.97,3.607,-0.061,-0.155,21.0,25.0,-0.015,Nunzio Campanile,False,,,Ryan Manalac,False,,
+Notre Dame,Marcus Freeman,5.0,Notre Dame,54.0,12.0,1.147,1.15,0.717,1.147,3.779,-0.019,-0.077,8.0,8.0,-0.01,Mike Denbrock,False,7.0,0.04,Chris Ash,False,1.0,0.131
+New Mexico,Jason Eck,2.0,New Mexico,20.0,6.0,1.77,1.818,0.708,1.77,4.402,0.08,0.695,8.0,4.0,0.229,Luke Schleusner,False,1.0,0.004,Spence Nowinsky,False,5.0,0.226
+Penn State,Matt Campbell,11.0,"Iowa State, Penn State, Toledo",80.0,58.0,0.871,0.946,0.684,0.753,3.503,-0.006,-0.015,29.0,37.0,0.248,Taylor Mouser,False,2.0,0.006,D'Anton Lynn,False,3.0,-0.122
+Florida State,Mike Norvell,10.0,"Florida State, Memphis",78.0,51.0,0.847,0.995,0.651,0.03,3.478,0.095,0.242,23.0,22.0,-0.475,Tim Harris Jr.,False,1.0,0.01,Tony White,False,5.0,0.325
+Memphis,Charles Huff,6.0,"Marshall, Memphis, Southern Miss",47.0,30.0,0.937,0.882,0.624,1.018,3.568,0.039,0.142,16.0,10.0,-0.086,Kevin Decker,False,4.0,0.001,Lance Guidry,False,4.0,0.351
+UTSA,Jeff Traylor,6.0,UTSA,57.0,23.0,0.913,1.229,0.608,0.147,3.545,0.132,0.463,22.0,10.0,-0.128,Rick Bowie,False,1.0,0.004,Jess Loepp,False,2.0,0.17
+Pittsburgh,Pat Narduzzi,11.0,Pittsburgh,80.0,62.0,0.705,0.552,0.554,0.253,3.337,0.021,0.05,30.0,31.0,,Kade Bell,False,2.0,-0.006,Cory Sanders,False,,
+Texas Tech,Joey McGuire,5.0,Texas Tech,46.0,20.0,0.873,1.011,0.545,0.873,3.505,0.099,0.398,16.0,6.0,0.367,Mack Leftwich,False,3.0,0.018,Shiel Wood,False,3.0,0.489
+Virginia Tech,James Franklin,11.0,"Penn State, Virginia Tech",103.0,43.0,0.688,0.939,0.54,0.783,3.32,0.104,0.247,24.0,26.0,1.191,Ty Howle,False,,,Brent Pry,False,5.0,0.79
+Southern Miss,Blake Anderson,9.0,"Arkansas State, Southern Miss, Utah State",67.0,49.0,0.717,0.838,0.537,-0.237,3.349,0.011,0.029,19.0,16.0,0.032,Kyle Cefalo,False,2.0,0.007,Joe Bolden,False,,
+Arkansas,Ryan Silverfield,6.0,"Arkansas, Memphis",46.0,30.0,0.789,0.745,0.526,1.165,3.421,0.041,0.149,15.0,16.0,0.062,Tim Cramsey,False,7.0,0.023,Ron Roberts,False,6.0,-0.268
+Western Kentucky,Tyson Helton,7.0,Western Kentucky,56.0,37.0,0.748,0.855,0.524,0.437,3.38,0.144,0.454,15.0,16.0,-0.263,Bodie Reeder,False,3.0,0.002,Davis Merritt,False,,
+UNLV,Dan Mullen,8.0,"Florida, Mississippi State, UNLV",69.0,35.0,0.708,0.708,0.515,0.614,3.34,0.016,0.047,23.0,16.0,0.292,Corey Dennis,False,1.0,0.013,Paul Guenther,False,1.0,-0.02
+Houston,Willie Fritz,11.0,"Georgia Southern, Houston, Tulane",79.0,59.0,0.639,0.409,0.502,2.166,3.271,-0.007,-0.017,29.0,24.0,-0.016,Slade Nagle,False,2.0,0.005,Austin Armstrong,False,5.0,-0.015
+Purdue,Barry Odom,8.0,"Missouri, Purdue, UNLV",50.0,52.0,0.682,0.422,0.496,0.834,3.313,-0.182,-0.538,11.0,18.0,-0.418,Josh Henson,False,4.0,0.021,Kevin Kane,False,6.0,-0.144
+Wake Forest,Jake Dickert,5.0,"Wake Forest, Washington State",41.0,23.0,0.751,0.776,0.469,0.751,3.383,0.042,0.174,14.0,10.0,-0.146,Rob Ezell,False,2.0,-0.001,Scottie Hazelton,False,7.0,0.341
+NC State,Dave Doeren,11.0,NC State,81.0,59.0,0.587,0.56,0.461,0.612,3.219,0.054,0.132,25.0,23.0,,Kurt Roper,False,3.0,0.002,DJ Eliot,False,6.0,-0.042
+Georgia Tech,Brent Key,4.0,Georgia Tech,26.0,25.0,0.778,0.847,0.445,0.778,3.41,-0.05,-0.245,11.0,9.0,-0.1,George Godsey,False,,,Jason Semore,False,3.0,-0.166
+Wisconsin,Luke Fickell,9.0,"Cincinnati, Wisconsin",72.0,43.0,0.56,0.65,0.42,-0.672,3.192,0.143,0.392,19.0,10.0,0.047,Jeff Grimes,False,7.0,-0.001,Mike Tressel,False,10.0,0.181
+TCU,Sonny Dykes,10.0,"California, SMU, TCU",76.0,50.0,0.544,0.871,0.418,0.45,3.176,0.05,0.129,32.0,25.0,-0.194,Gordon Sammis,False,1.0,-0.003,Andy Avalos,False,5.0,0.112
+Miami,Mario Cristobal,8.0,"Miami, Oregon",77.0,31.0,0.534,0.59,0.388,0.088,3.166,0.036,0.103,24.0,19.0,0.302,Shannon Dawson,False,7.0,0.04,Corey Hetherman,False,2.0,0.326
+North Texas,Neal Brown,10.0,"North Texas, Troy, West Virginia",71.0,53.0,0.459,0.652,0.353,-0.257,3.091,0.12,0.314,30.0,17.0,-0.117,Matt Powledge,False,,,Bradley Dale Peveto,False,3.0,-0.059
+Illinois,Bret Bielema,9.0,"Arkansas, Illinois",62.0,51.0,0.441,0.432,0.331,1.216,3.073,0.038,0.106,27.0,22.0,-0.153,Barry Lunney,False,4.0,0.02,Bobby Hauck,False,,
+Central Michigan,Matt Drinkall,2.0,Central Michigan,13.0,12.0,0.777,0.757,0.311,0.777,3.409,-0.008,-0.074,3.0,4.0,-0.208,Jim Chapin,False,1.0,-0.007,Shawn Cronin,False,,
+Charlotte,Tim Albin,6.0,"Charlotte, Ohio",36.0,41.0,0.448,0.545,0.299,0.91,3.08,-0.002,-0.006,14.0,11.0,-0.094,Todd Fitch,False,6.0,-0.051,Nate Faanes,False,1.0,-0.368
+Florida International,Willie Simmons,2.0,Florida International,12.0,13.0,0.737,0.761,0.295,0.737,3.369,-0.011,-0.095,3.0,5.0,-0.216,Nick Coleman,False,1.0,-0.006,Jovan Dewitt,False,4.0,-0.125
+East Carolina,Blake Harrell,2.0,East Carolina,16.0,9.0,0.625,0.616,0.25,0.625,3.256,0.044,0.396,7.0,4.0,-0.195,Jordan Davis,False,3.0,0.031,Jordon Hankins,False,1.0,-0.035
+Stanford,Tavita Pritchard,1.0,Stanford,7.0,5.0,0.968,0.968,0.242,0.968,3.6,0.074,1.303,3.0,0.0,-0.178,Terry Heffernan,False,,,Kris Richard,False,,
+Old Dominion,Ricky Rahne,6.0,Old Dominion,33.0,42.0,0.35,0.168,0.233,0.455,2.982,-0.042,-0.153,15.0,20.0,-0.273,Kody Cook,False,,,Blake Seiler,False,6.0,0.326
+Miami (OH),Chuck Martin,11.0,Miami (OH),75.0,67.0,0.294,0.295,0.231,1.256,2.926,-0.127,-0.306,23.0,31.0,,Chuck Martin,True,,,Bill Brechin,False,4.0,0.08
+Fresno State,Matt Entz,2.0,Fresno State,15.0,10.0,0.553,0.663,0.221,0.553,3.185,0.055,0.498,3.0,4.0,-0.34,Josh Davis,False,1.0,-0.01,Nick Benedetto,False,2.0,0.275
+Arizona State,Kenny Dillingham,4.0,Arizona State,28.0,23.0,0.37,0.342,0.211,0.37,3.002,0.137,0.674,13.0,10.0,-0.701,Marcus Arroyo,False,5.0,0.004,Brian Ward,False,10.0,-0.017
+West Virginia,Rich Rodriguez,7.0,"Arizona, Jacksonville State, West Virginia",44.0,43.0,0.275,0.163,0.192,1.192,2.907,0.039,0.128,16.0,16.0,-0.128,Rich Rodriguez,True,2.0,-0.019,Zac Alley,False,4.0,0.198
+Texas,Steve Sarkisian,7.0,"Texas, USC",66.0,29.0,0.274,0.199,0.191,1.568,2.905,0.009,0.028,19.0,19.0,0.008,Kyle Flood,False,5.0,0.008,Will Muschamp,False,1.0,-0.057
+Oklahoma,Brent Venables,5.0,Oklahoma,40.0,24.0,0.282,0.268,0.176,0.282,2.914,0.059,0.245,14.0,12.0,-0.226,Ben Arbuckle,False,4.0,0.011,Todd Bates,False,1.0,0.447
+Jacksonville State,Charles Kelly,2.0,Jacksonville State,19.0,8.0,0.362,0.399,0.145,0.362,2.994,0.079,0.664,10.0,5.0,0.647,Taylor Housewright,False,,,Brian Williams,False,4.0,0.116
+Duke,Manny Diaz,5.0,"Duke, Miami",38.0,26.0,0.221,0.266,0.138,1.387,2.853,0.118,0.489,19.0,13.0,-0.096,Jonathan Brewer,False,2.0,0.001,Jonathan Patke,False,3.0,-0.046
+Temple,KC Keeler,4.0,"Sam Houston, Temple",20.0,28.0,0.221,0.221,0.126,0.221,2.852,-0.047,-0.243,12.0,13.0,-0.162,Tyler Walker,False,1.0,-0.002,Brian Smith,False,7.0,-0.204
+Auburn,Alex Golesh,4.0,"Auburn, South Florida",31.0,20.0,0.219,0.26,0.125,0.219,2.851,0.156,0.766,9.0,4.0,-0.492,Joel Gordon,False,3.0,0.01,DJ Durkin,False,6.0,0.332
+Oklahoma State,Eric Morris,4.0,"North Texas, Oklahoma State",31.0,20.0,0.15,0.329,0.086,0.15,2.781,0.227,1.119,11.0,10.0,-0.368,Sean Brophy,False,,,Skyler Cassity,False,2.0,-0.069
+Texas State,GJ Kinne,4.0,Texas State,30.0,21.0,0.126,0.051,0.072,0.126,2.758,-0.086,-0.423,8.0,15.0,-0.093,Landon Keopple,False,1.0,0.009,Will Windham,False,2.0,-0.15
+Louisiana,Michael Desormeaux,5.0,Louisiana,37.0,28.0,0.115,0.236,0.072,0.115,2.747,0.039,0.158,12.0,16.0,-0.244,Tim Leger,False,,,Jim Salgado,False,2.0,-0.404
+Utah State,Bronco Mendenhall,9.0,"BYU, New Mexico, Utah State, Virginia",55.0,58.0,0.077,0.239,0.058,-0.334,2.709,-0.039,-0.107,19.0,21.0,0.219,Robert Anae,False,9.0,0.011,Nick Howell,False,10.0,-0.462
+Nebraska,Matt Rhule,9.0,"Baylor, Nebraska, Temple",65.0,52.0,0.068,0.128,0.051,-0.948,2.7,-0.086,-0.234,19.0,27.0,-0.08,Dana Holgorsen,False,1.0,0.013,Rob Aurich,False,1.0,0.299
+Western Michigan,Lance Taylor,4.0,Western Michigan,27.0,23.0,0.045,0.071,0.026,0.045,2.677,-0.021,-0.105,9.0,8.0,-0.564,Walt Bell,False,6.0,-0.013,Greer Martini,False,,
+Iowa State,Jimmy Rogers,2.0,"Iowa State, Washington State",13.0,12.0,0.039,0.002,0.016,0.039,2.671,0.002,0.018,3.0,5.0,-0.268,Tyler Roehl,False,,,Jesse Bobbit,False,1.0,0.004
+James Madison,Billy Napier,8.0,"Florida, James Madison, Louisiana",63.0,41.0,0.018,0.25,0.013,-1.58,2.65,0.066,0.194,19.0,12.0,0.011,Cam Aiken,False,,,Robert Bala,False,,
+Kent State,Mark Carney,2.0,Kent State,8.0,16.0,-0.008,-0.068,-0.003,-0.008,2.624,0.035,0.323,4.0,5.0,-0.031,Clay Patterson,False,1.0,-0.019,Cherokee Valeria,False,1.0,-0.06
+Ohio,John Hauser,1.0,Ohio,8.0,4.0,-0.024,-0.024,-0.006,-0.024,2.607,0.1,1.774,5.0,2.0,0.372,Scott Isphording,False,4.0,0.009,Kurt Mattix,False,2.0,-0.093
+Cincinnati,Mark Speir,1.0,Cincinnati,6.0,6.0,-0.027,-0.027,-0.007,-0.027,2.605,-0.015,-0.266,3.0,2.0,-0.239,Pete Thomas,False,,,Nate Woody,False,4.0,-0.388
+Coastal Carolina,Ryan Beard,1.0,Coastal Carolina,4.0,8.0,-0.027,-0.027,-0.007,-0.027,2.604,0.024,0.421,2.0,4.0,0.16,Nick Petrino,False,,,LD Scott,False,,
+Washington State,Kirby Moore,1.0,Washington State,3.0,9.0,-0.03,-0.03,-0.007,-0.03,2.602,-0.043,-0.753,1.0,2.0,-0.323,Matt Miller,False,,,Trent Bray,False,2.0,-0.021
+Kansas,Lance Leipold,11.0,"Buffalo, Kansas",61.0,75.0,-0.01,-0.145,-0.008,0.161,2.622,-0.15,-0.37,16.0,31.0,0.173,Jim Zebrowski,False,1.0,0.009,DK McDonald,False,1.0,-0.104
+Toledo,Mike Jacobs,1.0,Toledo,11.0,2.0,-0.03,-0.03,-0.008,-0.03,2.602,0.041,0.665,5.0,0.0,-0.232,Chris Reisert,False,,,Jahmal Brown,False,,
+Oregon State,JaMarcus Shephard,1.0,Oregon State,7.0,5.0,-0.034,-0.034,-0.008,-0.034,2.598,-0.032,-0.559,1.0,1.0,-0.376,Mitch Dahlen,False,,,Mike MacIntyre,False,2.0,0.012
+Northern Illinois,Rob Harley,1.0,Northern Illinois,1.0,11.0,-0.035,-0.035,-0.009,-0.035,2.597,-0.04,-0.714,1.0,3.0,0.164,Tony Petersen,False,1.0,0.019,Rob Harley,True,5.0,-0.398
+Kentucky,Will Stein,1.0,Kentucky,8.0,4.0,-0.035,-0.035,-0.009,-0.035,2.597,0.069,1.22,4.0,1.0,0.063,Joe Sloan,False,4.0,-0.009,Jay Bateman,False,4.0,0.342
+California,Tosh Lupoi,1.0,California,4.0,8.0,-0.04,-0.04,-0.01,-0.04,2.592,0.033,0.58,2.0,1.0,-0.27,Jordan Somerville,False,,,Michael Hutchings,False,,
+Utah,Morgan Scalley,1.0,Utah,13.0,0.0,-0.04,-0.04,-0.01,-0.04,2.592,0.134,2.192,5.0,0.0,0.338,Kevin McGiven,False,7.0,0.021,Colton Swan,False,,
+Kansas State,Collin Klein,1.0,Kansas State,4.0,8.0,-0.044,-0.044,-0.011,-0.044,2.588,-0.089,-1.57,0.0,3.0,-0.039,Sean Gleeson,False,2.0,-0.008,Jordan Peterson,False,1.0,-0.221
+Ole Miss,Pete Golding,1.0,Ole Miss,8.0,4.0,-0.059,-0.059,-0.015,-0.059,2.573,0.061,1.082,2.0,2.0,-0.098,John David Baker,False,1.0,0.012,Bryan Brown,False,5.0,0.124
+South Florida,Brian Hartline,1.0,South Florida,7.0,5.0,-0.075,-0.075,-0.019,-0.075,2.557,0.017,0.303,2.0,3.0,-0.209,Tim Beck,False,9.0,0.031,Josh Aldridge,False,2.0,0.121
+Washington,Jedd Fisch,6.0,"Arizona, Washington",39.0,36.0,-0.105,-0.179,-0.07,0.574,2.527,-0.132,-0.485,14.0,15.0,-0.259,Jedd Fisch,True,1.0,0.013,Ryan Walters,False,7.0,0.8
+Rice,Scott Abell,2.0,Rice,7.0,18.0,-0.268,-0.296,-0.107,-0.268,2.364,0.019,0.173,4.0,6.0,-0.056,Vince Munch,False,1.0,-0.019,Jon Kay,False,1.0,-0.12
+Troy,Gerad Parker,3.0,Troy,16.0,22.0,-0.218,-0.267,-0.109,-0.218,2.414,0.064,0.401,6.0,5.0,,Adam Austin,False,,,Dontae Wright,False,,
+Marshall,Tony Gibson,2.0,Marshall,12.0,12.0,-0.287,-0.412,-0.115,-0.287,2.345,-0.073,-0.68,6.0,6.0,-0.622,Rod Smith,False,5.0,0.015,Brad Lambert,False,4.0,-0.279
+Northwestern,David Braun,4.0,Northwestern,26.0,24.0,-0.208,-0.071,-0.119,-0.208,2.424,0.087,0.435,12.0,9.0,-0.668,Chip Kelly,False,1.0,0.015,Tim McGarigle,False,2.0,-0.113
+South Alabama,Major Applewhite,5.0,"Houston, South Alabama",33.0,29.0,-0.253,-0.379,-0.158,-0.576,2.379,-0.095,-0.399,11.0,14.0,-0.055,Major Applewhite,True,4.0,0.005,Todd Orlando,False,8.0,-0.085
+South Carolina,Shane Beamer,6.0,South Carolina,39.0,36.0,-0.274,-0.169,-0.182,-0.219,2.358,0.052,0.19,12.0,12.0,-0.013,Kendal Briles,False,10.0,0.021,Clayton White,False,8.0,0.071
+Virginia,Tony Elliott,5.0,Virginia,29.0,31.0,-0.294,-0.414,-0.184,-0.294,2.337,-0.031,-0.135,12.0,13.0,-0.634,Desmond Kitchings,False,4.0,-0.009,John Rudzinski,False,3.0,0.124
+UL Monroe,Bryant Vincent,4.0,"UAB, UL Monroe",17.0,32.0,-0.333,-0.505,-0.19,-0.333,2.299,-0.172,-0.874,6.0,11.0,-0.282,Jesse Montalto,False,,,Troy Reffett,False,5.0,-0.718
+Baylor,Dave Aranda,6.0,Baylor,40.0,36.0,-0.312,-0.203,-0.208,-1.107,2.32,-0.171,-0.622,11.0,15.0,-0.381,Jake Spavital,False,5.0,0.0,Joe Klanderman,False,5.0,0.33
+Eastern Michigan,Chris Creighton,11.0,Eastern Michigan,62.0,75.0,-0.266,-0.122,-0.209,-0.576,2.366,-0.056,-0.138,32.0,33.0,,Mike Piatkowski,False,2.0,0.002,Kasey Teegardin,False,,
+Buffalo,Pete Lembo,4.0,"Ball State, Buffalo",26.0,24.0,-0.492,-0.385,-0.281,0.124,2.139,0.116,0.58,11.0,9.0,0.041,Tony Tokarz,False,,,Brian Dougherty,False,,
+Colorado State,Jim Mora,8.0,"Colorado State, UCLA, UConn",48.0,53.0,-0.391,-0.565,-0.285,0.75,2.241,-0.009,-0.026,20.0,20.0,0.497,Pryce Tracy,False,,,Tyson Summers,False,4.0,-0.123
+Syracuse,Fran Brown,3.0,Syracuse,18.0,19.0,-0.579,-0.329,-0.29,-0.579,2.052,0.12,0.767,12.0,6.0,0.073,Jeff Nixon,False,2.0,-0.006,Vince Kehres,False,,
+San José State,Ken Niumatalolo,3.0,San José State,15.0,23.0,-0.6,-0.691,-0.3,-0.6,2.032,-0.091,-0.569,7.0,11.0,-0.249,Craig Stutzmann,False,2.0,0.006,Bojay Filimoeatu,False,,
+Michigan State,Pat Fitzgerald,8.0,"Michigan State, Northwestern",47.0,54.0,-0.416,-0.222,-0.302,-2.259,2.216,0.046,0.137,18.0,17.0,0.528,Nick Sheridan,False,2.0,0.006,Joe Rossi,False,7.0,0.221
+Rutgers,Greg Schiano,6.0,Rutgers,31.0,44.0,-0.46,-0.372,-0.307,-0.485,2.172,-0.051,-0.186,13.0,13.0,0.162,Kirk Ciarrocca,False,10.0,0.005,Travis Johansen,False,,
+Ball State,Mike Uremovich,2.0,Ball State,7.0,17.0,-0.791,-0.792,-0.316,-0.791,1.841,0.05,0.462,4.0,4.0,-0.225,Mike Uremovich,True,4.0,-0.019,Jeff Knowles,False,3.0,-0.298
+San Diego State,Sean Lewis,7.0,"Kent State, San Diego State",39.0,50.0,-0.473,-0.531,-0.331,-0.532,2.159,-0.06,-0.194,19.0,17.0,0.024,Matt Johnson,False,1.0,-0.022,Demetrius Sumler,False,,
+Vanderbilt,Clark Lea,6.0,Vanderbilt,30.0,44.0,-0.511,-0.482,-0.341,-0.055,2.12,0.003,0.01,14.0,11.0,-0.239,Tim Beck,False,9.0,0.031,Steve Gregory,False,2.0,-0.111
+North Carolina,Bill Belichick,2.0,North Carolina,10.0,14.0,-0.901,-0.978,-0.36,-0.901,1.731,-0.101,-0.94,4.0,7.0,-0.919,Bobby Petrino,False,3.0,0.027,Stephen Belichick,False,2.0,0.01
+App State,Dowell Loggains,2.0,App State,12.0,13.0,-0.941,-0.918,-0.376,-0.941,1.691,0.013,0.118,9.0,6.0,0.116,Mike Anthony,False,,,DJ Smith,False,1.0,-0.25
+Bowling Green,Eddie George,2.0,Bowling Green,7.0,17.0,-1.113,-1.122,-0.445,-1.113,1.519,-0.099,-0.921,3.0,8.0,-0.031,Greg Nosal,False,1.0,-0.0,Joe Bowden,False,,
+Tulsa,Tre Lamb,2.0,Tulsa,11.0,13.0,-1.127,-1.178,-0.451,-1.127,1.505,-0.039,-0.361,3.0,7.0,-0.09,Kevin Barbay,False,4.0,-0.02,Josh Reardon,False,1.0,-0.156
+Boston College,Bill O'Brien,3.0,Boston College,14.0,23.0,-0.948,-0.998,-0.474,-0.948,1.684,-0.017,-0.111,6.0,8.0,-0.256,Bill O'Brien,True,2.0,0.011,Ted Roof,False,8.0,0.026
+Wyoming,Jay Sawvel,3.0,Wyoming,14.0,22.0,-0.998,-1.04,-0.499,-0.998,1.634,-0.027,-0.176,6.0,8.0,-0.231,Christian Taylor,False,,,Aaron Bohl,False,2.0,0.117
+Sam Houston,Phil Longo,2.0,Sam Houston,3.0,21.0,-1.423,-1.397,-0.569,-1.423,1.209,-0.026,-0.24,2.0,5.0,0.095,Zack Patterson,False,1.0,-0.016,Freddie Aughtry-Lindsay,False,1.0,-0.21
+Colorado,Deion Sanders,4.0,Colorado,21.0,28.0,-1.009,-1.068,-0.577,-1.009,1.622,-0.014,-0.072,8.0,11.0,0.777,Brennan Marion,False,2.0,0.008,Chris Marve,False,2.0,0.247
+Georgia Southern,Clay Helton,10.0,"Georgia Southern, USC",74.0,55.0,-0.8,-0.696,-0.615,0.039,1.832,0.045,0.115,26.0,20.0,-0.098,Ryan Aplin,False,3.0,0.006,Mike Mutz,False,,
+Hawai'i,Timmy Chang,5.0,"""Hawaii""",26.0,37.0,-1.145,-1.088,-0.716,-1.145,1.487,-0.005,-0.019,9.0,14.0,-0.531,Anthony Arceneaux,False,1.0,-0.003,Dennis Thurman,False,2.0,-0.052
+Maryland,Mike Locksley,7.0,Maryland,38.0,49.0,-1.034,-1.115,-0.724,-0.572,1.598,-0.153,-0.504,11.0,15.0,-0.145,Clint Trickett,False,1.0,0.002,Ted Monachino,False,1.0,-0.054
+Middle Tennessee,Derek Mason,8.0,"Middle Tennessee, Vanderbilt",37.0,61.0,-1.038,-1.071,-0.755,-1.557,1.594,0.025,0.075,18.0,17.0,-0.026,Anthony Scelfo,False,,,Brian Stewart,False,4.0,-0.419
+UCF,Scott Frost,8.0,"Nebraska, UCF",46.0,51.0,-1.085,-1.39,-0.789,-1.04,1.547,-0.232,-0.711,15.0,28.0,0.127,Steve Cooper,False,1.0,-0.004,Alex Grinch,False,7.0,-0.277
+Arizona,Brent Brennan,9.0,"Arizona, San José State",49.0,62.0,-1.085,-1.085,-0.814,0.279,1.547,-0.057,-0.161,16.0,20.0,-0.193,Seth Doege,False,2.0,0.0,Danny Gonzales,False,4.0,0.22
+Louisiana Tech,Sonny Cumbie,5.0,Louisiana Tech,28.0,35.0,-1.317,-1.442,-0.823,-1.317,1.315,-0.121,-0.504,7.0,14.0,-0.44,Nathan Young,False,,,Luke Olson,False,2.0,0.112
+Mississippi State,Jeff Lebby,3.0,Mississippi State,12.0,25.0,-1.738,-1.821,-0.869,-1.738,0.894,-0.048,-0.306,4.0,6.0,-0.475,Jeff Lebby,True,4.0,0.026,Coleman Hutzler,False,2.0,-0.244
+New Mexico State,Tony Sanchez,8.0,"New Mexico State, UNLV",30.0,65.0,-1.276,-1.319,-0.928,-0.994,1.356,-0.11,-0.342,14.0,20.0,0.097,David Yost,False,6.0,-0.026,Joe Morris,False,2.0,0.031
+Akron,Joe Moorhead,7.0,"Akron, Mississippi State",29.0,57.0,-1.393,-1.695,-0.975,-2.088,1.239,-0.173,-0.576,10.0,19.0,0.218,Joe Moorhead,True,3.0,0.025,Tim Tibesar,False,6.0,-0.252
+Nevada,Jeff Choate,3.0,Nevada,11.0,26.0,-1.992,-2.201,-0.996,-1.992,0.64,-0.229,-1.467,5.0,11.0,-0.302,David Gilbertson,False,1.0,-0.014,Kane Ioane,False,2.0,-0.011
+Massachusetts,Joe Harasymiak,2.0,Massachusetts,6.0,18.0,-2.493,-2.49,-0.997,-2.493,0.139,-0.052,-0.482,2.0,5.0,0.142,Max Warner,False,3.0,-0.006,Jared Keyte,False,1.0,-0.273
+Arkansas State,Butch Jones,9.0,"Arkansas State, Tennessee",53.0,60.0,-1.533,-1.401,-1.15,-1.001,1.099,0.139,0.384,22.0,28.0,-0.131,Garrett Altman,False,,,Griff McCarley,False,1.0,-0.334
+Tulane,Will Hall,5.0,"Southern Miss, Tulane",20.0,41.0,-2.325,-2.428,-1.453,-2.109,0.306,-0.013,-0.054,9.0,7.0,-0.096,Russ Callaway,False,1.0,0.001,Tyler Polk,False,,
+Georgia State,Dell McGee,3.0,Georgia State,9.0,27.0,-2.96,-3.026,-1.48,-2.96,-0.328,-0.056,-0.37,3.0,9.0,0.007,Hue Jackson,False,1.0,-0.007,Cam Clark,False,,
+UAB,Alex Mortensen,,,6.0,6.0,,,,,,-0.012,-0.217,2.0,2.0,,Alex Mortensen,True,3.0,0.008,Todd Grantham,False,7.0,-0.314
+Florida Atlantic,Zach Kittley,,,12.0,12.0,,,,,,0.028,0.264,4.0,2.0,,Zach Kittley,True,4.0,0.01,Brett Dewhurst,False,1.0,-0.314
+UTEP,Scotty Walden,,,6.0,30.0,,,,,,-0.116,-0.758,2.0,8.0,,Lanear Sampson,False,,,Kyle Beyer,False,,
