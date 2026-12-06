@@ -96,6 +96,12 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
 .cf .tp-defs { margin-top: var(--cds-gap-md); } .cf .tp-defs summary { cursor: pointer; color: var(--color-fg); } .cf .tp-defs p { margin: var(--cds-gap-sm) 0 0; }
 .cf .lolli { min-height: 500px; } .cf .lolli-s { min-height: 200px; }
 .cf .tp-range[hidden] { display: none; }
+.cf .gp-row td.team { text-decoration: underline dotted; cursor: pointer; } .cf .gp-row:hover td { background: var(--color-border-line); }
+.cf .gp-back { font: inherit; padding: var(--cds-pad-xs) var(--cds-pad-sm); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); background: var(--color-panel); color: var(--color-fg); cursor: pointer; }
+.cf .gp-q { border-collapse: collapse; font-variant-numeric: tabular-nums; } .cf .gp-q td { padding: 1px 6px; text-align: right; } .cf .gp-q td.l { text-align: left; } .cf .gp-q tr:first-child td { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.cf .gp-stats td, .cf .gp-box td { text-align: right; font-variant-numeric: tabular-nums; } .cf .gp-stats td.l, .cf .gp-box td.l { text-align: left; }
+.cf .gp-pct { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); } .cf .gp-sec { font-weight: 600; padding-top: var(--cds-gap-sm); }
+.cf .gp-item { border-top: 1px solid var(--color-border-line); padding: var(--cds-pad-xs) 0; } .cf .gp-meta { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); } .cf .gp-tag { font-weight: 600; }
 .cf .fail { display: flex; align-items: center; justify-content: center; gap: var(--cds-gap-xs); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); min-height: 4rem; }
 .cf .fail::before { content: ""; width: .375rem; height: .375rem; border-radius: 50%; background: var(--color-bad); }
 </style>
@@ -406,6 +412,59 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
     </div>
   </section>
 
+  <section class="card" id="game-page" data-tab="teams" hidden>
+    <div class="pf-head">
+      <div>
+        <h2 data-draw="gp-title">—</h2>
+        <p class="note" data-draw="gp-sub">—</p>
+      </div>
+      <div class="controls" style="margin: 0"><button type="button" class="gp-back">← Back to team</button></div>
+    </div>
+    <div class="tiles">
+      <div class="tile"><div class="label">Final</div><div data-draw="gp-line">—</div></div>
+      <div class="tile"><div class="label">Our pregame line</div><div class="big" data-draw="gp-ours">—</div><div class="sub" data-draw="gp-ours-sub">—</div></div>
+      <div class="tile"><div class="label">Vegas (consensus)</div><div class="big" data-draw="gp-vegas">—</div><div class="sub" data-draw="gp-vegas-sub">—</div></div>
+      <div class="tile"><div class="label">Result vs our line</div><div class="big" data-draw="gp-vs">—</div><div class="sub" data-draw="gp-vs-sub">—</div></div>
+    </div>
+    <p data-draw="gp-story">—</p>
+    <div class="two">
+      <div><h3 class="note">Win probability (ours, before each play)</h3><div class="chartbox" data-draw="gp-wp" style="min-height: 260px"></div></div>
+      <div><h3 class="note">Offensive EPA, running total</h3><div class="chartbox" data-draw="gp-epa" style="min-height: 260px"></div></div>
+    </div>
+    <h3>Team stats</h3>
+    <p class="note">Each number is that team's offense in this game (havoc: its defense). Shading and the small number show the percentile against every FBS-vs-FBS single-game performance from 2010 to 2026: green is good, red is bad, whichever direction "good" runs. Kneel-downs are left out.</p>
+    <div class="scroll" style="max-height: none">
+      <table class="gp-stats" id="gp-stats-table">
+        <thead><tr><th class="l">Stat</th><th data-draw="gp-th-away">—</th><th data-draw="gp-th-home">—</th></tr></thead>
+        <tbody data-draw="gp-stats-body"></tbody>
+      </table>
+    </div>
+    <h3>Box score</h3>
+    <div class="scroll" style="max-height: none">
+      <table class="gp-box" id="gp-box-table">
+        <thead><tr><th class="l"></th><th data-draw="gp-bh-away">—</th><th data-draw="gp-bh-home">—</th></tr></thead>
+        <tbody data-draw="gp-box-body"></tbody>
+      </table>
+    </div>
+    <div class="two">
+      <div><h3>Biggest plays</h3><p class="note">By expected points added (EPA), either direction.</p><div class="gp-list" data-draw="gp-big"></div></div>
+      <div><h3>Plays that swung it</h3><p class="note">By how far the play moved our win probability.</p><div class="gp-list" data-draw="gp-swing"></div></div>
+    </div>
+    <h3>Scoring plays</h3>
+    <div class="gp-list" data-draw="gp-scoring"></div>
+    <h3>Drives</h3>
+    <div class="scroll" style="max-height: 420px">
+      <table class="gp-drives" id="gp-drive-table">
+        <thead><tr><th class="l">Team</th><th>Qtr</th><th class="l">Start</th><th>Plays</th><th>Yards</th><th class="l">Result</th><th>Pts</th></tr></thead>
+        <tbody data-draw="gp-drives"></tbody>
+      </table>
+    </div>
+    <details class="note tp-defs">
+      <summary>How these are built</summary>
+      <p><b>Win probability</b> is our own: fit on every FBS game from 2015 to 2025 from the score, time left, down, distance, field position, timeouts and the model's pregame line (made before kickoff from earlier games only), which fades as the clock runs. <b>EPA</b> (expected points added) and the play-by-play are from CollegeFootballData. <b>Success</b> = a play that gains 50% of the yards needed on 1st down, 70% on 2nd, all of them on 3rd or 4th. <b>Scoring chance</b> = a drive that reached the opponent's 40 or scored. <b>Havoc</b> = tackles for loss, passes defended, interceptions and fumble recoveries per opponent play. <b>Late downs</b> = 3rd and 4th downs. Vegas = the median of the sportsbook lines CollegeFootballData lists.</p>
+    </details>
+  </section>
+
   <section class="card" id="team-card" data-tab="teams" hidden>
     <div class="pf-head">
       <div>
@@ -463,7 +522,7 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
   <section class="card" id="team-sched" data-tab="teams" hidden>
     <h2>Schedule</h2>
     <p class="note" data-draw="ts-coach" data-source="coaches teams"></p>
-    <p class="note"><span data-draw="ts-summary">—</span> Win chance and expected margin for a finished game are what the model said before kickoff, using only earlier games; for an upcoming game they are today's numbers. Opponent ranks are that season's final power ranks (this season: today's).</p>
+    <p class="note"><span data-draw="ts-summary">—</span> Click a finished game (underlined) to open its game page. Win chance and expected margin for a finished game are what the model said before kickoff, using only earlier games; for an upcoming game they are today's numbers. Opponent ranks are that season's final power ranks (this season: today's).</p>
     <div class="scroll">
       <table id="team-sched-table">
         <thead><tr><th>Wk</th><th class="l">Date</th><th class="l">Opponent</th><th class="l">Result</th><th>Win chance</th><th>Expected margin</th><th>Actual margin</th><th class="hide-narrow">vs expected</th></tr></thead>
@@ -1255,7 +1314,7 @@ function schedRows() {
   const t = teamName(), m = TP.mode(), n = TP.n; if (!t) return { status: 'loading', rows: [] };
   if (m === 'cur') {
     const s = dash.data('team_games'); if (s.status !== 'ok') return { status: s.status, rows: [] };
-    return { status: 'ok', rows: s.data.filter((r) => r.team === t).map((r) => ({ wk: r.season_type === 'postseason' ? 'Post' : CF.intOr(n(r.week)), date: r.date, site: r.site, opp: r.opp, fcs: r.opp_fcs === 'True', rank: n(r.opp_rank), final: r.status === 'final', pts: n(r.pts), opp_pts: n(r.opp_pts), wp: n(r.win_prob), em: n(r.exp_margin) })) };
+    return { status: 'ok', rows: s.data.filter((r) => r.team === t).map((r) => ({ wk: r.season_type === 'postseason' ? 'Post' : CF.intOr(n(r.week)), date: r.date, site: r.site, opp: r.opp, fcs: r.opp_fcs === 'True', rank: n(r.opp_rank), final: r.status === 'final', pts: n(r.pts), opp_pts: n(r.opp_pts), wp: n(r.win_prob), em: n(r.exp_margin), gid: GP.find(t, r.opp, r.week, r.season_type) })) };
   }
   const h = CF.rowsOf('team_history') || []; const rk = new Map(h.map((r) => [r.team + '|' + r.season, n(r.rank)]));
   const s = m === 'range' ? null : m; const need = [];
@@ -1265,7 +1324,7 @@ function schedRows() {
   else add(s === c ? 'team_stats' : 'team_stats_hist', (r) => r.team === t && n(r.season) === s);
   rows.sort((a, b) => (a.date || '').localeCompare(b.date || ''));
   const fmtD = d3.utcFormat('%a %b %-d'), fmtY = d3.utcFormat('%b %-d, %Y'), pd = d3.utcParse('%Y-%m-%d');
-  return { status, rows: rows.map((r) => ({ wk: r.season_type === 'postseason' ? 'Post' : CF.intOr(n(r.week)), date: r.date ? (m === 'range' ? fmtY : fmtD)(pd(r.date)) : '', site: r.site, opp: r.opp, fcs: String(r.opp_fbs) !== 'True', rank: rk.get(r.opp + '|' + r.season), final: true, pts: n(r.pts), opp_pts: n(r.opp_pts), wp: n(r.win_prob), em: n(r.exp_margin) })) };
+  return { status, rows: rows.map((r) => ({ wk: r.season_type === 'postseason' ? 'Post' : CF.intOr(n(r.week)), date: r.date ? (m === 'range' ? fmtY : fmtD)(pd(r.date)) : '', site: r.site, opp: r.opp, fcs: String(r.opp_fbs) !== 'True', rank: rk.get(r.opp + '|' + r.season), final: true, pts: n(r.pts), opp_pts: n(r.opp_pts), wp: n(r.win_prob), em: n(r.exp_margin), gid: n(r.season) === TP.CUR() ? GP.find(t, r.opp, r.week, r.season_type) : null })) };
 }
 dash.draw('ts-coach', (el) => {
   const s = dash.data('coaches'); const t = teamName();
@@ -1293,6 +1352,7 @@ dash.draw('ts-body', (tbody) => {
     const { tr, cell } = CF.makeRow(null);
     cell(r.wk); cell(r.date, 'l');
     cell((r.site === 'away' ? '@ ' : r.site === 'neutral' ? 'vs ' : '') + r.opp + (r.fcs ? ' (FCS)' : Number.isFinite(r.rank) ? ` (No. ${r.rank})` : ''), 'l team');
+    if (r.gid) { tr.classList.add('gp-row'); tr.title = 'Open the game page'; tr.addEventListener('click', () => { dash.setParams({ gm: String(r.gid) }); const gpEl = document.querySelector('.cf #game-page'); if (gpEl) gpEl.scrollIntoView({ block: 'start' }); }); }
     if (r.final && !Number.isNaN(r.pts)) { const res = r.pts > r.opp_pts ? 'W' : r.pts < r.opp_pts ? 'L' : 'T'; cell(`${res} ${CF.intOr(r.pts)}–${CF.intOr(r.opp_pts)}`, 'l ' + (res === 'W' ? 'up' : res === 'L' ? 'down' : '')); }
     else cell('—', 'l');
     cell(pct0(r.wp), r.final ? '' : 'big');
@@ -1301,6 +1361,163 @@ dash.draw('ts-body', (tbody) => {
     const d = act - r.em; cell(r.final && Number.isFinite(d) ? CF.sgn1(d) : '—', 'hide-narrow ' + (r.final && Number.isFinite(d) ? (d >= 0 ? 'up' : 'down') : ''));
     return tr;
   }));
+});
+
+// game pages (2026-12-05, Kevin: click a finished game on a team's schedule for a full breakdown). Files from gp build (pages.py).
+const GP = (() => {
+  const n = CF.num;
+  const id = () => dash.params().gm || null;
+  const rows = () => { const s = dash.data('gp_games'); return s.status === 'ok' ? s.data : null; };
+  const game = () => { const r = rows(), g = id(); if (!r || !g) return null; const two = r.filter((x) => String(x.game_id) === String(g)); if (!two.length) return null;
+    const h = two.find((x) => x.team === x.home) || null, a = two.find((x) => x.team === x.away) || null; return { any: two[0], home: h, away: a }; };
+  const plays = () => { const G = game(); if (!G) return { status: 'loading', p: [], d: [] }; const s = dash.data('gp_' + G.any.wk);
+    if (s.status !== 'ok') return { status: s.status, p: [], d: [] };
+    const all = s.data.filter((x) => String(x.game_id) === String(id()));
+    return { status: 'ok', p: all.filter((x) => x.kind === 'play').sort((a, b) => n(a.i) - n(b.i)), d: all.filter((x) => x.kind === 'drive').sort((a, b) => n(a.i) - n(b.i)) }; };
+  const find = (team, opp, week, st) => { const r = rows(); if (!r) return null; const m = r.filter((x) => x.team === team && x.opp === opp);
+    if (!m.length) return null; const w = m.find((x) => String(x.week) === String(week) && (!st || x.season_type === st)); return (w || m[0]).game_id; };
+  const ord = (p) => { if (!Number.isFinite(p)) return ''; const k = Math.round(p), m = k % 100; return k + ((m >= 11 && m <= 13) ? 'th' : ({ 1: 'st', 2: 'nd', 3: 'rd' }[k % 10] || 'th')); };
+  const tint = (p) => { if (!Number.isFinite(p)) return ''; const d = (p - 50) / 50; const pc = Math.round(Math.abs(d) * 38);
+    return `color-mix(in srgb, ${d >= 0 ? 'var(--color-ok)' : 'var(--color-bad)'} ${pc}%, transparent)`; };
+  return { n, id, rows, game, plays, find, ord, tint };
+})();
+document.querySelectorAll('.cf .gp-back').forEach((b) => b.addEventListener('click', () => dash.setParams({ gm: null })));
+dash.onData(() => {          // game page replaces the team view while a game is open
+  const onTeams = (dash.params().tab || 'ratings') === 'teams', open = onTeams && !!GP.id();
+  document.querySelectorAll('.cf #game-page').forEach((el) => { el.hidden = !open; });
+  if (open) document.querySelectorAll('.cf #team-card, .cf #team-history, .cf #team-sched, .cf #team-players').forEach((el) => { el.hidden = true; });
+});
+const gpTxt = (name, f) => dash.draw(name, (el) => { const G = GP.game(); if (!G || !G.home || !G.away) { el.textContent = GP.rows() && GP.id() ? 'No game page for this game yet.' : '—'; return; } el.textContent = f(G); });
+gpTxt('gp-title', (G) => `${G.away.team} ${G.any.away_pts} ${G.any.neutral === 'True' ? 'vs' : 'at'} ${G.home.team} ${G.any.home_pts}`);
+gpTxt('gp-sub', (G) => [G.any.date, G.any.season_type === 'postseason' ? 'Postseason' : 'Week ' + G.any.week, G.any.notes].filter(Boolean).join(' · '));
+dash.draw('gp-line', (el) => {
+  el.replaceChildren(); const G = GP.game(); if (!G || !G.home) { el.textContent = '—'; return; }
+  const t = document.createElement('table'); t.className = 'gp-q';
+  const hq = (G.any.home_q || '').split(',').filter(Boolean), aq = (G.any.away_q || '').split(',').filter(Boolean), nq = Math.max(hq.length, aq.length);
+  const hdr = t.insertRow(); [''].concat(d3.range(nq).map((i) => (i < 4 ? 'Q' + (i + 1) : 'OT' + (i > 4 ? i - 3 : ''))), ['T']).forEach((x) => { const c = hdr.insertCell(); c.textContent = x; });
+  for (const [nm, q, pts] of [[G.away.team, aq, G.any.away_pts], [G.home.team, hq, G.any.home_pts]]) {
+    const r = t.insertRow(); const c0 = r.insertCell(); c0.textContent = nm; c0.className = 'l';
+    for (let i = 0; i < nq; i++) { const c = r.insertCell(); c.textContent = q[i] ?? ''; }
+    const ct = r.insertCell(); ct.textContent = pts; ct.style.fontWeight = 600;
+  }
+  el.append(t);
+});
+const fav = (team, m) => (m >= 0 ? `${team} −${Math.abs(m).toFixed(1)}` : `${team} +${Math.abs(m).toFixed(1)}`);
+gpTxt('gp-ours', (G) => { const m = GP.n(G.home.exp_margin); return Number.isFinite(m) ? fav(m >= 0 ? G.home.team : G.away.team, Math.abs(m)) : 'n/a'; });
+gpTxt('gp-ours-sub', (G) => { const p = GP.n(G.home.win_prob); return Number.isFinite(p) ? `${G.home.team} ${Math.round(100 * p)}% to win, before kickoff` : ''; });
+gpTxt('gp-vegas', (G) => { const s = GP.n(G.any.vegas_home_spread); return Number.isFinite(s) ? (s === 0 ? 'Pick' : fav(s < 0 ? G.home.team : G.away.team, Math.abs(s))) : 'no line'; });
+gpTxt('gp-vegas-sub', (G) => { const t = GP.n(G.any.vegas_total); return Number.isFinite(t) ? 'Total ' + t.toFixed(1) + ' · actual ' + (GP.n(G.any.home_pts) + GP.n(G.any.away_pts)) : ''; });
+gpTxt('gp-vs', (G) => { const m = GP.n(G.home.exp_margin), a = GP.n(G.any.home_pts) - GP.n(G.any.away_pts); return Number.isFinite(m) ? (a - m >= 0 ? G.home.team : G.away.team) + ' by ' + Math.abs(a - m).toFixed(1) : '—'; });
+gpTxt('gp-vs-sub', (G) => { const m = GP.n(G.home.exp_margin), a = GP.n(G.any.home_pts) - GP.n(G.any.away_pts); return Number.isFinite(m) ? `Final margin ${a > 0 ? G.home.team + ' +' + a : a < 0 ? G.away.team + ' +' + (-a) : 'tie'} vs ${G.home.team} ${CF.sgn1(m)} expected` : ''; });
+dash.draw('gp-story', (el) => {
+  const G = GP.game(), P = GP.plays(); if (!G || !G.home || P.status !== 'ok') { el.textContent = '—'; return; }
+  const n = GP.n, h = G.home, a = G.away, hw = n(G.any.home_pts) > n(G.any.away_pts), W = hw ? h : a, L = hw ? a : h;
+  const sw = P.p.filter((x) => Number.isFinite(n(x.wpa))).sort((x, y) => Math.abs(n(y.wpa)) - Math.abs(n(x.wpa)))[0];
+  const bits = [`${W.team} won ${Math.max(n(G.any.home_pts), n(G.any.away_pts))}–${Math.min(n(G.any.home_pts), n(G.any.away_pts))}.`];
+  bits.push(`On a per-play basis ${n(W.o_sr) >= n(L.o_sr) ? 'it also won' : 'it lost'} the success-rate battle, ${Math.round(100 * n(W.o_sr))}% to ${Math.round(100 * n(L.o_sr))}%, and ${n(W.o_epa_play) >= n(L.o_epa_play) ? 'out-gained' : 'was out-gained by'} ${L.team} in EPA per play (${gpFmt('e2', n(W.o_epa_play))} vs ${gpFmt('e2', n(L.o_epa_play))}).`);
+  const tw = n(W.o_to), tl = n(L.o_to); if (tw !== tl) bits.push(`Turnovers: ${W.team} ${tw}, ${L.team} ${tl}.`);
+  const ch = (T) => (n(T.o_n_chances) > 0 ? `${T.team} ${n(T.o_n_chances)} for ${n(T.o_pts_chance).toFixed(1)} points each` : `${T.team} none`);
+  bits.push(`Scoring chances (drives reaching the opponent's 40): ${ch(W)}, ${ch(L)}.`);
+  if (sw) { const toward = n(sw.wpa) > 0 ? h.team : a.team; bits.push(`Biggest swing (Q${sw.period} ${sw.clock}): ${sw.text} — ${Math.round(Math.abs(100 * n(sw.wpa)))} points of win probability toward ${toward}.`); }
+  el.textContent = bits.join(' ');
+});
+function gpChart(box, kind) {
+  box.replaceChildren(); const G = GP.game(), P = GP.plays();
+  if (P.status === 'error') { const d = document.createElement('div'); d.className = 'fail'; d.textContent = 'Failed to load plays'; box.append(d); return; }
+  if (!G || !G.home || P.status !== 'ok' || !P.p.length) return;
+  const n = GP.n, W = Math.max(280, box.clientWidth || 600), H = 250, m = { l: kind === 'wp' ? 40 : 36, r: 12, t: 16, b: 22 };
+  const pts = P.p.map((x, k) => ({ k, ...x })); const x = d3.scaleLinear([0, pts.length], [m.l, W - m.r]);
+  const svg = d3.select(box).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img')
+    .attr('aria-label', kind === 'wp' ? `${G.home.team} win probability through the game` : 'Running offensive EPA for each team');
+  let y, series;
+  if (kind === 'wp') {
+    y = d3.scaleLinear([0, 1], [H - m.b, m.t]);
+    const line = pts.filter((p) => Number.isFinite(n(p.wp))).map((p) => [p.k, n(p.wp)]); line.push([pts.length, n(G.any.home_pts) > n(G.any.away_pts) ? 1 : 0]);
+    [0, 0.25, 0.5, 0.75, 1].forEach((v) => { svg.append('line').attr('class', 'grid').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(v)).attr('y2', y(v)).style('stroke', v === 0.5 ? 'var(--cds-chart-reference, var(--color-fg-muted))' : null);
+      svg.append('text').attr('class', 'ax').attr('x', m.l - 4).attr('y', y(v) + 4).attr('text-anchor', 'end').text(Math.round(100 * Math.max(v, 1 - v)) + '%'); });
+    svg.append('text').attr('class', 'ax').attr('x', m.l + 4).attr('y', m.t + 10).text(G.home.team + ' ↑');
+    svg.append('text').attr('class', 'ax').attr('x', m.l + 4).attr('y', H - m.b - 4).text(G.away.team + ' ↓');
+    svg.append('path').attr('d', d3.area().x((d) => x(d[0])).y0(y(0.5)).y1((d) => y(d[1])).curve(d3.curveStepAfter)(line)).style('fill', dash.colors[0]).style('opacity', 0.15);
+    svg.append('path').attr('d', d3.line().x((d) => x(d[0])).y((d) => y(d[1])).curve(d3.curveStepAfter)(line)).style('fill', 'none').style('stroke', dash.colors[0]).style('stroke-width', 1.8);
+    series = [{ key: 'wp' }];
+  } else {
+    const teams = [G.away.team, G.home.team]; const cum = {}; teams.forEach((t) => { cum[t] = [[0, 0]]; }); const run = { [teams[0]]: 0, [teams[1]]: 0 };
+    pts.forEach((p) => { if (String(p.scrim) === 'True' && Number.isFinite(n(p.epa)) && run[p.offense] !== undefined) { run[p.offense] += n(p.epa); cum[p.offense].push([p.k, run[p.offense]]); } });
+    teams.forEach((t) => cum[t].push([pts.length, run[t]]));
+    const all = teams.flatMap((t) => cum[t].map((d) => d[1])); y = d3.scaleLinear([Math.min(0, d3.min(all)), Math.max(0, d3.max(all))], [H - m.b, m.t]).nice();
+    y.ticks(5).forEach((v) => { svg.append('line').attr('class', 'grid').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(v)).attr('y2', y(v)).style('stroke', v === 0 ? 'var(--cds-chart-reference, var(--color-fg-muted))' : null);
+      svg.append('text').attr('class', 'ax').attr('x', m.l - 4).attr('y', y(v) + 4).attr('text-anchor', 'end').text(v > 0 ? '+' + v : v); });
+    teams.forEach((t, i) => { svg.append('path').attr('d', d3.line().x((d) => x(d[0])).y((d) => y(d[1])).curve(d3.curveStepAfter)(cum[t])).style('fill', 'none').style('stroke', dash.colors[i === 1 ? 0 : 1]).style('stroke-width', 1.8);
+      const last = cum[t][cum[t].length - 1]; svg.append('text').attr('class', 'ax').attr('x', W - m.r - 2).attr('y', y(last[1]) - 4).attr('text-anchor', 'end').style('fill', dash.colors[i === 1 ? 0 : 1]).text(t + ' ' + CF.sgn1(last[1])); });
+  }
+  let prev = null; pts.forEach((p) => { if (prev !== null && p.period !== prev) { svg.append('line').attr('x1', x(p.k)).attr('x2', x(p.k)).attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-grid, var(--color-border-line))').style('stroke-dasharray', '3 3');
+    svg.append('text').attr('class', 'ax').attr('x', x(p.k) + 3).attr('y', H - 6).text(n(p.period) <= 4 ? 'Q' + p.period : 'OT'); } prev = p.period; });
+  svg.append('text').attr('class', 'ax').attr('x', m.l + 3).attr('y', H - 6).text('Q1');
+  const tip = d3.select(box).append('div').attr('class', 'tip').style('display', 'none'); const mk = svg.append('line').style('stroke', 'var(--color-fg-muted)').style('display', 'none');
+  svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).style('fill', 'transparent')
+    .on('mousemove', (ev) => { const [mx] = d3.pointer(ev); const k = Math.max(0, Math.min(pts.length - 1, Math.round(x.invert(mx)))); const p = pts[k];
+      mk.style('display', null).attr('x1', x(k)).attr('x2', x(k)).attr('y1', m.t).attr('y2', H - m.b);
+      const [bx, by] = d3.pointer(ev, box); tip.style('display', null).style('left', Math.min(bx + 12, W - 260) + 'px').style('top', (by + 12) + 'px').style('white-space', 'normal').style('width', '240px')
+        .text(`Q${p.period} ${p.clock} · ${G.away.team} ${p.as}–${p.hs} ${G.home.team} · ${G.home.team} ${Math.round(100 * n(p.wp))}% · ${p.text}`); })
+    .on('mouseleave', () => { tip.style('display', 'none'); mk.style('display', 'none'); });
+}
+dash.draw('gp-wp', (box) => gpChart(box, 'wp'));
+dash.draw('gp-epa', (box) => gpChart(box, 'epa'));
+const GP_ROWS = [['Overall', null], ['EPA per play', 'epa_play', 'e2'], ['Success rate', 'sr', 'pct'], ['Yards per play', 'ypp', 'f1'], ['Explosive plays (20+ yds)', 'expl', 'pct'],
+  ['Passing', null], ['EPA per dropback', 'epa_db', 'e2'], ['Success rate', 'sr_db', 'pct'], ['Yards per dropback', 'y_db', 'f1'], ['Sack rate', 'sack', 'pct'],
+  ['Rushing', null], ['EPA per run', 'epa_ru', 'e2'], ['Success rate', 'sr_ru', 'pct'], ['Yards per carry', 'ypc', 'f1'], ['Stuff rate (runs for 0 or less)', 'stuff', 'pct'],
+  ['Situations', null], ['Early-down EPA per play', 'ed_epa', 'e2'], ['Late-down conversions (3rd & 4th)', 'late', 'pct'], ['3rd-down conversions', 'third', 'pct'],
+  ['Drives', null], ['Points per drive', 'ppd', 'f2'], ['Starting field position', 'start', 'own'], ['Scoring chances per drive', 'chance_rate', 'pct'], ['Points per scoring chance', 'pts_chance', 'f2'],
+  ['Defense and turnovers', null], ['Havoc created', 'havoc', 'pct', 'd'], ['Turnovers', 'to', 'int']];
+const gpFmt = (f, v) => (!Number.isFinite(v) ? '—' : typeof f === 'function' ? f(v) : f === 'pct' ? Math.round(100 * v) + '%' : f === 'f1' ? v.toFixed(1) : f === 'f2' ? v.toFixed(2)
+  : f === 'e2' ? (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(2) : f === 'own' ? 'own ' + v.toFixed(0) : f === 'int' ? String(Math.round(v)) : String(v));
+gpTxt('gp-th-away', (G) => G.away.team); gpTxt('gp-th-home', (G) => G.home.team); gpTxt('gp-bh-away', (G) => G.away.team); gpTxt('gp-bh-home', (G) => G.home.team);
+dash.draw('gp-stats-body', (tbody) => {
+  const s = dash.data('gp_games'); if (s.status === 'error') return CF.failRow(tbody, 3);
+  const G = GP.game(); if (!G || !G.home || !G.away) return tbody.replaceChildren();
+  tbody.replaceChildren(...GP_ROWS.map(([lab, k, f, side]) => {
+    const tr = document.createElement('tr');
+    if (!k) { const c = tr.insertCell(); c.colSpan = 3; c.className = 'l gp-sec'; c.textContent = lab; return tr; }
+    const c0 = tr.insertCell(); c0.className = 'l'; c0.textContent = lab;
+    for (const T of [G.away, G.home]) {
+      const pre = side === 'd' ? 'd_' : 'o_', v = GP.n(T[pre + k]), p = GP.n(T['p_' + pre + k]);
+      const c = tr.insertCell(); c.style.background = GP.tint(p); c.textContent = gpFmt(f, v);
+      if (Number.isFinite(p)) { const sp = document.createElement('span'); sp.className = 'gp-pct'; sp.textContent = ' ' + GP.ord(p); c.append(sp); }
+    }
+    return tr;
+  }));
+});
+const GP_BOX = [['First downs', 'b_firstDowns'], ['Total yards', 'b_totalYards'], ['Comp–Att', 'b_completionAttempts'], ['Passing yards', 'b_netPassingYards'], ['Rushes', 'b_rushingAttempts'],
+  ['Rushing yards', 'b_rushingYards'], ['3rd downs', 'b_thirdDownEff'], ['4th downs', 'b_fourthDownEff'], ['Penalties–yards', 'b_totalPenaltiesYards'], ['Turnovers', 'b_turnovers'],
+  ['Sacks (by defense)', 'b_sacks'], ['Tackles for loss', 'b_tacklesForLoss'], ['Passes defended', 'b_passesDeflected'], ['Possession', 'b_possessionTime']];
+dash.draw('gp-box-body', (tbody) => {
+  const G = GP.game(); if (!G || !G.home || !G.away) return tbody.replaceChildren();
+  tbody.replaceChildren(...GP_BOX.map(([lab, k]) => { const tr = document.createElement('tr'); const c0 = tr.insertCell(); c0.className = 'l'; c0.textContent = lab;
+    for (const T of [G.away, G.home]) { const c = tr.insertCell(); c.textContent = (T[k] ?? '') === '' ? '—' : String(T[k]).replace('-', '–'); } return tr; }));
+});
+function gpList(el, pick) {
+  el.replaceChildren(); const G = GP.game(), P = GP.plays();
+  if (P.status === 'error') { const d = document.createElement('div'); d.className = 'fail'; d.textContent = 'Failed to load plays'; el.append(d); return; }
+  if (!G || !G.home || P.status !== 'ok') return;
+  for (const [p, tag] of pick(P.p, G)) {
+    const row = document.createElement('div'); row.className = 'gp-item';
+    const a = document.createElement('div'); a.className = 'gp-meta'; a.textContent = `Q${GP.n(p.period) <= 4 ? p.period : 'OT'} ${p.clock} · ${p.offense} · ${G.away.team} ${p.as}–${p.hs} ${G.home.team}`;
+    const b = document.createElement('div'); b.className = 'gp-tag'; b.textContent = tag;
+    const c = document.createElement('div'); c.textContent = p.text; row.append(a, b, c); el.append(row);
+  }
+}
+dash.draw('gp-big', (el) => gpList(el, (P) => P.filter((x) => String(x.scrim) === 'True' && Number.isFinite(GP.n(x.epa))).sort((x, y) => Math.abs(GP.n(y.epa)) - Math.abs(GP.n(x.epa))).slice(0, 8)
+  .map((x) => [x, (GP.n(x.epa) >= 0 ? '+' : '−') + Math.abs(GP.n(x.epa)).toFixed(1) + ' EPA for ' + x.offense])));
+dash.draw('gp-swing', (el) => gpList(el, (P, G) => P.filter((x) => Number.isFinite(GP.n(x.wpa))).sort((x, y) => Math.abs(GP.n(y.wpa)) - Math.abs(GP.n(x.wpa))).slice(0, 8)
+  .map((x) => [x, Math.round(Math.abs(100 * GP.n(x.wpa))) + ' pts of win probability toward ' + (GP.n(x.wpa) > 0 ? G.home.team : G.away.team)])));
+dash.draw('gp-scoring', (el) => gpList(el, (P) => P.filter((x) => String(x.scoring) === 'True' && Number.isFinite(GP.n(x.ha)) && (GP.n(x.ha) !== GP.n(x.hs) || GP.n(x.aa) !== GP.n(x.as)))
+  .map((x) => [x, `${GP.n(x.ha) - GP.n(x.hs) + GP.n(x.aa) - GP.n(x.as)} pts for ${GP.n(x.ha) > GP.n(x.hs) ? GP.game().home.team : GP.game().away.team} · ${x.aa}–${x.ha}`])));
+dash.draw('gp-drives', (tbody) => {
+  const G = GP.game(), P = GP.plays(); if (P.status === 'error') return CF.failRow(tbody, 7); if (!G || P.status !== 'ok') return tbody.replaceChildren();
+  tbody.replaceChildren(...P.d.map((d) => { const tr = document.createElement('tr'); const y = GP.n(d.ytg);
+    [[d.offense, 'l team'], [GP.n(d.period) <= 4 ? d.period : 'OT', ''], [Number.isFinite(y) ? (y >= 50 ? 'Own ' + (100 - y) : 'Opp ' + y) : '—', 'l'], [CF.intOr(GP.n(d.down)), ''], [CF.intOr(GP.n(d.yards)), ''],
+     [String(d.text || ''), 'l'], [CF.intOr(GP.n(d.hs)), '']].forEach(([v, cl]) => { const c = tr.insertCell(); c.textContent = v; c.className = cl; });
+    if (GP.n(d.hs) > 0) tr.style.fontWeight = 600; return tr; }));
 });
 
 dash.draw('tpl-body', (box) => {
