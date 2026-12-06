@@ -424,6 +424,7 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
       <div class="tile"><div class="label">Final</div><div data-draw="gp-line">—</div></div>
       <div class="tile"><div class="label">Our pregame line</div><div class="big" data-draw="gp-ours">—</div><div class="sub" data-draw="gp-ours-sub">—</div></div>
       <div class="tile"><div class="label">Vegas (consensus)</div><div class="big" data-draw="gp-vegas">—</div><div class="sub" data-draw="gp-vegas-sub">—</div></div>
+      <div class="tile"><div class="label">Deserved win %</div><div class="big" data-draw="gp-dwp">—</div><div class="sub" data-draw="gp-dwp-sub">—</div></div>
       <div class="tile"><div class="label">Result vs our line</div><div class="big" data-draw="gp-vs">—</div><div class="sub" data-draw="gp-vs-sub">—</div></div>
     </div>
     <p data-draw="gp-story">—</p>
@@ -461,7 +462,7 @@ select, input { font: inherit; color: var(--color-fg); background: var(--color-p
     </div>
     <details class="note tp-defs">
       <summary>How these are built</summary>
-      <p><b>Win probability</b> is our own: fit on every FBS game from 2015 to 2025 from the score, time left, down, distance, field position, timeouts and the model's pregame line (made before kickoff from earlier games only), which fades as the clock runs. <b>EPA</b> (expected points added) and the play-by-play are from CollegeFootballData. <b>Success</b> = a play that gains 50% of the yards needed on 1st down, 70% on 2nd, all of them on 3rd or 4th. <b>Scoring chance</b> = a drive that reached the opponent's 40 or scored. <b>Havoc</b> = tackles for loss, passes defended, interceptions and fumble recoveries per opponent play. <b>Late downs</b> = 3rd and 4th downs. Vegas = the median of the sportsbook lines CollegeFootballData lists.</p>
+      <p><b>Deserved win %</b> is the same measure as the Resume tab's deserved wins and luck: how often a team with this game's EPA margin and EPA per play margin (garbage time out, no scoreboard, neutral field) wins, fit on 2015-2025 FBS games. <b>Win probability</b> is our own: fit on every FBS game from 2015 to 2025 from the score, time left, down, distance, field position, timeouts and the model's pregame line (made before kickoff from earlier games only), which fades as the clock runs. <b>EPA</b> (expected points added) and the play-by-play are from CollegeFootballData. <b>Success</b> = a play that gains 50% of the yards needed on 1st down, 70% on 2nd, all of them on 3rd or 4th. <b>Scoring chance</b> = a drive that reached the opponent's 40 or scored. <b>Havoc</b> = tackles for loss, passes defended, interceptions and fumble recoveries per opponent play. <b>Late downs</b> = 3rd and 4th downs. Vegas = the median of the sportsbook lines CollegeFootballData lists.</p>
     </details>
   </section>
 
@@ -1407,6 +1408,9 @@ gpTxt('gp-ours', (G) => { const m = GP.n(G.home.exp_margin); return Number.isFin
 gpTxt('gp-ours-sub', (G) => { const p = GP.n(G.home.win_prob); return Number.isFinite(p) ? `${G.home.team} ${Math.round(100 * p)}% to win, before kickoff` : ''; });
 gpTxt('gp-vegas', (G) => { const s = GP.n(G.any.vegas_home_spread); return Number.isFinite(s) ? (s === 0 ? 'Pick' : fav(s < 0 ? G.home.team : G.away.team, Math.abs(s))) : 'no line'; });
 gpTxt('gp-vegas-sub', (G) => { const t = GP.n(G.any.vegas_total); return Number.isFinite(t) ? 'Total ' + t.toFixed(1) + ' · actual ' + (GP.n(G.any.home_pts) + GP.n(G.any.away_pts)) : ''; });
+gpTxt('gp-dwp', (G) => { const d = GP.n(G.home.deserved_wp); if (!Number.isFinite(d)) return 'n/a'; const W = d >= 0.5 ? G.home.team : G.away.team; const m = Math.max(d, 1 - d); return `${W} ${m > 0.99 ? '>99' : Math.round(100 * m)}%`; });
+gpTxt('gp-dwp-sub', (G) => { const d = GP.n(G.home.deserved_wp); if (!Number.isFinite(d)) return ''; const hw = GP.n(G.any.home_pts) > GP.n(G.any.away_pts), win = hw ? G.home.team : G.away.team, dw = hw ? d : 1 - d;
+  return `${win} won; it would win ${dw > 0.99 ? 'over 99' : dw < 0.01 ? 'under 1' : Math.round(100 * dw)}% of games played like this (from EPA, no scoreboard)`; });
 gpTxt('gp-vs', (G) => { const m = GP.n(G.home.exp_margin), a = GP.n(G.any.home_pts) - GP.n(G.any.away_pts); return Number.isFinite(m) ? (a - m >= 0 ? G.home.team : G.away.team) + ' by ' + Math.abs(a - m).toFixed(1) : '—'; });
 gpTxt('gp-vs-sub', (G) => { const m = GP.n(G.home.exp_margin), a = GP.n(G.any.home_pts) - GP.n(G.any.away_pts); return Number.isFinite(m) ? `Final margin ${a > 0 ? G.home.team + ' +' + a : a < 0 ? G.away.team + ' +' + (-a) : 'tie'} vs ${G.home.team} ${CF.sgn1(m)} expected` : ''; });
 dash.draw('gp-story', (el) => {
