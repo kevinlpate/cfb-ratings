@@ -1414,7 +1414,7 @@ dash.draw('gp-story', (el) => {
   const n = GP.n, h = G.home, a = G.away, hw = n(G.any.home_pts) > n(G.any.away_pts), W = hw ? h : a, L = hw ? a : h;
   const sw = P.p.filter((x) => Number.isFinite(n(x.wpa))).sort((x, y) => Math.abs(n(y.wpa)) - Math.abs(n(x.wpa)))[0];
   const bits = [`${W.team} won ${Math.max(n(G.any.home_pts), n(G.any.away_pts))}–${Math.min(n(G.any.home_pts), n(G.any.away_pts))}.`];
-  bits.push(`On a per-play basis ${n(W.o_sr) >= n(L.o_sr) ? 'it also won' : 'it lost'} the success-rate battle, ${Math.round(100 * n(W.o_sr))}% to ${Math.round(100 * n(L.o_sr))}%, and ${n(W.o_epa_play) >= n(L.o_epa_play) ? 'out-gained' : 'was out-gained by'} ${L.team} in EPA per play (${gpFmt('e2', n(W.o_epa_play))} vs ${gpFmt('e2', n(L.o_epa_play))}).`);
+  bits.push(`On a per-play basis ${n(W.o_sr) >= n(L.o_sr) ? 'it also won' : 'it lost'} the success-rate battle, ${Math.round(100 * n(W.o_sr))}% to ${Math.round(100 * n(L.o_sr))}%, and averaged ${gpFmt('e2', n(W.o_epa_play))} EPA per play to ${L.team}'s ${gpFmt('e2', n(L.o_epa_play))}.`);
   const tw = n(W.o_to), tl = n(L.o_to); if (tw !== tl) bits.push(`Turnovers: ${W.team} ${tw}, ${L.team} ${tl}.`);
   const ch = (T) => (n(T.o_n_chances) > 0 ? `${T.team} ${n(T.o_n_chances)} for ${n(T.o_pts_chance).toFixed(1)} points each` : `${T.team} none`);
   bits.push(`Scoring chances (drives reaching the opponent's 40): ${ch(W)}, ${ch(L)}.`);

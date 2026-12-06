@@ -6,7 +6,7 @@ drive,401856670,4,1,,Utah,0.0,,,,3,,74,8.0,,,,,,,Punt
 drive,401856670,5,1,,Arkansas,0.0,,,,4,,94,25.0,,,,,,,Punt
 drive,401856670,6,2,,Utah,0.0,,,,3,,65,31.0,,,,,,,Interception
 drive,401856670,7,2,,Arkansas,0.0,,,,3,,71,-1.0,,,,,,,Interception
-drive,401856670,8,2,,Utah,7.0,,,,3,,24,24.0,,,,,,,TD
+drive,401856670,8,2,,Utah,0.0,,,,3,,24,24.0,,,,,,,TD
 drive,401856670,9,2,,Arkansas,0.0,,,,10,,75,42.0,,,,,,,Missed FG
 drive,401856670,10,2,,Utah,7.0,,,,6,,67,67.0,,,,,,,TD
 drive,401856670,11,2,,Arkansas,0.0,,,,3,,75,2.0,,,,,,,Punt
@@ -201,7 +201,7 @@ drive,401856671,8,1,,Southern Miss,0.0,,,,5,,75,16.0,,,,,,,Punt
 drive,401856671,9,2,,Auburn,0.0,,,,5,,68,13.0,,,,,,,Punt
 drive,401856671,10,2,,Southern Miss,0.0,,,,3,,80,3.0,,,,,,,Punt
 drive,401856671,11,2,,Auburn,7.0,,,,8,,85,85.0,,,,,,,TD
-drive,401856671,12,2,,Southern Miss,7.0,,,,14,,75,75.0,,,,,,,TD
+drive,401856671,12,2,,Southern Miss,8.0,,,,14,,75,75.0,,,,,,,TD
 drive,401856671,13,2,,Auburn,3.0,,,,3,,71,33.0,,,,,,,FG
 drive,401856671,14,3,,Auburn,7.0,,,,12,,75,75.0,,,,,,,TD
 drive,401856671,15,3,,Southern Miss,0.0,,,,3,,75,8.0,,,,,,,Punt
@@ -397,9 +397,9 @@ drive,401856672,6,2,,Campbell,0.0,,,,6,,75,6.0,,,,,,,Punt
 drive,401856672,7,2,,Campbell,0.0,,,,4,,75,11.0,,,,,,,Fumble
 drive,401856672,8,2,,Florida,7.0,,,,2,,36,36.0,,,,,,,TD
 drive,401856672,9,2,,Campbell,0.0,,,,3,,75,4.0,,,,,,,Punt
-drive,401856672,10,2,,Florida,7.0,,,,8,,85,85.0,,,,,,,TD
+drive,401856672,10,2,,Florida,0.0,,,,8,,85,85.0,,,,,,,TD
 drive,401856672,11,2,,Campbell,0.0,,,,3,,75,5.0,,,,,,,Punt
-drive,401856672,12,2,,Florida,7.0,,,,6,,44,44.0,,,,,,,TD
+drive,401856672,12,2,,Florida,0.0,,,,6,,44,44.0,,,,,,,TD
 drive,401856672,13,2,,Campbell,0.0,,,,1,,75,4.0,,,,,,,End of half
 drive,401856672,14,3,,Florida,0.0,,,,3,,70,0.0,,,,,,,Punt
 drive,401856672,15,3,,Campbell,0.0,,,,6,,85,33.0,,,,,,,Punt
@@ -572,9 +572,9 @@ play,401856672,155,4,1:08,Florida,52.0,3.0,52.0,3.0,2,16.0,77,5.0,Rush,False,Tru
 play,401856672,156,4,0:23,Florida,52.0,3.0,52.0,3.0,3,11.0,72,14.0,Pass Reception,False,True,2.5384,1.0,-0.0,"(00:33) No Huddle-Shotgun #9 T.Jones Jr. pass complete short left to #83 J.Williams caught at FLA42, for 14 yards to the FLA42 (#4 C.Arrington), 1ST DOWN"
 play,401856672,157,4,0:05,Florida,52.0,3.0,52.0,3.0,1,10.0,58,15.0,Rush,False,True,1.2093,1.0,0.0,"(00:05) No Huddle-Shotgun #27 B.Louis rush right for 15 yards gain to the CU43 (#0 E.Spivey), 1ST DOWN"
 drive,401856673,1,1,,Georgia,0.0,,,,1,,0,0.0,,,,,,,Fumble
-drive,401856673,2,1,,Georgia,0.0,,,,2,,18,18.0,,,,,,,End of half
+drive,401856673,2,1,,Georgia,7.0,,,,2,,18,18.0,,,,,,,TD
 drive,401856673,3,1,,Western Kentucky,0.0,,,,3,,75,3.0,,,,,,,Punt
-drive,401856673,4,1,,Georgia,7.0,,,,2,,50,50.0,,,,,,,TD
+drive,401856673,4,1,,Georgia,0.0,,,,2,,50,50.0,,,,,,,TD
 drive,401856673,5,1,,Western Kentucky,0.0,,,,3,,75,0.0,,,,,,,Punt
 drive,401856673,6,1,,Georgia,7.0,,,,7,,64,64.0,,,,,,,TD
 drive,401856673,7,1,,Western Kentucky,0.0,,,,13,,75,35.0,,,,,,,Punt
@@ -587,7 +587,7 @@ drive,401856673,13,2,,Western Kentucky,0.0,,,,2,,75,-9.0,,,,,,,Fumble
 drive,401856673,14,2,,Georgia,7.0,,,,3,,16,16.0,,,,,,,TD
 drive,401856673,15,2,,Western Kentucky,0.0,,,,6,,75,16.0,,,,,,,Punt
 drive,401856673,16,2,,Georgia,0.0,,,,3,,91,6.0,,,,,,,Fumble
-drive,401856673,17,2,,Western Kentucky,7.0,,,,1,,15,15.0,,,,,,,TD
+drive,401856673,17,2,,Western Kentucky,6.0,,,,1,,15,15.0,,,,,,,TD
 drive,401856673,18,2,,Georgia,0.0,,,,2,,79,4.0,,,,,,,End of half
 drive,401856673,19,3,,Georgia,7.0,,,,3,,84,84.0,,,,,,,TD
 drive,401856673,20,3,,Western Kentucky,0.0,,,,6,,75,23.0,,,,,,,Punt
@@ -792,7 +792,7 @@ drive,401856674,14,3,,Alabama,3.0,,,,8,,59,43.0,,,,,,,FG
 drive,401856674,15,3,,Kentucky,0.0,,,,3,,75,-4.0,,,,,,,End of half
 drive,401856674,16,3,,Alabama,7.0,,,,5,,21,21.0,,,,,,,TD
 drive,401856674,17,3,,Kentucky,0.0,,,,4,,75,9.0,,,,,,,Downs
-drive,401856674,18,3,,Alabama,7.0,,,,2,,34,34.0,,,,,,,TD
+drive,401856674,18,3,,Alabama,8.0,,,,2,,34,34.0,,,,,,,TD
 drive,401856674,19,3,,Kentucky,0.0,,,,3,,75,3.0,,,,,,,Punt
 drive,401856674,20,4,,Alabama,7.0,,,,9,,74,74.0,,,,,,,TD
 drive,401856674,21,4,,Kentucky,0.0,,,,8,,75,18.0,,,,,,,Downs
@@ -976,7 +976,7 @@ drive,401856676,11,2,,Ole Miss,3.0,,,,1,,38,14.0,,,,,,,FG
 drive,401856676,12,3,,Charlotte,3.0,,,,7,,75,64.0,,,,,,,FG
 drive,401856676,13,3,,Ole Miss,0.0,,,,3,,75,-6.0,,,,,,,Punt
 drive,401856676,14,3,,Charlotte,3.0,,,,11,,66,59.0,,,,,,,FG
-drive,401856676,15,3,,Ole Miss,0.0,,,,7,,75,75.0,,,,,,,End of half
+drive,401856676,15,3,,Ole Miss,7.0,,,,7,,75,75.0,,,,,,,TD
 drive,401856676,16,4,,Charlotte,3.0,,,,7,,75,64.0,,,,,,,FG
 drive,401856676,17,4,,Ole Miss,7.0,,,,8,,70,70.0,,,,,,,TD
 drive,401856676,18,4,,Charlotte,0.0,,,,6,,75,30.0,,,,,,,Punt
@@ -1719,7 +1719,7 @@ drive,401856680,12,2,,South Carolina,0.0,,,,4,,73,39.0,,,,,,,Interception
 drive,401856680,13,2,,Towson,0.0,,,,1,,81,-2.0,,,,,,,End of half
 drive,401856680,14,3,,Towson,0.0,,,,3,,75,-7.0,,,,,,,Punt
 drive,401856680,15,3,,South Carolina,7.0,,,,3,,67,67.0,,,,,,,TD
-drive,401856680,16,3,,Towson,7.0,,,,11,,75,75.0,,,,,,,TD
+drive,401856680,16,3,,Towson,6.0,,,,11,,75,75.0,,,,,,,TD
 drive,401856680,17,3,,South Carolina,0.0,,,,14,,73,70.0,,,,,,,Downs
 drive,401856680,18,3,,Towson,0.0,,,,3,,97,1.0,,,,,,,Punt
 drive,401856680,19,3,,Towson,0.0,,,,3,,75,0.0,,,,,,,Punt
@@ -1909,7 +1909,7 @@ drive,401856681,6,2,,Georgia Tech,0.0,,,,5,,75,60.0,,,,,,,Interception
 drive,401856681,7,2,,Georgia Tech,0.0,,,,3,,75,1.0,,,,,,,Punt
 drive,401856681,8,2,,Tennessee,0.0,,,,8,,90,26.0,,,,,,,Punt
 drive,401856681,9,2,,Georgia Tech,0.0,,,,3,,84,4.0,,,,,,,Punt
-drive,401856681,10,2,,Tennessee,7.0,,,,6,,55,55.0,,,,,,,TD
+drive,401856681,10,2,,Tennessee,0.0,,,,6,,55,55.0,,,,,,,TD
 drive,401856681,11,2,,Georgia Tech,0.0,,,,9,,75,64.0,,,,,,,Interception
 drive,401856681,12,2,,Tennessee,0.0,,,,2,,71,4.0,,,,,,,End of half
 drive,401856681,13,3,,Tennessee,7.0,,,,8,,75,75.0,,,,,,,TD
@@ -2293,7 +2293,7 @@ drive,401856683,2,1,,Texas A&M,0.0,,,,3,,80,7.0,,,,,,,Punt
 drive,401856683,3,1,,Arizona State,0.0,,,,5,,82,18.0,,,,,,,Punt
 drive,401856683,4,1,,Texas A&M,0.0,,,,3,,70,1.0,,,,,,,Punt
 drive,401856683,5,1,,Texas A&M,7.0,,,,2,,8,8.0,,,,,,,TD
-drive,401856683,6,1,,Arizona State,0.0,,,,11,,75,75.0,,,,,,,End of half
+drive,401856683,6,1,,Arizona State,7.0,,,,11,,75,75.0,,,,,,,TD
 drive,401856683,7,1,,Texas A&M,7.0,,,,13,,75,75.0,,,,,,,TD
 drive,401856683,8,2,,Arizona State,3.0,,,,7,,75,62.0,,,,,,,FG
 drive,401856683,9,2,,Texas A&M,0.0,,,,3,,83,1.0,,,,,,,Punt
@@ -2497,7 +2497,7 @@ drive,401856684,20,3,,Delaware,0.0,,,,8,,78,13.0,,,,,,,Punt
 drive,401856684,21,3,,Vanderbilt,7.0,,,,10,,60,60.0,,,,,,,TD
 drive,401856684,22,4,,Delaware,3.0,,,,7,,75,52.0,,,,,,,FG
 drive,401856684,23,4,,Vanderbilt,0.0,,,,6,,75,17.0,,,,,,,Punt
-drive,401856684,24,4,,Delaware,7.0,,,,4,,80,80.0,,,,,,,TD
+drive,401856684,24,4,,Delaware,6.0,,,,4,,80,80.0,,,,,,,TD
 drive,401856684,25,4,,Vanderbilt,0.0,,,,7,,57,36.0,,,,,,,Downs
 drive,401856684,26,4,,Delaware,0.0,,,,8,,79,38.0,,,,,,,Interception
 drive,401856684,27,4,,Vanderbilt,0.0,,,,3,,56,-3.0,,,,,,,End of half
@@ -2848,7 +2848,7 @@ drive,401856782,3,1,,Oregon,0.0,,,,3,,75,8.0,,,,,,,Punt
 drive,401856782,4,1,,Oklahoma State,0.0,,,,8,,80,80.0,,,,,,,Interception
 drive,401856782,5,1,,Oklahoma State,0.0,,,,6,,75,28.0,,,,,,,Punt
 drive,401856782,6,1,,Oregon,0.0,,,,6,,80,27.0,,,,,,,Downs
-drive,401856782,7,1,,Oklahoma State,0.0,,,,5,,47,47.0,,,,,,,End of half
+drive,401856782,7,1,,Oklahoma State,7.0,,,,5,,47,47.0,,,,,,,TD
 drive,401856782,8,2,,Oregon,0.0,,,,4,,75,-4.0,,,,,,,Punt
 drive,401856782,9,2,,Oklahoma State,7.0,,,,8,,65,65.0,,,,,,,TD
 drive,401856782,10,2,,Oregon,0.0,,,,6,,75,14.0,,,,,,,Punt
@@ -2863,7 +2863,7 @@ drive,401856782,19,3,,Oklahoma State,0.0,,,,3,,83,3.0,,,,,,,Punt
 drive,401856782,20,3,,Oregon,0.0,,,,7,,67,19.0,,,,,,,Downs
 drive,401856782,21,3,,Oklahoma State,3.0,,,,10,,52,26.0,,,,,,,FG
 drive,401856782,22,3,,Oregon,7.0,,,,3,,50,50.0,,,,,,,TD
-drive,401856782,23,4,,Oklahoma State,7.0,,,,12,,75,75.0,,,,,,,TD
+drive,401856782,23,4,,Oklahoma State,6.0,,,,12,,75,75.0,,,,,,,TD
 drive,401856782,24,4,,Oklahoma State,0.0,,,,1,,3,-2.0,,,,,,,Fumble
 drive,401856782,25,4,,Oregon,0.0,,,,3,,80,4.0,,,,,,,Punt
 drive,401856782,26,4,,Oklahoma State,0.0,,,,3,,71,1.0,,,,,,,Punt
@@ -3059,27 +3059,27 @@ drive,401856783,2,1,,Texas Tech,0.0,,,,10,,97,43.0,,,,,,,Punt
 drive,401856783,3,1,,Oregon State,0.0,,,,11,,91,55.0,,,,,,,Missed FG
 drive,401856783,4,1,,Texas Tech,0.0,,,,8,,69,20.0,,,,,,,Punt
 drive,401856783,5,2,,Oregon State,0.0,,,,3,,90,-9.0,,,,,,,Punt
-drive,401856783,6,2,,Texas Tech,0.0,,,,5,,49,49.0,,,,,,,End of half
+drive,401856783,6,2,,Texas Tech,7.0,,,,5,,49,49.0,,,,,,,TD
 drive,401856783,7,2,,Oregon State,7.0,,,,1,,75,75.0,,,,,,,TD
 drive,401856783,8,2,,Texas Tech,7.0,,,,11,,73,73.0,,,,,,,TD
 drive,401856783,9,2,,Oregon State,0.0,,,,7,,85,35.0,,,,,,,Interception
 drive,401856783,10,2,,Texas Tech,0.0,,,,5,,65,4.0,,,,,,,Punt
 drive,401856783,11,2,,Oregon State,0.0,,,,3,,84,4.0,,,,,,,Punt
 drive,401856783,12,3,,Texas Tech,0.0,,,,3,,80,3.0,,,,,,,Punt
-drive,401856783,13,3,,Oregon State,7.0,,,,6,,76,76.0,,,,,,,TD
+drive,401856783,13,3,,Oregon State,6.0,,,,6,,76,76.0,,,,,,,TD
 drive,401856783,14,3,,Texas Tech,7.0,,,,8,,75,75.0,,,,,,,TD
-drive,401856783,15,3,,Oregon State,7.0,,,,8,,75,75.0,,,,,,,TD
+drive,401856783,15,3,,Oregon State,8.0,,,,8,,75,75.0,,,,,,,TD
 drive,401856783,16,3,,Texas Tech,0.0,,,,3,,64,6.0,,,,,,,Punt
 drive,401856783,17,3,,Oregon State,0.0,,,,3,,79,6.0,,,,,,,Punt
 drive,401856783,18,3,,Texas Tech,0.0,,,,4,,67,-12.0,,,,,,,End of half
 drive,401856783,19,4,,Oregon State,3.0,,,,3,,22,6.0,,,,,,,FG
 drive,401856783,20,4,,Texas Tech,0.0,,,,3,,74,2.0,,,,,,,Punt
 drive,401856783,21,4,,Oregon State,0.0,,,,3,,71,9.0,,,,,,,Punt
-drive,401856783,22,4,,Texas Tech,7.0,,,,6,,62,62.0,,,,,,,TD
+drive,401856783,22,4,,Texas Tech,0.0,,,,6,,62,62.0,,,,,,,TD
 drive,401856783,23,4,,Oregon State,0.0,,,,6,,75,38.0,,,,,,,Downs
 drive,401856783,24,4,,Texas Tech,0.0,,,,5,,63,1.0,,,,,,,Punt
 drive,401856783,25,4,,Oregon State,0.0,,,,4,,86,-3.0,,,,,,,Downs
-drive,401856783,26,4,,Texas Tech,7.0,,,,3,,11,11.0,,,,,,,TD
+drive,401856783,26,4,,Texas Tech,0.0,,,,3,,11,11.0,,,,,,,TD
 drive,401856783,27,4,,Oregon State,0.0,,,,5,,84,50.0,,,,,,,End of half
 play,401856783,0,1,14:55,Texas Tech,0.0,0.0,0.0,0.0,1,10.0,65,20.0,Kickoff,False,False,,0.083,0.0,"(15:00) #48 S.Harrington kickoff 65 yards to the OSU00 #25 K.Glass return 20 yards to the OSU20 (#35 A.Hill), out of bounds"
 play,401856783,1,1,14:44,Oregon State,0.0,0.0,0.0,0.0,1,10.0,80,-7.0,Rush,False,True,-0.8912,0.083,-0.0011,(14:53) #23 A.Newberry rush left for 7 yards loss to the OSU13 (#13 B.Roberts; #3 P.Morgan)
@@ -3272,7 +3272,7 @@ drive,401856784,6,1,,Baylor,7.0,,,,2,,36,36.0,,,,,,,TD
 drive,401856784,7,1,,Prairie View A&M,0.0,,,,3,,75,-14.0,,,,,,,Punt
 drive,401856784,8,2,,Baylor,7.0,,,,3,,44,44.0,,,,,,,TD
 drive,401856784,9,2,,Prairie View A&M,0.0,,,,2,,75,3.0,,,,,,,Fumble
-drive,401856784,10,2,,Baylor,7.0,,,,1,,17,17.0,,,,,,,TD
+drive,401856784,10,2,,Baylor,0.0,,,,1,,17,17.0,,,,,,,TD
 drive,401856784,11,2,,Prairie View A&M,0.0,,,,6,,75,13.0,,,,,,,Punt
 drive,401856784,12,2,,Baylor,0.0,,,,1,,64,1.0,,,,,,,Interception
 drive,401856784,13,2,,Prairie View A&M,0.0,,,,3,,46,-3.0,,,,,,,Punt
@@ -3484,11 +3484,11 @@ drive,401856785,8,1,,Colorado,7.0,,,,5,,68,68.0,,,,,,,TD
 drive,401856785,9,1,,Weber State,0.0,,,,8,,70,30.0,,,,,,,Interception
 drive,401856785,10,1,,Colorado,7.0,,,,4,,71,71.0,,,,,,,TD
 drive,401856785,11,2,,Weber State,7.0,,,,6,,75,75.0,,,,,,,TD
-drive,401856785,12,2,,Colorado,7.0,,,,9,,90,90.0,,,,,,,TD
+drive,401856785,12,2,,Colorado,0.0,,,,9,,90,90.0,,,,,,,TD
 drive,401856785,13,2,,Weber State,0.0,,,,8,,75,35.0,,,,,,,Missed FG
 drive,401856785,14,2,,Colorado,0.0,,,,3,,60,-1.0,,,,,,,Punt
 drive,401856785,15,2,,Weber State,0.0,,,,3,,82,-2.0,,,,,,,Punt
-drive,401856785,16,2,,Colorado,7.0,,,,7,,55,55.0,,,,,,,TD
+drive,401856785,16,2,,Colorado,0.0,,,,7,,55,55.0,,,,,,,TD
 drive,401856785,17,2,,Weber State,0.0,,,,4,,75,17.0,,,,,,,Punt
 drive,401856785,18,2,,Weber State,0.0,,,,1,,20,-3.0,,,,,,,End of half
 drive,401856785,19,3,,Colorado,3.0,,,,14,,92,58.0,,,,,,,FG
@@ -3711,7 +3711,7 @@ drive,401856786,14,3,,Cincinnati,7.0,,,,3,,73,73.0,,,,,,,TD
 drive,401856786,15,3,,Western Carolina,0.0,,,,3,,83,0.0,,,,,,,Punt
 drive,401856786,16,3,,Cincinnati,7.0,,,,3,,71,71.0,,,,,,,TD
 drive,401856786,17,3,,Western Carolina,0.0,,,,3,,91,7.0,,,,,,,Punt
-drive,401856786,18,3,,Cincinnati,7.0,,,,8,,59,59.0,,,,,,,TD
+drive,401856786,18,3,,Cincinnati,6.0,,,,8,,59,59.0,,,,,,,TD
 drive,401856786,19,4,,Western Carolina,0.0,,,,2,,75,3.0,,,,,,,Interception
 drive,401856786,20,4,,Cincinnati,0.0,,,,6,,32,19.0,,,,,,,Downs
 drive,401856786,21,4,,Western Carolina,0.0,,,,3,,87,2.0,,,,,,,Punt
@@ -3891,7 +3891,7 @@ drive,401856787,4,1,,Houston,7.0,,,,2,,22,22.0,,,,,,,TD
 drive,401856787,5,1,,Southern,0.0,,,,3,,75,5.0,,,,,,,Fumble
 drive,401856787,6,1,,Houston,7.0,,,,5,,17,17.0,,,,,,,TD
 drive,401856787,7,1,,Southern,0.0,,,,3,,75,6.0,,,,,,,Punt
-drive,401856787,8,1,,Houston,0.0,,,,6,,60,60.0,,,,,,,End of half
+drive,401856787,8,1,,Houston,7.0,,,,6,,60,60.0,,,,,,,TD
 drive,401856787,9,1,,Southern,0.0,,,,8,,88,39.0,,,,,,,Downs
 drive,401856787,10,2,,Houston,7.0,,,,3,,51,51.0,,,,,,,TD
 drive,401856787,11,2,,Southern,0.0,,,,6,,87,19.0,,,,,,,Interception
@@ -3904,7 +3904,7 @@ drive,401856787,17,3,,Southern,0.0,,,,3,,75,2.0,,,,,,,Punt
 drive,401856787,18,3,,Houston,7.0,,,,5,,46,46.0,,,,,,,TD
 drive,401856787,19,3,,Southern,0.0,,,,3,,80,5.0,,,,,,,Punt
 drive,401856787,20,3,,Houston,7.0,,,,5,,52,52.0,,,,,,,TD
-drive,401856787,21,3,,Southern,7.0,,,,1,,79,79.0,,,,,,,TD
+drive,401856787,21,3,,Southern,6.0,,,,1,,79,79.0,,,,,,,TD
 drive,401856787,22,3,,Houston,7.0,,,,11,,75,75.0,,,,,,,TD
 drive,401856787,23,4,,Southern,0.0,,,,3,,75,-5.0,,,,,,,Punt
 drive,401856787,24,4,,Houston,0.0,,,,7,,55,53.0,,,,,,,End of half
@@ -4945,14 +4945,14 @@ drive,401858213,6,1,,Miami,7.0,,,,7,,59,59.0,,,,,,,TD
 drive,401858213,7,1,,Florida A&M,0.0,,,,8,,75,23.0,,,,,,,Punt
 drive,401858213,8,1,,Miami,7.0,,,,4,,83,83.0,,,,,,,TD
 drive,401858213,9,2,,Florida A&M,0.0,,,,3,,75,-3.0,,,,,,,Punt
-drive,401858213,10,2,,Miami,7.0,,,,6,,58,58.0,,,,,,,TD
+drive,401858213,10,2,,Miami,0.0,,,,6,,58,58.0,,,,,,,TD
 drive,401858213,11,2,,Florida A&M,0.0,,,,3,,75,-3.0,,,,,,,Punt
-drive,401858213,12,2,,Miami,7.0,,,,5,,61,61.0,,,,,,,TD
+drive,401858213,12,2,,Miami,0.0,,,,5,,61,61.0,,,,,,,TD
 drive,401858213,13,2,,Florida A&M,0.0,,,,6,,75,32.0,,,,,,,Punt
-drive,401858213,14,2,,Miami,7.0,,,,8,,87,87.0,,,,,,,TD
+drive,401858213,14,2,,Miami,0.0,,,,8,,87,87.0,,,,,,,TD
 drive,401858213,15,2,,Florida A&M,0.0,,,,3,,75,7.0,,,,,,,Punt
 drive,401858213,16,2,,Miami,0.0,,,,1,,74,-2.0,,,,,,,End of half
-drive,401858213,17,3,,Miami,0.0,,,,5,,75,75.0,,,,,,,End of half
+drive,401858213,17,3,,Miami,7.0,,,,5,,75,75.0,,,,,,,TD
 drive,401858213,18,3,,Florida A&M,0.0,,,,3,,75,6.0,,,,,,,Punt
 drive,401858213,19,3,,Miami,7.0,,,,3,,75,75.0,,,,,,,TD
 drive,401858213,20,3,,Florida A&M,0.0,,,,3,,75,2.0,,,,,,,Punt
@@ -5133,7 +5133,7 @@ drive,401858214,15,3,,Boston College,0.0,,,,1,,75,8.0,,,,,,,Interception
 drive,401858214,16,3,,Rutgers,0.0,,,,4,,18,7.0,,,,,,,Downs
 drive,401858214,17,3,,Boston College,0.0,,,,5,,89,15.0,,,,,,,Punt
 drive,401858214,18,4,,Rutgers,0.0,,,,7,,54,39.0,,,,,,,Interception
-drive,401858214,19,4,,Boston College,7.0,,,,5,,92,92.0,,,,,,,TD
+drive,401858214,19,4,,Boston College,8.0,,,,5,,92,92.0,,,,,,,TD
 drive,401858214,20,4,,Rutgers,7.0,,,,2,,75,75.0,,,,,,,TD
 drive,401858214,21,4,,Boston College,0.0,,,,6,,75,31.0,,,,,,,Interception
 drive,401858214,22,4,,Rutgers,0.0,,,,5,,62,15.0,,,,,,,Interception
@@ -5484,7 +5484,7 @@ drive,401858216,3,1,,Syracuse,0.0,,,,6,,80,40.0,,,,,,,Punt
 drive,401858216,4,1,,California,0.0,,,,6,,88,16.0,,,,,,,Punt
 drive,401858216,5,1,,Syracuse,3.0,,,,11,,60,45.0,,,,,,,FG
 drive,401858216,6,2,,California,0.0,,,,6,,53,25.0,,,,,,,Missed FG
-drive,401858216,7,2,,Syracuse,7.0,,,,5,,72,72.0,,,,,,,TD
+drive,401858216,7,2,,Syracuse,6.0,,,,5,,72,72.0,,,,,,,TD
 drive,401858216,8,2,,California,7.0,,,,4,,75,75.0,,,,,,,TD
 drive,401858216,9,2,,Syracuse,0.0,,,,5,,75,29.0,,,,,,,Punt
 drive,401858216,10,2,,California,0.0,,,,7,,73,36.0,,,,,,,Punt
@@ -5492,13 +5492,13 @@ drive,401858216,11,2,,Syracuse,0.0,,,,3,,91,4.0,,,,,,,Punt
 drive,401858216,12,2,,California,0.0,,,,3,,59,-1.0,,,,,,,Punt
 drive,401858216,13,2,,Syracuse,0.0,,,,1,,80,-2.0,,,,,,,End of half
 drive,401858216,14,3,,California,0.0,,,,2,,75,8.0,,,,,,,End of half
-drive,401858216,15,3,,Syracuse,0.0,,,,1,,0,0.0,,,,,,,End of half
+drive,401858216,15,3,,Syracuse,6.0,,,,1,,0,0.0,,,,,,,TD
 drive,401858216,16,3,,California,0.0,,,,1,,67,8.0,,,,,,,End of half
 drive,401858216,17,3,,Syracuse,0.0,,,,3,,91,11.0,,,,,,,End of half
 drive,401858216,18,3,,California,0.0,,,,4,,59,7.0,,,,,,,Downs
 drive,401858216,19,3,,Syracuse,0.0,,,,7,,48,48.0,,,,,,,Interception
-drive,401858216,20,3,,California,7.0,,,,6,,29,29.0,,,,,,,TD
-drive,401858216,21,3,,Syracuse,7.0,,,,13,,75,75.0,,,,,,,TD
+drive,401858216,20,3,,California,0.0,,,,6,,29,29.0,,,,,,,TD
+drive,401858216,21,3,,Syracuse,0.0,,,,13,,75,75.0,,,,,,,TD
 drive,401858216,22,3,,California,0.0,,,,5,,75,10.0,,,,,,,Punt
 drive,401858216,23,4,,Syracuse,0.0,,,,12,,80,67.0,,,,,,,Missed FG
 drive,401858216,24,4,,California,0.0,,,,6,,80,39.0,,,,,,,Punt
@@ -6429,12 +6429,12 @@ drive,401858221,2,1,,Old Dominion,0.0,,,,3,,75,8.0,,,,,,,Punt
 drive,401858221,3,1,,Virginia Tech,7.0,,,,14,,77,77.0,,,,,,,TD
 drive,401858221,4,1,,Old Dominion,0.0,,,,2,,0,-100.0,,,,,,,Fumble
 drive,401858221,5,1,,Old Dominion,3.0,,,,7,,80,64.0,,,,,,,FG
-drive,401858221,6,1,,Virginia Tech,0.0,,,,14,,75,75.0,,,,,,,Downs
+drive,401858221,6,1,,Virginia Tech,7.0,,,,14,,75,75.0,,,,,,,TD
 drive,401858221,7,2,,Old Dominion,0.0,,,,1,,75,-5.0,,,,,,,Fumble
 drive,401858221,8,2,,Virginia Tech,7.0,,,,3,,20,20.0,,,,,,,TD
 drive,401858221,9,2,,Old Dominion,0.0,,,,3,,75,-4.0,,,,,,,Punt
 drive,401858221,10,2,,Virginia Tech,3.0,,,,3,,1,-3.0,,,,,,,FG
-drive,401858221,11,2,,Old Dominion,0.0,,,,6,,80,22.0,,,,,,,Punt
+drive,401858221,11,2,,Old Dominion,3.0,,,,6,,80,22.0,,,,,,,FG
 drive,401858221,12,2,,Virginia Tech,0.0,,,,5,,83,21.0,,,,,,,End of half
 drive,401858221,14,3,,Old Dominion,0.0,,,,6,,75,30.0,,,,,,,Punt
 drive,401858221,15,3,,Virginia Tech,3.0,,,,11,,80,73.0,,,,,,,FG
@@ -6442,7 +6442,7 @@ drive,401858221,16,3,,Old Dominion,7.0,,,,10,,75,75.0,,,,,,,TD
 drive,401858221,17,3,,Virginia Tech,7.0,,,,12,,84,84.0,,,,,,,TD
 drive,401858221,18,4,,Old Dominion,0.0,,,,3,,75,-7.0,,,,,,,Punt
 drive,401858221,19,4,,Virginia Tech,0.0,,,,3,,55,2.0,,,,,,,Punt
-drive,401858221,20,4,,Old Dominion,7.0,,,,3,,85,85.0,,,,,,,TD
+drive,401858221,20,4,,Old Dominion,8.0,,,,3,,85,85.0,,,,,,,TD
 drive,401858221,21,4,,Virginia Tech,0.0,,,,8,,75,13.0,,,,,,,Punt
 drive,401858221,22,4,,Old Dominion,0.0,,,,6,,96,18.0,,,,,,,Punt
 drive,401858221,23,4,,Virginia Tech,0.0,,,,3,,73,5.0,,,,,,,End of half
@@ -6631,14 +6631,14 @@ drive,401858222,10,2,,NC State,7.0,,,,5,,71,71.0,,,,,,,TD
 drive,401858222,11,2,,Richmond,0.0,,,,3,,75,5.0,,,,,,,Punt
 drive,401858222,12,2,,NC State,7.0,,,,3,,50,50.0,,,,,,,TD
 drive,401858222,13,2,,Richmond,0.0,,,,3,,75,3.0,,,,,,,Punt
-drive,401858222,14,2,,NC State,0.0,,,,4,,68,3.0,,,,,,,Punt
+drive,401858222,14,2,,NC State,7.0,,,,4,,68,68.0,,,,,,,TD
 drive,401858222,15,2,,Richmond,0.0,,,,3,,70,3.0,,,,,,,Punt
-drive,401858222,16,2,,NC State,7.0,,,,8,,86,86.0,,,,,,,TD
+drive,401858222,16,2,,NC State,0.0,,,,8,,86,86.0,,,,,,,TD
 drive,401858222,17,2,,Richmond,0.0,,,,1,,75,9.0,,,,,,,End of half
 drive,401858222,18,3,,NC State,7.0,,,,11,,66,66.0,,,,,,,TD
 drive,401858222,19,3,,Richmond,0.0,,,,3,,75,-9.0,,,,,,,Punt
 drive,401858222,20,3,,Richmond,0.0,,,,4,,43,-3.0,,,,,,,Downs
-drive,401858222,21,3,,NC State,7.0,,,,2,,54,54.0,,,,,,,TD
+drive,401858222,21,3,,NC State,0.0,,,,2,,54,54.0,,,,,,,TD
 drive,401858222,22,3,,Richmond,0.0,,,,5,,75,16.0,,,,,,,Punt
 drive,401858222,23,3,,NC State,3.0,,,,9,,83,55.0,,,,,,,FG
 drive,401858222,24,4,,Richmond,0.0,,,,3,,75,5.0,,,,,,,Punt
@@ -6797,7 +6797,7 @@ play,401858222,149,4,0:14,Richmond,73.0,0.0,73.0,0.0,3,6.0,71,7.0,Rush,False,Tru
 drive,401858223,1,1,,UC Davis,0.0,,,,6,,60,15.0,,,,,,,Punt
 drive,401858223,2,1,,SMU,7.0,,,,8,,90,90.0,,,,,,,TD
 drive,401858223,3,1,,UC Davis,0.0,,,,8,,75,50.0,,,,,,,Missed FG
-drive,401858223,4,1,,SMU,0.0,,,,3,,75,75.0,,,,,,,End of half
+drive,401858223,4,1,,SMU,7.0,,,,3,,75,75.0,,,,,,,TD
 drive,401858223,5,1,,UC Davis,0.0,,,,3,,75,5.0,,,,,,,Punt
 drive,401858223,6,2,,SMU,7.0,,,,4,,72,72.0,,,,,,,TD
 drive,401858223,7,2,,UC Davis,0.0,,,,3,,75,7.0,,,,,,,Punt
@@ -6807,10 +6807,10 @@ drive,401858223,10,2,,SMU,0.0,,,,5,,70,19.0,,,,,,,Punt
 drive,401858223,11,2,,UC Davis,0.0,,,,2,,96,28.0,,,,,,,Interception
 drive,401858223,12,2,,SMU,0.0,,,,1,,20,6.0,,,,,,,End of half
 drive,401858223,13,2,,UC Davis,0.0,,,,1,,39,0.0,,,,,,,End of half
-drive,401858223,14,2,,SMU,7.0,,,,1,,14,14.0,,,,,,,TD
+drive,401858223,14,2,,SMU,0.0,,,,1,,14,14.0,,,,,,,TD
 drive,401858223,15,2,,UC Davis,0.0,,,,3,,75,0.0,,,,,,,Punt
 drive,401858223,16,2,,UC Davis,0.0,,,,1,,39,4.0,,,,,,,End of half
-drive,401858223,17,2,,SMU,7.0,,,,1,,44,44.0,,,,,,,TD
+drive,401858223,17,2,,SMU,0.0,,,,1,,44,44.0,,,,,,,TD
 drive,401858223,18,2,,UC Davis,0.0,,,,1,,75,-1.0,,,,,,,End of half
 drive,401858223,19,3,,SMU,0.0,,,,7,,57,38.0,,,,,,,Downs
 drive,401858223,20,3,,UC Davis,0.0,,,,3,,81,0.0,,,,,,,Punt
@@ -6975,23 +6975,23 @@ play,401858223,147,4,0:46,UC Davis,56.0,10.0,56.0,10.0,1,10.0,68,6.0,Rush,False,
 play,401858223,148,4,0:15,UC Davis,56.0,10.0,56.0,10.0,2,4.0,62,-9.0,Sack,False,True,-2.0058,1.0,0.0,(00:15) Shotgun #11 D.Cofield sacked for loss of 9 yards to the UCD29 (#33 A.Harris)
 drive,401858224,1,1,,Purdue,7.0,,,,8,,75,75.0,,,,,,,TD
 drive,401858224,2,1,,Wake Forest,7.0,,,,13,,73,73.0,,,,,,,TD
-drive,401858224,3,1,,Purdue,0.0,,,,7,,65,34.0,,,,,,,Missed FG
-drive,401858224,4,1,,Wake Forest,3.0,,,,9,,69,58.0,,,,,,,FG
+drive,401858224,3,1,,Purdue,8.0,,,,7,,65,65.0,,,,,,,TD
+drive,401858224,4,1,,Wake Forest,0.0,,,,9,,69,58.0,,,,,,,FG
 drive,401858224,5,2,,Purdue,0.0,,,,3,,85,14.0,,,,,,,Punt
-drive,401858224,6,2,,Wake Forest,7.0,,,,10,,81,81.0,,,,,,,TD
-drive,401858224,7,2,,Purdue,3.0,,,,14,,75,71.0,,,,,,,FG
-drive,401858224,8,3,,Wake Forest,3.0,,,,11,,75,71.0,,,,,,,FG
-drive,401858224,9,3,,Purdue,3.0,,,,9,,75,63.0,,,,,,,FG
+drive,401858224,6,2,,Wake Forest,0.0,,,,10,,81,81.0,,,,,,,TD
+drive,401858224,7,2,,Purdue,0.0,,,,14,,75,71.0,,,,,,,FG
+drive,401858224,8,3,,Wake Forest,0.0,,,,11,,75,71.0,,,,,,,FG
+drive,401858224,9,3,,Purdue,0.0,,,,9,,75,63.0,,,,,,,FG
 drive,401858224,10,3,,Wake Forest,0.0,,,,5,,73,27.0,,,,,,,Punt
 drive,401858224,11,3,,Purdue,0.0,,,,8,,80,41.0,,,,,,,Punt
-drive,401858224,12,4,,Wake Forest,3.0,,,,7,,99,73.0,,,,,,,FG
-drive,401858224,13,4,,Purdue,7.0,,,,10,,75,75.0,,,,,,,TD
+drive,401858224,12,4,,Wake Forest,0.0,,,,7,,99,73.0,,,,,,,FG
+drive,401858224,13,4,,Purdue,0.0,,,,10,,75,75.0,,,,,,,TD
 drive,401858224,14,4,,Wake Forest,0.0,,,,3,,75,0.0,,,,,,,Punt
-drive,401858224,15,4,,Purdue,3.0,,,,10,,64,61.0,,,,,,,FG
-drive,401858224,16,5,,Wake Forest,7.0,,,,2,,25,25.0,,,,,,,TD
-drive,401858224,17,5,,Purdue,7.0,,,,6,,25,25.0,,,,,,,TD
-drive,401858224,18,6,,Purdue,7.0,,,,7,,25,25.0,,,,,,,TD
-drive,401858224,19,6,,Wake Forest,7.0,,,,8,,25,25.0,,,,,,,TD
+drive,401858224,15,4,,Purdue,0.0,,,,10,,64,61.0,,,,,,,FG
+drive,401858224,16,5,,Wake Forest,0.0,,,,2,,25,25.0,,,,,,,TD
+drive,401858224,17,5,,Purdue,0.0,,,,6,,25,25.0,,,,,,,TD
+drive,401858224,18,6,,Purdue,0.0,,,,7,,25,25.0,,,,,,,TD
+drive,401858224,19,6,,Wake Forest,0.0,,,,8,,25,25.0,,,,,,,TD
 play,401858224,0,1,15:00,Wake Forest,0.0,0.0,0.0,0.0,1,10.0,65,0.0,Kickoff,False,False,,0.2175,0.0,"(15:00) #97 C.Carlson kickoff 65 yards to the PUR00, Touchback"
 play,401858224,1,1,14:47,Purdue,0.0,0.0,0.0,0.0,1,10.0,75,18.0,Pass Reception,False,True,1.6124,0.2175,0.0315,"(14:59) Shotgun #15 R.Browne pass complete short left to #3 X.Townsend caught at PUR42, for 18 yards to the PUR43 (#8 B.Johnson), 1ST DOWN"
 play,401858224,2,1,14:25,Purdue,0.0,0.0,0.0,0.0,1,10.0,57,9.0,Pass Reception,False,True,1.2806,0.249,0.0358,"(14:33) No Huddle-Shotgun #15 R.Browne pass complete short right to #3 X.Townsend caught at PUR40, for 9 yards to the WFU48 (#8 B.Johnson), out of bounds"
@@ -7173,7 +7173,7 @@ play,401858224,177,6,0:00,Wake Forest,36.0,30.0,36.0,30.0,1,2.0,2,-1.0,Rush,Fals
 play,401858224,178,6,0:00,Wake Forest,36.0,30.0,36.0,38.0,2,3.0,3,3.0,Rushing Touchdown,True,True,2.2114,0.5099,-0.5099,Gio Lopez 3 Yd Run (Gio Lopez Run for Two-Point Conversion)
 drive,401858439,1,1,,Indiana,7.0,,,,5,,56,56.0,,,,,,,TD
 drive,401858439,2,1,,Howard,0.0,,,,7,,75,22.0,,,,,,,Punt
-drive,401858439,3,1,,Indiana,7.0,,,,10,,86,86.0,,,,,,,TD
+drive,401858439,3,1,,Indiana,6.0,,,,10,,86,86.0,,,,,,,TD
 drive,401858439,4,1,,Howard,0.0,,,,3,,75,0.0,,,,,,,Punt
 drive,401858439,5,1,,Indiana,7.0,,,,4,,70,70.0,,,,,,,TD
 drive,401858439,6,1,,Howard,0.0,,,,3,,75,6.0,,,,,,,Punt
@@ -7505,7 +7505,7 @@ drive,401858441,12,2,,Bowling Green,0.0,,,,3,,75,9.0,,,,,,,Punt
 drive,401858441,13,2,,Nebraska,0.0,,,,5,,87,39.0,,,,,,,End of half
 drive,401858441,14,3,,Bowling Green,0.0,,,,13,,75,31.0,,,,,,,Punt
 drive,401858441,15,3,,Nebraska,0.0,,,,5,,45,8.0,,,,,,,Missed FG
-drive,401858441,16,3,,Bowling Green,0.0,,,,6,,68,68.0,,,,,,,End of half
+drive,401858441,16,3,,Bowling Green,7.0,,,,6,,68,68.0,,,,,,,TD
 drive,401858441,17,4,,Nebraska,7.0,,,,9,,60,60.0,,,,,,,TD
 drive,401858441,18,4,,Bowling Green,0.0,,,,6,,75,8.0,,,,,,,Punt
 drive,401858441,19,4,,Nebraska,7.0,,,,12,,79,79.0,,,,,,,TD
@@ -7659,16 +7659,16 @@ drive,401858442,5,1,,Penn State,0.0,,,,4,,5,3.0,,,,,,,Downs
 drive,401858442,6,1,,Temple,3.0,,,,14,,97,91.0,,,,,,,FG
 drive,401858442,7,2,,Penn State,3.0,,,,9,,75,62.0,,,,,,,FG
 drive,401858442,8,2,,Temple,0.0,,,,6,,84,25.0,,,,,,,Punt
-drive,401858442,9,2,,Penn State,0.0,,,,10,,83,83.0,,,,,,,End of half
+drive,401858442,9,2,,Penn State,7.0,,,,10,,83,83.0,,,,,,,TD
 drive,401858442,10,2,,Temple,0.0,,,,1,,75,-2.0,,,,,,,End of half
 drive,401858442,11,3,,Temple,0.0,,,,6,,75,41.0,,,,,,,Missed FG
 drive,401858442,12,3,,Penn State,7.0,,,,8,,66,66.0,,,,,,,TD
 drive,401858442,13,3,,Temple,0.0,,,,3,,75,9.0,,,,,,,Punt
 drive,401858442,14,3,,Penn State,3.0,,,,10,,83,62.0,,,,,,,FG
 drive,401858442,15,3,,Temple,0.0,,,,5,,75,16.0,,,,,,,End of half
-drive,401858442,16,4,,Penn State,0.0,,,,1,,0,0.0,,,,,,,End of half
-drive,401858442,18,4,,Penn State,7.0,,,,10,,85,85.0,,,,,,,TD
-drive,401858442,19,4,,Temple,7.0,,,,12,,75,75.0,,,,,,,TD
+drive,401858442,16,4,,Penn State,7.0,,,,1,,0,0.0,,,,,,,TD
+drive,401858442,18,4,,Penn State,0.0,,,,10,,85,85.0,,,,,,,TD
+drive,401858442,19,4,,Temple,0.0,,,,12,,75,75.0,,,,,,,TD
 drive,401858442,20,4,,Penn State,0.0,,,,5,,35,-45.0,,,,,,,End of half
 play,401858442,0,1,15:00,Temple,0.0,0.0,0.0,0.0,1,10.0,65,0.0,Kickoff,False,False,,0.0291,0.0,"(15:00) #98 C.Hardin kickoff 65 yards to the PSU00, Touchback"
 play,401858442,1,1,14:48,Penn State,0.0,0.0,0.0,0.0,1,10.0,75,56.0,Pass Reception,False,True,3.4733,0.0291,-0.0152,"(14:57) No Huddle-Shotgun #3 R.Becht pass complete deep middle to #6 K.Howard caught at TEM35, for 56 yards to the TEM19 (#2 S.Karriem), 1ST DOWN, PENALTY TEM Face Mask (#2 S.Karriem) 10 yards from TE"
@@ -7833,7 +7833,7 @@ drive,401858443,17,4,,UCLA,7.0,,,,9,,75,75.0,,,,,,,TD
 drive,401858443,18,4,,San Diego State,0.0,,,,3,,75,-2.0,,,,,,,Interception
 drive,401858443,19,4,,UCLA,7.0,,,,4,,19,19.0,,,,,,,TD
 drive,401858443,20,4,,San Diego State,7.0,,,,5,,50,50.0,,,,,,,TD
-drive,401858443,21,4,,UCLA,7.0,,,,2,,42,42.0,,,,,,,TD
+drive,401858443,21,4,,UCLA,1.0,,,,2,,42,42.0,,,,,,,TD
 drive,401858443,22,4,,San Diego State,0.0,,,,4,,65,7.0,,,,,,,Downs
 drive,401858443,23,4,,UCLA,0.0,,,,1,,42,-1.0,,,,,,,End of half
 play,401858443,0,1,15:00,San Diego State,0.0,0.0,0.0,0.0,1,10.0,65,0.0,Kickoff,False,False,,0.8222,0.0,"(15:00) #96 C.DiLeva kickoff 65 yards to the UCLA00, Touchback"
@@ -7991,8 +7991,8 @@ play,401858443,151,4,0:30,UCLA,28.0,10.0,28.0,10.0,1,10.0,42,-1.0,Rush,False,Fal
 drive,401858444,1,1,,Maryland,0.0,,,,8,,75,27.0,,,,,,,Punt
 drive,401858444,2,1,,UConn,0.0,,,,9,,80,32.0,,,,,,,Punt
 drive,401858444,3,1,,Maryland,0.0,,,,3,,90,4.0,,,,,,,Punt
-drive,401858444,4,1,,UConn,0.0,,,,3,,47,47.0,,,,,,,End of half
-drive,401858444,5,1,,Maryland,0.0,,,,4,,75,75.0,,,,,,,End of half
+drive,401858444,4,1,,UConn,7.0,,,,3,,47,47.0,,,,,,,TD
+drive,401858444,5,1,,Maryland,7.0,,,,4,,75,75.0,,,,,,,TD
 drive,401858444,6,1,,UConn,0.0,,,,5,,81,28.0,,,,,,,End of half
 drive,401858444,7,1,,Maryland,0.0,,,,4,,47,9.0,,,,,,,Downs
 drive,401858444,8,2,,UConn,0.0,,,,3,,47,-5.0,,,,,,,Punt
@@ -8171,12 +8171,12 @@ play,401858444,156,4,1:50,Maryland,14.0,38.0,14.0,38.0,1,10.0,41,13.0,Rush,False
 play,401858444,157,4,1:16,Maryland,14.0,38.0,14.0,38.0,1,10.0,28,4.0,Rush,False,True,-0.0432,0.0,0.0005,(01:25) Shotgun #25 H.Dalton III rush middle for 4 yards gain to the UC24 (#18 K.Hicks)
 play,401858444,158,4,0:41,Maryland,14.0,38.0,14.0,38.0,2,6.0,24,4.0,Rush,False,True,-0.0482,0.0005,-0.0005,(00:41) Shotgun #25 H.Dalton III rush middle for 4 yards gain to the UC20 (#20 L.Murphy; #55 A.Laurich)
 drive,401858445,1,1,,USC,0.0,,,,5,,77,15.0,,,,,,,Interception
-drive,401858445,2,1,,Louisiana,3.0,,,,3,,39,9.0,,,,,,,FG
+drive,401858445,2,1,,Louisiana,0.0,,,,3,,39,9.0,,,,,,,FG
 drive,401858445,3,1,,USC,7.0,,,,14,,79,79.0,,,,,,,TD
 drive,401858445,4,1,,Louisiana,0.0,,,,3,,75,9.0,,,,,,,Punt
-drive,401858445,5,1,,USC,7.0,,,,10,,77,77.0,,,,,,,TD
-drive,401858445,6,2,,Louisiana,7.0,,,,7,,75,75.0,,,,,,,TD
-drive,401858445,7,2,,USC,7.0,,,,12,,87,87.0,,,,,,,TD
+drive,401858445,5,1,,USC,8.0,,,,10,,77,77.0,,,,,,,TD
+drive,401858445,6,2,,Louisiana,0.0,,,,7,,75,75.0,,,,,,,TD
+drive,401858445,7,2,,USC,0.0,,,,12,,87,87.0,,,,,,,TD
 drive,401858445,8,2,,Louisiana,0.0,,,,5,,75,20.0,,,,,,,Punt
 drive,401858445,9,2,,Louisiana,0.0,,,,3,,75,3.0,,,,,,,Punt
 drive,401858445,10,2,,USC,0.0,,,,4,,69,11.0,,,,,,,End of half
@@ -8186,7 +8186,7 @@ drive,401858445,13,3,,Louisiana,7.0,,,,12,,81,81.0,,,,,,,TD
 drive,401858445,14,3,,USC,0.0,,,,6,,83,19.0,,,,,,,Punt
 drive,401858445,15,3,,Louisiana,0.0,,,,3,,84,1.0,,,,,,,Punt
 drive,401858445,16,3,,USC,7.0,,,,3,,40,40.0,,,,,,,TD
-drive,401858445,17,4,,Louisiana,7.0,,,,5,,75,75.0,,,,,,,TD
+drive,401858445,17,4,,Louisiana,6.0,,,,5,,75,75.0,,,,,,,TD
 drive,401858445,18,4,,USC,7.0,,,,7,,75,75.0,,,,,,,TD
 drive,401858445,19,4,,Louisiana,7.0,,,,8,,75,75.0,,,,,,,TD
 drive,401858445,20,4,,USC,0.0,,,,4,,75,14.0,,,,,,,End of half
@@ -8549,7 +8549,7 @@ drive,401858447,15,3,,Wisconsin,0.0,,,,1,,59,9.0,,,,,,,End of half
 drive,401858447,16,4,,Western Illinois,0.0,,,,4,,89,16.0,,,,,,,Punt
 drive,401858447,17,4,,Wisconsin,0.0,,,,6,,70,16.0,,,,,,,Punt
 drive,401858447,18,4,,Western Illinois,0.0,,,,3,,80,6.0,,,,,,,Punt
-drive,401858447,19,4,,Wisconsin,7.0,,,,2,,84,84.0,,,,,,,TD
+drive,401858447,19,4,,Wisconsin,6.0,,,,2,,84,84.0,,,,,,,TD
 drive,401858447,20,4,,Western Illinois,0.0,,,,4,,82,15.0,,,,,,,Punt
 drive,401858447,21,4,,Wisconsin,0.0,,,,8,,70,30.0,,,,,,,End of half
 play,401858447,0,1,14:53,Western Illinois,0.0,0.0,0.0,0.0,1,10.0,65,28.0,Kickoff,False,False,,0.9731,0.0,(15:00) #41 R.Culkin kickoff 65 yards to the WIS00 #15 N.Palmer return 28 yards to the WIS28 (#11 J.Buckner)
@@ -8704,7 +8704,7 @@ drive,401859184,1,1,,Rice,0.0,,,,2,,75,24.0,,,,,,,Fumble
 drive,401859184,2,1,,Rice,0.0,,,,5,,75,13.0,,,,,,,Fumble
 drive,401859184,3,1,,Notre Dame,0.0,,,,3,,38,38.0,,,,,,,End of half
 drive,401859184,4,1,,Rice,0.0,,,,3,,75,-12.0,,,,,,,Punt
-drive,401859184,5,1,,Notre Dame,7.0,,,,7,,58,58.0,,,,,,,TD
+drive,401859184,5,1,,Notre Dame,0.0,,,,7,,58,58.0,,,,,,,TD
 drive,401859184,6,1,,Rice,0.0,,,,3,,75,0.0,,,,,,,Punt
 drive,401859184,7,1,,Notre Dame,7.0,,,,8,,64,64.0,,,,,,,TD
 drive,401859184,8,2,,Rice,0.0,,,,6,,75,17.0,,,,,,,Punt
@@ -8858,16 +8858,16 @@ play,401859184,133,4,0:43,Notre Dame,52.0,0.0,52.0,0.0,3,6.0,26,-4.0,Rush,False,
 drive,401860881,1,1,,Boise State,3.0,,,,11,,80,58.0,,,,,,,FG
 drive,401860881,2,1,,Memphis,0.0,,,,6,,65,63.0,,,,,,,End of half
 drive,401860881,3,1,,Boise State,0.0,,,,8,,92,22.0,,,,,,,Punt
-drive,401860881,4,1,,Memphis,7.0,,,,2,,87,87.0,,,,,,,TD
+drive,401860881,4,1,,Memphis,0.0,,,,2,,87,87.0,,,,,,,TD
 drive,401860881,5,1,,Boise State,0.0,,,,11,,75,73.0,,,,,,,Downs
-drive,401860881,6,2,,Memphis,3.0,,,,5,,83,68.0,,,,,,,FG
+drive,401860881,6,2,,Memphis,0.0,,,,5,,83,68.0,,,,,,,FG
 drive,401860881,7,2,,Boise State,0.0,,,,4,,75,22.0,,,,,,,Punt
-drive,401860881,8,2,,Memphis,7.0,,,,1,,80,80.0,,,,,,,TD
+drive,401860881,8,2,,Memphis,4.0,,,,1,,80,80.0,,,,,,,TD
 drive,401860881,9,2,,Boise State,7.0,,,,8,,75,75.0,,,,,,,TD
 drive,401860881,10,2,,Memphis,0.0,,,,3,,75,27.0,,,,,,,Interception
 drive,401860881,11,2,,Boise State,7.0,,,,2,,90,90.0,,,,,,,TD
 drive,401860881,12,2,,Memphis,3.0,,,,6,,75,57.0,,,,,,,FG
-drive,401860881,13,3,,Memphis,0.0,,,,3,,75,1.0,,,,,,,Punt
+drive,401860881,13,3,,Memphis,1.0,,,,3,,75,1.0,,,,,,,Punt
 drive,401860881,14,3,,Boise State,7.0,,,,10,,77,77.0,,,,,,,TD
 drive,401860881,15,3,,Memphis,0.0,,,,3,,85,14.0,,,,,,,Punt
 drive,401860881,16,3,,Memphis,0.0,,,,6,,75,31.0,,,,,,,Punt
@@ -9036,7 +9036,7 @@ play,401860881,156,4,2:35,Boise State,38.0,20.0,38.0,20.0,2,9.0,46,5.0,Rush,Fals
 play,401860881,157,4,1:53,Boise State,38.0,20.0,38.0,20.0,3,4.0,41,3.0,Rush,False,True,-0.4037,0.9998,-0.0001,(02:00) #22 J.Goff rush right for 3 yards gain to the MEM38 (#40 T.McDonald)
 play,401860881,158,4,1:11,Boise State,38.0,20.0,38.0,20.0,4,1.0,38,4.0,Rush,False,True,1.8179,0.9997,-0.0004,"(01:16) #27 H.Stewart III rush middle for 4 yards gain to the MEM34 (#34 K.Spratling; #41 T.Nash), 1ST DOWN"
 play,401860881,159,4,0:37,Boise State,38.0,20.0,38.0,20.0,1,10.0,34,-2.0,Rush,False,False,-1.0093,0.9993,0.0007,(00:37) Kneel down by #4 M.Madsen at MEM36 for loss of 2 yards
-drive,401860882,1,1,,Colorado State,0.0,,,,2,,75,75.0,,,,,,,End of half
+drive,401860882,1,1,,Colorado State,7.0,,,,2,,75,75.0,,,,,,,TD
 drive,401860882,2,1,,Southern Utah,0.0,,,,1,,75,20.0,,,,,,,Fumble
 drive,401860882,3,1,,Colorado State,7.0,,,,2,,45,45.0,,,,,,,TD
 drive,401860882,4,1,,Southern Utah,7.0,,,,10,,67,67.0,,,,,,,TD
@@ -9044,7 +9044,7 @@ drive,401860882,5,1,,Colorado State,3.0,,,,9,,75,53.0,,,,,,,FG
 drive,401860882,6,1,,Southern Utah,0.0,,,,3,,71,9.0,,,,,,,Punt
 drive,401860882,7,1,,Colorado State,0.0,,,,6,,87,28.0,,,,,,,Interception
 drive,401860882,8,1,,Southern Utah,0.0,,,,5,,88,14.0,,,,,,,Punt
-drive,401860882,9,2,,Colorado State,0.0,,,,3,,81,81.0,,,,,,,End of half
+drive,401860882,9,2,,Colorado State,7.0,,,,3,,81,81.0,,,,,,,TD
 drive,401860882,10,2,,Southern Utah,0.0,,,,2,,75,42.0,,,,,,,Fumble
 drive,401860882,11,2,,Colorado State,0.0,,,,3,,63,3.0,,,,,,,Punt
 drive,401860882,12,2,,Southern Utah,7.0,,,,3,,71,71.0,,,,,,,TD
@@ -9238,7 +9238,7 @@ drive,401860883,5,1,,Fresno State,0.0,,,,1,,45,0.0,,,,,,,Punt
 drive,401860883,6,1,,Sacramento State,0.0,,,,5,,97,9.0,,,,,,,Punt
 drive,401860883,7,1,,Fresno State,7.0,,,,5,,54,54.0,,,,,,,TD
 drive,401860883,8,2,,Sacramento State,0.0,,,,7,,75,22.0,,,,,,,Punt
-drive,401860883,9,2,,Fresno State,7.0,,,,1,,73,73.0,,,,,,,TD
+drive,401860883,9,2,,Fresno State,8.0,,,,1,,73,73.0,,,,,,,TD
 drive,401860883,10,2,,Sacramento State,0.0,,,,3,,75,-4.0,,,,,,,Punt
 drive,401860883,11,2,,Fresno State,7.0,,,,8,,58,58.0,,,,,,,TD
 drive,401860883,12,2,,Sacramento State,0.0,,,,3,,75,14.0,,,,,,,Interception
@@ -9428,7 +9428,7 @@ drive,401860884,15,3,,Texas State,0.0,,,,5,,86,21.0,,,,,,,End of half
 drive,401860884,16,3,,UTSA,3.0,,,,6,,39,22.0,,,,,,,FG
 drive,401860884,17,3,,Texas State,0.0,,,,7,,49,32.0,,,,,,,Downs
 drive,401860884,18,3,,UTSA,0.0,,,,3,,83,3.0,,,,,,,Punt
-drive,401860884,19,3,,Texas State,7.0,,,,7,,60,60.0,,,,,,,TD
+drive,401860884,19,3,,Texas State,6.0,,,,7,,60,60.0,,,,,,,TD
 drive,401860884,20,4,,UTSA,7.0,,,,7,,65,65.0,,,,,,,TD
 drive,401860884,21,4,,Texas State,3.0,,,,13,,75,67.0,,,,,,,FG
 drive,401860884,22,4,,UTSA,7.0,,,,14,,82,82.0,,,,,,,TD
@@ -9627,7 +9627,7 @@ drive,401862702,2,1,,Army,0.0,,,,3,,75,6.0,,,,,,,Punt
 drive,401862702,3,1,,South Florida,0.0,,,,10,,88,39.0,,,,,,,Punt
 drive,401862702,4,1,,Army,7.0,,,,11,,90,90.0,,,,,,,TD
 drive,401862702,5,2,,South Florida,0.0,,,,4,,75,12.0,,,,,,,Punt
-drive,401862702,6,2,,Army,0.0,,,,19,,92,92.0,,,,,,,End of half
+drive,401862702,6,2,,Army,7.0,,,,19,,92,92.0,,,,,,,TD
 drive,401862702,7,2,,South Florida,0.0,,,,1,,79,-2.0,,,,,,,End of half
 drive,401862702,8,3,,Army,0.0,,,,3,,70,3.0,,,,,,,Punt
 drive,401862702,9,3,,South Florida,7.0,,,,8,,74,74.0,,,,,,,TD
@@ -9637,7 +9637,7 @@ drive,401862702,12,3,,Army,3.0,,,,8,,54,44.0,,,,,,,FG
 drive,401862702,13,4,,South Florida,0.0,,,,5,,75,20.0,,,,,,,Punt
 drive,401862702,14,4,,Army,7.0,,,,9,,90,90.0,,,,,,,TD
 drive,401862702,15,4,,South Florida,7.0,,,,6,,75,75.0,,,,,,,TD
-drive,401862702,16,4,,Army,0.0,,,,3,,41,-5.0,,,,,,,Punt
+drive,401862702,16,4,,Army,6.0,,,,3,,41,41.0,,,,,,,TD
 drive,401862702,17,4,,South Florida,7.0,,,,10,,81,81.0,,,,,,,TD
 drive,401862702,18,4,,Army,0.0,,,,1,,62,14.0,,,,,,,Fumble
 drive,401862702,19,4,,South Florida,0.0,,,,1,,52,-2.0,,,,,,,End of half
@@ -9790,20 +9790,20 @@ drive,401862703,7,1,,Florida Atlantic,0.0,,,,4,,44,8.0,,,,,,,Missed FG
 drive,401862703,8,1,,Navy,0.0,,,,3,,64,-3.0,,,,,,,Punt
 drive,401862703,9,1,,Florida Atlantic,0.0,,,,8,,37,27.0,,,,,,,Downs
 drive,401862703,10,2,,Navy,0.0,,,,5,,90,20.0,,,,,,,Punt
-drive,401862703,11,2,,Florida Atlantic,0.0,,,,10,,79,79.0,,,,,,,End of half
+drive,401862703,11,2,,Florida Atlantic,8.0,,,,10,,79,79.0,,,,,,,TD
 drive,401862703,12,2,,Navy,0.0,,,,5,,75,13.0,,,,,,,Punt
-drive,401862703,13,2,,Florida Atlantic,7.0,,,,9,,75,75.0,,,,,,,TD
+drive,401862703,13,2,,Florida Atlantic,0.0,,,,9,,75,75.0,,,,,,,TD
 drive,401862703,14,2,,Navy,0.0,,,,2,,75,15.0,,,,,,,Interception
-drive,401862703,15,2,,Florida Atlantic,3.0,,,,1,,47,5.0,,,,,,,FG
-drive,401862703,16,3,,Florida Atlantic,0.0,,,,2,,97,13.0,,,,,,,End of half
+drive,401862703,15,2,,Florida Atlantic,0.0,,,,1,,47,5.0,,,,,,,FG
+drive,401862703,16,3,,Florida Atlantic,4.0,,,,2,,97,13.0,,,,,,,End of half
 drive,401862703,17,3,,Navy,0.0,,,,8,,75,23.0,,,,,,,Punt
-drive,401862703,18,3,,Florida Atlantic,7.0,,,,16,,80,80.0,,,,,,,TD
-drive,401862703,19,3,,Navy,7.0,,,,3,,75,75.0,,,,,,,TD
+drive,401862703,18,3,,Florida Atlantic,0.0,,,,16,,80,80.0,,,,,,,TD
+drive,401862703,19,3,,Navy,0.0,,,,3,,75,75.0,,,,,,,TD
 drive,401862703,20,3,,Florida Atlantic,0.0,,,,9,,0,-50.0,,,,,,,Punt
-drive,401862703,21,4,,Navy,7.0,,,,10,,85,85.0,,,,,,,TD
+drive,401862703,21,4,,Navy,6.0,,,,10,,85,85.0,,,,,,,TD
 drive,401862703,22,4,,Navy,0.0,,,,4,,59,4.0,,,,,,,Downs
 drive,401862703,23,4,,Florida Atlantic,0.0,,,,4,,45,-5.0,,,,,,,Safety
-drive,401862703,24,4,,Navy,7.0,,,,6,,58,58.0,,,,,,,TD
+drive,401862703,24,4,,Navy,8.0,,,,6,,58,58.0,,,,,,,TD
 drive,401862703,25,4,,Florida Atlantic,0.0,,,,6,,39,9.0,,,,,,,End of half
 play,401862703,0,1,15:00,Navy,0.0,0.0,0.0,0.0,1,10.0,65,0.0,Kickoff,False,False,,0.2108,0.0,"(15:00) #99 L.Gossett kickoff 65 yards to the FAU00, Touchback"
 play,401862703,1,1,14:49,Florida Atlantic,0.0,0.0,0.0,0.0,1,10.0,75,-1.0,Rush,False,True,-0.8015,0.2108,-0.0185,(14:55) No Huddle-Shotgun #28 K.Shields-Dutton rush middle for 1 yard loss to the FAU24 (#95 G.Willis; #6 P.Hamilton)
@@ -9981,14 +9981,14 @@ play,401862703,172,4,1:30,Florida Atlantic,38.0,30.0,38.0,30.0,3,9.0,33,3.0,Rush
 drive,401862705,1,1,,UNLV,0.0,,,,3,,75,0.0,,,,,,,Punt
 drive,401862705,2,1,,North Texas,3.0,,,,5,,45,28.0,,,,,,,FG
 drive,401862705,3,1,,UNLV,0.0,,,,4,,75,-2.0,,,,,,,End of half
-drive,401862705,4,1,,North Texas,3.0,,,,6,,23,19.0,,,,,,,FG
+drive,401862705,4,1,,North Texas,0.0,,,,6,,23,19.0,,,,,,,FG
 drive,401862705,5,1,,UNLV,0.0,,,,3,,75,24.0,,,,,,,Fumble
 drive,401862705,6,1,,North Texas,7.0,,,,3,,58,58.0,,,,,,,TD
 drive,401862705,7,1,,UNLV,0.0,,,,6,,75,6.0,,,,,,,Punt
 drive,401862705,8,1,,North Texas,0.0,,,,3,,76,1.0,,,,,,,Punt
-drive,401862705,9,2,,UNLV,0.0,,,,5,,60,10.0,,,,,,,Punt
+drive,401862705,9,2,,UNLV,3.0,,,,5,,60,10.0,,,,,,,FG
 drive,401862705,10,2,,North Texas,0.0,,,,3,,95,-2.0,,,,,,,Punt
-drive,401862705,11,2,,UNLV,3.0,,,,6,,41,19.0,,,,,,,FG
+drive,401862705,11,2,,UNLV,0.0,,,,6,,41,19.0,,,,,,,FG
 drive,401862705,12,2,,North Texas,7.0,,,,8,,75,75.0,,,,,,,TD
 drive,401862705,13,2,,UNLV,0.0,,,,15,,75,74.0,,,,,,,End of half
 drive,401862705,14,3,,North Texas,7.0,,,,6,,75,75.0,,,,,,,TD
@@ -10181,7 +10181,7 @@ play,401862705,175,4,1:04,UNLV,44.0,6.0,44.0,6.0,1,15.0,80,2.0,Rush,False,True,-
 play,401862705,176,4,0:29,UNLV,44.0,6.0,44.0,6.0,2,13.0,78,17.0,Rush,False,True,2.179,0.9999,-0.0,"(00:35) Shotgun #1 A.Orji rush left for 17 yards gain to the UNLV39, out of bounds at UNLV39, 1ST DOWN"
 play,401862705,177,4,0:22,UNLV,44.0,6.0,44.0,6.0,1,10.0,61,0.0,Interception,False,True,-2.9994,0.9999,-0.0002,"(00:27) Shotgun #1 A.Orji pass intercepted by #14 B.Garza at UNT24 broken up by #25 J.Bickham, End Of Play"
 play,401862705,178,4,0:21,North Texas,44.0,6.0,44.0,6.0,1,10.0,76,-2.0,Rush,False,False,-0.8451,0.9997,0.0003,(00:21) Kneel down by #9 C.Ditta at UNT22 for loss of 2 yards
-drive,401862707,1,1,,Sam Houston,0.0,,,,6,,75,75.0,,,,,,,End of half
+drive,401862707,1,1,,Sam Houston,7.0,,,,6,,75,75.0,,,,,,,TD
 drive,401862707,2,1,,Tulsa,0.0,,,,12,,63,57.0,,,,,,,Downs
 drive,401862707,3,1,,Sam Houston,0.0,,,,4,,94,5.0,,,,,,,Punt
 drive,401862707,4,1,,Tulsa,0.0,,,,3,,50,2.0,,,,,,,Punt
@@ -10194,7 +10194,7 @@ drive,401862707,10,2,,Tulsa,3.0,,,,10,,67,44.0,,,,,,,FG
 drive,401862707,11,2,,Sam Houston,0.0,,,,3,,76,9.0,,,,,,,Punt
 drive,401862707,12,2,,Tulsa,0.0,,,,4,,80,15.0,,,,,,,Punt
 drive,401862707,13,2,,Sam Houston,0.0,,,,3,,67,20.0,,,,,,,End of half
-drive,401862707,14,3,,Tulsa,7.0,,,,11,,80,80.0,,,,,,,TD
+drive,401862707,14,3,,Tulsa,6.0,,,,11,,80,80.0,,,,,,,TD
 drive,401862707,15,3,,Sam Houston,0.0,,,,5,,74,19.0,,,,,,,Punt
 drive,401862707,16,3,,Tulsa,7.0,,,,2,,89,89.0,,,,,,,TD
 drive,401862707,17,3,,Sam Houston,3.0,,,,11,,80,59.0,,,,,,,FG
@@ -10548,9 +10548,9 @@ play,401862708,156,4,0:08,UL Monroe,26.0,20.0,26.0,20.0,4,5.0,46,0.0,Pass Incomp
 play,401862708,157,4,0:05,UAB,26.0,20.0,26.0,20.0,1,10.0,54,-1.0,Rush,False,False,-1.3849,0.9985,0.0015,(00:05) Kneel down by UAB at UAB45 for loss of 1 yard
 drive,401864500,1,1,,Montana State,7.0,,,,7,,75,75.0,,,,,,,TD
 drive,401864500,2,1,,Nevada,0.0,,,,6,,66,23.0,,,,,,,Downs
-drive,401864500,3,1,,Montana State,0.0,,,,6,,57,11.0,,,,,,,Punt
+drive,401864500,3,1,,Montana State,3.0,,,,6,,57,11.0,,,,,,,FG
 drive,401864500,4,1,,Nevada,0.0,,,,4,,75,-2.0,,,,,,,Punt
-drive,401864500,5,1,,Montana State,3.0,,,,7,,76,49.0,,,,,,,FG
+drive,401864500,5,1,,Montana State,0.0,,,,7,,76,49.0,,,,,,,FG
 drive,401864500,6,1,,Nevada,0.0,,,,10,,72,55.0,,,,,,,Interception
 drive,401864500,7,2,,Montana State,7.0,,,,10,,83,83.0,,,,,,,TD
 drive,401864500,8,2,,Nevada,0.0,,,,7,,75,39.0,,,,,,,Downs
@@ -10740,20 +10740,20 @@ drive,401864502,1,1,,North Dakota State,7.0,,,,9,,75,75.0,,,,,,,TD
 drive,401864502,2,1,,Air Force,0.0,,,,3,,75,8.0,,,,,,,Punt
 drive,401864502,3,1,,North Dakota State,7.0,,,,16,,80,80.0,,,,,,,TD
 drive,401864502,4,2,,Air Force,0.0,,,,3,,75,7.0,,,,,,,Punt
-drive,401864502,5,2,,North Dakota State,0.0,,,,3,,72,3.0,,,,,,,Punt
+drive,401864502,5,2,,North Dakota State,8.0,,,,3,,72,72.0,,,,,,,TD
 drive,401864502,6,2,,Air Force,0.0,,,,5,,72,72.0,,,,,,,End of half
-drive,401864502,7,2,,North Dakota State,7.0,,,,5,,75,75.0,,,,,,,TD
+drive,401864502,7,2,,North Dakota State,0.0,,,,5,,75,75.0,,,,,,,TD
 drive,401864502,8,2,,Air Force,0.0,,,,5,,75,37.0,,,,,,,Interception
 drive,401864502,9,2,,North Dakota State,0.0,,,,4,,25,25.0,,,,,,,Interception
-drive,401864502,10,2,,North Dakota State,7.0,,,,6,,65,65.0,,,,,,,TD
+drive,401864502,10,2,,North Dakota State,0.0,,,,6,,65,65.0,,,,,,,TD
 drive,401864502,11,2,,Air Force,0.0,,,,1,,75,1.0,,,,,,,End of half
 drive,401864502,12,3,,Air Force,0.0,,,,3,,75,-6.0,,,,,,,Punt
 drive,401864502,13,3,,North Dakota State,7.0,,,,2,,39,39.0,,,,,,,TD
 drive,401864502,14,3,,Air Force,0.0,,,,11,,75,64.0,,,,,,,Missed FG
 drive,401864502,15,3,,North Dakota State,0.0,,,,3,,80,4.0,,,,,,,Punt
-drive,401864502,16,3,,Air Force,7.0,,,,14,,73,73.0,,,,,,,TD
+drive,401864502,16,3,,Air Force,6.0,,,,14,,73,73.0,,,,,,,TD
 drive,401864502,17,4,,North Dakota State,0.0,,,,4,,75,14.0,,,,,,,Punt
-drive,401864502,18,4,,Air Force,7.0,,,,13,,80,80.0,,,,,,,TD
+drive,401864502,18,4,,Air Force,6.0,,,,13,,80,80.0,,,,,,,TD
 drive,401864502,19,4,,North Dakota State,3.0,,,,6,,51,13.0,,,,,,,FG
 drive,401864502,20,4,,Air Force,7.0,,,,8,,75,75.0,,,,,,,TD
 drive,401864502,21,4,,North Dakota State,0.0,,,,2,,59,-3.0,,,,,,,End of half
@@ -10927,9 +10927,9 @@ drive,401864503,13,3,,Northern Illinois,0.0,,,,7,,44,34.0,,,,,,,Downs
 drive,401864503,14,3,,Illinois State,0.0,,,,7,,90,29.0,,,,,,,Punt
 drive,401864503,15,3,,Northern Illinois,0.0,,,,3,,78,-5.0,,,,,,,Punt
 drive,401864503,16,3,,Illinois State,0.0,,,,3,,55,-5.0,,,,,,,Punt
-drive,401864503,17,3,,Northern Illinois,0.0,,,,3,,56,56.0,,,,,,,Punt
+drive,401864503,17,3,,Northern Illinois,7.0,,,,3,,56,56.0,,,,,,,TD
 drive,401864503,18,4,,Illinois State,0.0,,,,6,,80,42.0,,,,,,,Interception
-drive,401864503,19,4,,Northern Illinois,7.0,,,,8,,78,78.0,,,,,,,TD
+drive,401864503,19,4,,Northern Illinois,0.0,,,,8,,78,78.0,,,,,,,TD
 drive,401864503,20,4,,Illinois State,7.0,,,,11,,75,75.0,,,,,,,TD
 drive,401864503,21,4,,Northern Illinois,0.0,,,,8,,75,55.0,,,,,,,Interception
 drive,401864503,22,4,,Illinois State,0.0,,,,2,,87,-4.0,,,,,,,End of half
@@ -11098,7 +11098,7 @@ drive,401864504,2,1,,Cal Poly,0.0,,,,7,,32,24.0,,,,,,,Interception
 drive,401864504,3,1,,San José State,0.0,,,,6,,93,24.0,,,,,,,Punt
 drive,401864504,4,1,,Cal Poly,0.0,,,,3,,72,6.0,,,,,,,Punt
 drive,401864504,5,1,,San José State,0.0,,,,6,,68,43.0,,,,,,,Missed FG
-drive,401864504,6,1,,Cal Poly,7.0,,,,11,,75,75.0,,,,,,,TD
+drive,401864504,6,1,,Cal Poly,6.0,,,,11,,75,75.0,,,,,,,TD
 drive,401864504,7,2,,San José State,7.0,,,,6,,75,75.0,,,,,,,TD
 drive,401864504,8,2,,Cal Poly,0.0,,,,3,,75,3.0,,,,,,,Punt
 drive,401864504,9,2,,San José State,3.0,,,,9,,66,39.0,,,,,,,FG
@@ -11112,7 +11112,7 @@ drive,401864504,16,3,,San José State,7.0,,,,10,,49,49.0,,,,,,,TD
 drive,401864504,17,3,,Cal Poly,7.0,,,,12,,80,80.0,,,,,,,TD
 drive,401864504,18,4,,San José State,3.0,,,,5,,44,21.0,,,,,,,FG
 drive,401864504,19,4,,Cal Poly,0.0,,,,6,,75,45.0,,,,,,,Interception
-drive,401864504,20,4,,San José State,0.0,,,,6,,80,80.0,,,,,,,End of half
+drive,401864504,20,4,,San José State,7.0,,,,6,,80,80.0,,,,,,,TD
 drive,401864504,21,4,,Cal Poly,0.0,,,,12,,75,38.0,,,,,,,Downs
 drive,401864504,22,4,,San José State,0.0,,,,6,,63,17.0,,,,,,,Punt
 drive,401864504,23,4,,Cal Poly,0.0,,,,3,,87,15.0,,,,,,,End of half
@@ -11290,7 +11290,7 @@ play,401864504,170,4,0:13,Cal Poly,30.0,20.0,30.0,20.0,1,10.0,87,0.0,Pass Incomp
 play,401864504,171,4,0:08,Cal Poly,30.0,20.0,30.0,20.0,2,10.0,87,0.0,Pass Incompletion,False,True,-0.1778,0.9978,0.001,(00:13) Shotgun #7 A.Grigsby Jr. pass incomplete deep middle to #4 F.Pitts thrown to SLO36
 play,401864504,172,4,0:06,Cal Poly,30.0,20.0,30.0,20.0,3,10.0,87,15.0,Pass Reception,False,True,1.4198,0.9988,0.0012,"(00:08) Shotgun #7 A.Grigsby Jr. pass complete short middle to #1 J.Green caught at SLO16, for 15 yards to the SLO28 (#7 A.Mahuka; #3 N.Danielson), 1ST DOWN"
 drive,401864505,1,1,,Texas Southern,0.0,,,,5,,75,19.0,,,,,,,Punt
-drive,401864505,2,1,,UTEP,0.0,,,,1,,83,83.0,,,,,,,End of half
+drive,401864505,2,1,,UTEP,7.0,,,,1,,83,83.0,,,,,,,TD
 drive,401864505,3,1,,Texas Southern,7.0,,,,12,,80,80.0,,,,,,,TD
 drive,401864505,4,1,,UTEP,0.0,,,,3,,79,8.0,,,,,,,Punt
 drive,401864505,5,1,,Texas Southern,3.0,,,,10,,75,54.0,,,,,,,FG
@@ -11298,11 +11298,11 @@ drive,401864505,6,2,,UTEP,0.0,,,,4,,86,15.0,,,,,,,Punt
 drive,401864505,7,2,,Texas Southern,0.0,,,,3,,75,0.0,,,,,,,Interception
 drive,401864505,8,2,,UTEP,7.0,,,,6,,37,37.0,,,,,,,TD
 drive,401864505,9,2,,Texas Southern,0.0,,,,3,,89,1.0,,,,,,,Punt
-drive,401864505,10,2,,UTEP,0.0,,,,7,,38,38.0,,,,,,,End of half
+drive,401864505,10,2,,UTEP,7.0,,,,7,,38,38.0,,,,,,,TD
 drive,401864505,11,2,,Texas Southern,0.0,,,,1,,75,-2.0,,,,,,,End of half
-drive,401864505,12,3,,UTEP,0.0,,,,8,,75,75.0,,,,,,,Fumble
+drive,401864505,12,3,,UTEP,7.0,,,,8,,75,75.0,,,,,,,TD
 drive,401864505,13,3,,Texas Southern,0.0,,,,3,,75,-12.0,,,,,,,End of half
-drive,401864505,14,3,,UTEP,0.0,,,,1,,13,13.0,,,,,,,End of half
+drive,401864505,14,3,,UTEP,7.0,,,,1,,13,13.0,,,,,,,TD
 drive,401864505,15,3,,Texas Southern,0.0,,,,3,,89,3.0,,,,,,,Punt
 drive,401864505,16,3,,UTEP,7.0,,,,5,,51,51.0,,,,,,,TD
 drive,401864505,17,3,,Texas Southern,0.0,,,,3,,82,4.0,,,,,,,Punt
@@ -11312,7 +11312,7 @@ drive,401864505,20,4,,UTEP,3.0,,,,10,,91,74.0,,,,,,,FG
 drive,401864505,21,4,,Texas Southern,0.0,,,,8,,60,11.0,,,,,,,Punt
 drive,401864505,22,4,,UTEP,0.0,,,,2,,83,14.0,,,,,,,Fumble
 drive,401864505,23,4,,Texas Southern,0.0,,,,7,,31,17.0,,,,,,,Missed FG
-drive,401864505,24,4,,UTEP,7.0,,,,2,,80,80.0,,,,,,,TD
+drive,401864505,24,4,,UTEP,6.0,,,,2,,80,80.0,,,,,,,TD
 drive,401864505,25,4,,Texas Southern,0.0,,,,1,,75,3.0,,,,,,,End of half
 play,401864505,0,1,15:00,UTEP,0.0,0.0,0.0,0.0,1,10.0,65,0.0,Kickoff,False,False,,0.8423,0.0,"(15:00) #91 C.Arreola kickoff 65 yards to the TSU00, Touchback"
 play,401864505,1,1,14:54,Texas Southern,0.0,0.0,0.0,0.0,1,10.0,75,0.0,Pass Incompletion,False,True,-0.703,0.8423,0.0093,(14:59) No Huddle-Shotgun #0 C.McCoy pass incomplete deep right to #5 J.McGee thrown to UTEP45
@@ -11653,7 +11653,7 @@ drive,401864571,2,1,,App State,0.0,,,,7,,80,17.0,,,,,,,Punt
 drive,401864571,3,1,,East Carolina,7.0,,,,8,,83,83.0,,,,,,,TD
 drive,401864571,4,1,,App State,3.0,,,,6,,67,44.0,,,,,,,FG
 drive,401864571,5,1,,East Carolina,0.0,,,,1,,75,0.0,,,,,,,End of half
-drive,401864571,6,1,,App State,0.0,,,,4,,12,12.0,,,,,,,End of half
+drive,401864571,6,1,,App State,7.0,,,,4,,12,12.0,,,,,,,TD
 drive,401864571,7,2,,East Carolina,0.0,,,,4,,75,18.0,,,,,,,Punt
 drive,401864571,8,2,,App State,7.0,,,,7,,83,83.0,,,,,,,TD
 drive,401864571,9,2,,East Carolina,0.0,,,,3,,75,7.0,,,,,,,Punt
@@ -11663,9 +11663,9 @@ drive,401864571,12,2,,East Carolina,0.0,,,,1,,20,0.0,,,,,,,Downs
 drive,401864571,13,2,,App State,0.0,,,,5,,75,34.0,,,,,,,End of half
 drive,401864571,14,3,,App State,7.0,,,,7,,80,80.0,,,,,,,TD
 drive,401864571,15,3,,East Carolina,7.0,,,,5,,75,75.0,,,,,,,TD
-drive,401864571,16,3,,App State,0.0,,,,6,,70,31.0,,,,,,,Punt
+drive,401864571,16,3,,App State,3.0,,,,6,,70,31.0,,,,,,,FG
 drive,401864571,17,3,,East Carolina,0.0,,,,3,,95,-1.0,,,,,,,Punt
-drive,401864571,18,3,,App State,3.0,,,,3,,25,6.0,,,,,,,FG
+drive,401864571,18,3,,App State,0.0,,,,3,,25,6.0,,,,,,,FG
 drive,401864571,19,3,,East Carolina,0.0,,,,3,,75,-3.0,,,,,,,Punt
 drive,401864571,20,3,,App State,0.0,,,,6,,70,15.0,,,,,,,Punt
 drive,401864571,21,3,,East Carolina,0.0,,,,5,,80,15.0,,,,,,,Punt
@@ -12039,12 +12039,12 @@ play,401864575,148,4,0:40,Tulane,28.0,24.0,28.0,24.0,3,17.0,35,-4.0,Rush,False,F
 play,401864575,149,4,0:03,Tulane,28.0,24.0,28.0,24.0,4,21.0,39,5.0,Penalty,False,False,,0.9759,-0.0001,PENALTY TLN Delay Of Game 5 yards from USA39 to USA44. NO PLAY
 play,401864575,150,4,0:02,Tulane,28.0,24.0,28.0,24.0,4,26.0,44,0.0,Pass Incompletion,False,True,-2.4995,0.9758,0.0242,"(00:02) Shotgun #3 K.Semonza pass incomplete deep left to #5 A.Brown-Stephens thrown to USA04, TURNOVER ON DOWNS"
 drive,401864578,1,1,,New Mexico State,0.0,,,,6,,89,53.0,,,,,,,Fumble
-drive,401864578,2,1,,Hawai'i,7.0,,,,8,,64,64.0,,,,,,,TD
+drive,401864578,2,1,,Hawai'i,6.0,,,,8,,64,64.0,,,,,,,TD
 drive,401864578,3,1,,New Mexico State,0.0,,,,6,,75,13.0,,,,,,,Punt
 drive,401864578,4,1,,Hawai'i,3.0,,,,5,,73,59.0,,,,,,,FG
 drive,401864578,5,1,,New Mexico State,0.0,,,,5,,75,43.0,,,,,,,Punt
 drive,401864578,6,1,,Hawai'i,7.0,,,,6,,71,71.0,,,,,,,TD
-drive,401864578,7,2,,New Mexico State,7.0,,,,8,,65,65.0,,,,,,,TD
+drive,401864578,7,2,,New Mexico State,6.0,,,,8,,65,65.0,,,,,,,TD
 drive,401864578,8,2,,Hawai'i,0.0,,,,5,,75,21.0,,,,,,,Punt
 drive,401864578,9,2,,New Mexico State,0.0,,,,5,,84,16.0,,,,,,,Punt
 drive,401864578,10,2,,Hawai'i,0.0,,,,3,,69,3.0,,,,,,,Punt
@@ -12255,13 +12255,13 @@ drive,401865252,21,3,,Mercyhurst,0.0,,,,4,,75,10.0,,,,,,,Punt
 drive,401865252,22,3,,New Mexico,0.0,,,,4,,91,-2.0,,,,,,,Fumble
 drive,401865252,23,3,,New Mexico,7.0,,,,1,,5,5.0,,,,,,,TD
 drive,401865252,24,3,,Mercyhurst,0.0,,,,3,,75,-9.0,,,,,,,Punt
-drive,401865252,25,3,,New Mexico,7.0,,,,1,,35,35.0,,,,,,,TD
+drive,401865252,25,3,,New Mexico,0.0,,,,1,,35,35.0,,,,,,,TD
 drive,401865252,26,3,,Mercyhurst,0.0,,,,1,,75,0.0,,,,,,,Interception
 drive,401865252,27,3,,New Mexico,0.0,,,,3,,48,5.0,,,,,,,Punt
 drive,401865252,28,3,,Mercyhurst,0.0,,,,3,,94,4.0,,,,,,,Punt
 drive,401865252,29,3,,New Mexico,0.0,,,,12,,56,51.0,,,,,,,Missed FG
 drive,401865252,30,4,,Mercyhurst,0.0,,,,3,,80,9.0,,,,,,,Punt
-drive,401865252,31,4,,New Mexico,7.0,,,,7,,50,50.0,,,,,,,TD
+drive,401865252,31,4,,New Mexico,0.0,,,,7,,50,50.0,,,,,,,TD
 drive,401865252,32,4,,Mercyhurst,0.0,,,,3,,75,7.0,,,,,,,Punt
 drive,401865252,33,4,,New Mexico,0.0,,,,3,,78,0.0,,,,,,,Punt
 drive,401865252,34,4,,Mercyhurst,0.0,,,,4,,64,21.0,,,,,,,End of half
@@ -12433,7 +12433,7 @@ drive,401866412,2,1,,Akron,0.0,,,,4,,60,23.0,,,,,,,Fumble
 drive,401866412,3,1,,Robert Morris,0.0,,,,5,,63,16.0,,,,,,,Punt
 drive,401866412,4,1,,Akron,7.0,,,,8,,86,86.0,,,,,,,TD
 drive,401866412,5,1,,Robert Morris,7.0,,,,8,,70,70.0,,,,,,,TD
-drive,401866412,6,2,,Akron,0.0,,,,3,,40,37.0,,,,,,,End of half
+drive,401866412,6,2,,Akron,7.0,,,,3,,40,40.0,,,,,,,TD
 drive,401866412,7,2,,Robert Morris,0.0,,,,3,,76,7.0,,,,,,,Punt
 drive,401866412,8,2,,Akron,7.0,,,,9,,68,68.0,,,,,,,TD
 drive,401866412,9,2,,Robert Morris,0.0,,,,3,,75,7.0,,,,,,,Punt
@@ -12606,10 +12606,10 @@ drive,401866413,3,1,,Ball State,0.0,,,,6,,92,37.0,,,,,,,Punt
 drive,401866413,4,1,,Stony Brook,0.0,,,,3,,95,7.0,,,,,,,Punt
 drive,401866413,5,1,,Ball State,7.0,,,,9,,66,66.0,,,,,,,TD
 drive,401866413,6,1,,Stony Brook,0.0,,,,6,,75,20.0,,,,,,,Punt
-drive,401866413,7,2,,Ball State,7.0,,,,8,,70,70.0,,,,,,,TD
+drive,401866413,7,2,,Ball State,8.0,,,,8,,70,70.0,,,,,,,TD
 drive,401866413,8,2,,Stony Brook,0.0,,,,5,,75,48.0,,,,,,,Interception
-drive,401866413,9,2,,Ball State,7.0,,,,2,,24,24.0,,,,,,,TD
-drive,401866413,10,2,,Stony Brook,3.0,,,,7,,75,48.0,,,,,,,FG
+drive,401866413,9,2,,Ball State,0.0,,,,2,,24,24.0,,,,,,,TD
+drive,401866413,10,2,,Stony Brook,0.0,,,,7,,75,48.0,,,,,,,FG
 drive,401866413,11,2,,Ball State,0.0,,,,11,,76,66.0,,,,,,,End of half
 drive,401866413,12,3,,Stony Brook,0.0,,,,5,,75,17.0,,,,,,,Interception
 drive,401866413,13,3,,Ball State,0.0,,,,3,,74,2.0,,,,,,,Punt
@@ -12619,9 +12619,9 @@ drive,401866413,16,3,,Stony Brook,0.0,,,,6,,62,21.0,,,,,,,Punt
 drive,401866413,17,3,,Ball State,3.0,,,,14,,80,60.0,,,,,,,FG
 drive,401866413,18,4,,Stony Brook,0.0,,,,5,,75,20.0,,,,,,,Downs
 drive,401866413,19,4,,Ball State,3.0,,,,6,,43,30.0,,,,,,,FG
-drive,401866413,20,4,,Stony Brook,7.0,,,,7,,75,75.0,,,,,,,TD
+drive,401866413,20,4,,Stony Brook,8.0,,,,7,,75,75.0,,,,,,,TD
 drive,401866413,21,4,,Ball State,7.0,,,,2,,50,50.0,,,,,,,TD
-drive,401866413,22,4,,Stony Brook,7.0,,,,3,,75,75.0,,,,,,,TD
+drive,401866413,22,4,,Stony Brook,6.0,,,,3,,75,75.0,,,,,,,TD
 drive,401866413,23,4,,Ball State,7.0,,,,1,,54,54.0,,,,,,,TD
 drive,401866413,24,4,,Stony Brook,0.0,,,,3,,73,7.0,,,,,,,Punt
 drive,401866413,25,4,,Ball State,0.0,,,,2,,88,-4.0,,,,,,,End of half
@@ -12791,11 +12791,11 @@ play,401866413,162,4,1:29,Stony Brook,41.0,17.0,41.0,17.0,3,3.0,66,0.0,Pass Inco
 play,401866413,163,4,1:16,Stony Brook,41.0,17.0,41.0,17.0,4,3.0,66,32.0,Punt Return,False,False,,0.9999,0.0001,"(01:22) #34 P.Cleary punt 44 yards to the BSU22 #85 A.Cooper return 32 yards to the SB 46, out of bounds at SB 46 PENALTY BSU Holding (#4 W.Yates) 10 yards from BSU22 to BSU12"
 play,401866413,164,4,1:05,Ball State,41.0,17.0,41.0,17.0,1,10.0,88,-2.0,Rush,False,False,-0.475,1.0,-0.0,(01:11) Kneel down by #6 K.Luster at BSU10 for loss of 2 yards
 play,401866413,165,4,0:32,Ball State,41.0,17.0,41.0,17.0,2,12.0,90,-2.0,Rush,False,False,-0.1436,1.0,0.0,(00:32) Kneel down by #6 K.Luster at BSU08 for loss of 2 yards
-drive,401866414,1,1,,Florida International,0.0,,,,1,,28,7.0,,,,,,,End of half
+drive,401866414,1,1,,Florida International,8.0,,,,1,,28,28.0,,,,,,,TD
 drive,401866414,2,1,,Buffalo,0.0,,,,4,,75,7.0,,,,,,,Punt
 drive,401866414,3,1,,Buffalo,0.0,,,,1,,81,10.0,,,,,,,End of half
 drive,401866414,4,1,,Florida International,0.0,,,,7,,72,72.0,,,,,,,End of half
-drive,401866414,5,1,,Buffalo,3.0,,,,2,,75,3.0,,,,,,,FG
+drive,401866414,5,1,,Buffalo,0.0,,,,2,,75,3.0,,,,,,,FG
 drive,401866414,6,1,,Buffalo,0.0,,,,8,,72,38.0,,,,,,,End of half
 drive,401866414,7,1,,Florida International,0.0,,,,6,,75,54.0,,,,,,,Downs
 drive,401866414,8,1,,Buffalo,0.0,,,,5,,79,9.0,,,,,,,End of half
@@ -12808,15 +12808,15 @@ drive,401866414,15,2,,Florida International,0.0,,,,5,,75,22.0,,,,,,,Downs
 drive,401866414,16,2,,Buffalo,0.0,,,,3,,47,-5.0,,,,,,,End of half
 drive,401866414,17,2,,Florida International,0.0,,,,4,,54,19.0,,,,,,,End of half
 drive,401866414,18,3,,Florida International,0.0,,,,4,,75,39.0,,,,,,,Fumble
-drive,401866414,19,3,,Buffalo,0.0,,,,6,,64,64.0,,,,,,,End of half
-drive,401866414,20,3,,Florida International,0.0,,,,3,,75,75.0,,,,,,,End of half
+drive,401866414,19,3,,Buffalo,8.0,,,,6,,64,64.0,,,,,,,TD
+drive,401866414,20,3,,Florida International,6.0,,,,3,,75,75.0,,,,,,,TD
 drive,401866414,21,3,,Buffalo,0.0,,,,3,,75,5.0,,,,,,,Punt
 drive,401866414,22,3,,Florida International,3.0,,,,8,,77,58.0,,,,,,,FG
 drive,401866414,23,3,,Buffalo,0.0,,,,5,,75,10.0,,,,,,,Punt
 drive,401866414,24,3,,Florida International,0.0,,,,9,,77,19.0,,,,,,,Punt
 drive,401866414,25,4,,Buffalo,0.0,,,,4,,95,1.0,,,,,,,Punt
 drive,401866414,26,4,,Florida International,3.0,,,,6,,37,19.0,,,,,,,FG
-drive,401866414,27,4,,Buffalo,7.0,,,,8,,75,75.0,,,,,,,TD
+drive,401866414,27,4,,Buffalo,6.0,,,,8,,75,75.0,,,,,,,TD
 drive,401866414,28,4,,Florida International,0.0,,,,3,,65,4.0,,,,,,,Punt
 drive,401866414,29,4,,Buffalo,0.0,,,,8,,79,60.0,,,,,,,Interception
 drive,401866414,30,4,,Florida International,0.0,,,,6,,42,20.0,,,,,,,End of half
@@ -13019,7 +13019,7 @@ drive,401866415,13,2,,Colgate,3.0,,,,3,,35,4.0,,,,,,,FG
 drive,401866415,14,2,,Central Michigan,0.0,,,,3,,79,13.0,,,,,,,End of half
 drive,401866415,15,3,,Central Michigan,0.0,,,,11,,64,38.0,,,,,,,End of half
 drive,401866415,16,3,,Colgate,0.0,,,,5,,74,13.0,,,,,,,Punt
-drive,401866415,17,3,,Central Michigan,7.0,,,,10,,87,87.0,,,,,,,TD
+drive,401866415,17,3,,Central Michigan,6.0,,,,10,,87,87.0,,,,,,,TD
 drive,401866415,18,3,,Colgate,0.0,,,,6,,75,23.0,,,,,,,Punt
 drive,401866415,19,4,,Central Michigan,7.0,,,,9,,65,65.0,,,,,,,TD
 drive,401866415,20,4,,Colgate,0.0,,,,7,,59,39.0,,,,,,,Interception
@@ -13196,7 +13196,7 @@ drive,401866416,16,3,,Kent State,0.0,,,,3,,33,4.0,,,,,,,Interception
 drive,401866416,17,3,,Wofford,0.0,,,,4,,70,24.0,,,,,,,Punt
 drive,401866416,18,3,,Kent State,0.0,,,,11,,91,65.0,,,,,,,Missed FG
 drive,401866416,19,3,,Wofford,0.0,,,,5,,74,29.0,,,,,,,Punt
-drive,401866416,20,3,,Kent State,7.0,,,,6,,85,85.0,,,,,,,TD
+drive,401866416,20,3,,Kent State,8.0,,,,6,,85,85.0,,,,,,,TD
 drive,401866416,21,4,,Wofford,0.0,,,,3,,80,-1.0,,,,,,,Punt
 drive,401866416,22,4,,Kent State,7.0,,,,7,,68,68.0,,,,,,,TD
 drive,401866416,23,4,,Wofford,0.0,,,,3,,75,3.0,,,,,,,Punt
@@ -13371,7 +13371,7 @@ drive,401866417,2,1,,Miami (OH),7.0,,,,7,,53,53.0,,,,,,,TD
 drive,401866417,3,1,,Holy Cross,0.0,,,,5,,75,12.0,,,,,,,Punt
 drive,401866417,4,1,,Miami (OH),7.0,,,,8,,75,75.0,,,,,,,TD
 drive,401866417,5,1,,Holy Cross,0.0,,,,3,,75,-1.0,,,,,,,Punt
-drive,401866417,6,1,,Miami (OH),0.0,,,,5,,64,64.0,,,,,,,End of half
+drive,401866417,6,1,,Miami (OH),7.0,,,,5,,64,64.0,,,,,,,TD
 drive,401866417,7,2,,Holy Cross,0.0,,,,3,,75,-1.0,,,,,,,Punt
 drive,401866417,8,2,,Miami (OH),7.0,,,,3,,58,58.0,,,,,,,TD
 drive,401866417,9,2,,Holy Cross,0.0,,,,3,,75,5.0,,,,,,,Punt
@@ -13704,15 +13704,15 @@ drive,401866419,5,1,,Toledo,0.0,,,,9,,89,62.0,,,,,,,Downs
 drive,401866419,6,1,,Central Connecticut,0.0,,,,5,,73,26.0,,,,,,,Punt
 drive,401866419,7,1,,Toledo,7.0,,,,1,,85,85.0,,,,,,,TD
 drive,401866419,8,1,,Central Connecticut,0.0,,,,2,,76,8.0,,,,,,,Interception
-drive,401866419,9,2,,Toledo,7.0,,,,6,,27,27.0,,,,,,,TD
+drive,401866419,9,2,,Toledo,0.0,,,,6,,27,27.0,,,,,,,TD
 drive,401866419,10,2,,Central Connecticut,0.0,,,,3,,75,-2.0,,,,,,,Punt
-drive,401866419,11,2,,Toledo,7.0,,,,7,,53,53.0,,,,,,,TD
+drive,401866419,11,2,,Toledo,0.0,,,,7,,53,53.0,,,,,,,TD
 drive,401866419,12,2,,Central Connecticut,0.0,,,,10,,75,43.0,,,,,,,Missed FG
 drive,401866419,13,2,,Toledo,0.0,,,,4,,68,12.0,,,,,,,Punt
 drive,401866419,14,2,,Central Connecticut,0.0,,,,3,,82,1.0,,,,,,,Punt
 drive,401866419,15,2,,Central Connecticut,0.0,,,,2,,75,1.0,,,,,,,End of half
 drive,401866419,16,3,,Central Connecticut,0.0,,,,3,,80,2.0,,,,,,,Punt
-drive,401866419,17,3,,Toledo,7.0,,,,11,,58,58.0,,,,,,,TD
+drive,401866419,17,3,,Toledo,1.0,,,,11,,58,58.0,,,,,,,TD
 drive,401866419,18,3,,Central Connecticut,0.0,,,,3,,93,9.0,,,,,,,Punt
 drive,401866419,19,3,,Toledo,7.0,,,,5,,50,50.0,,,,,,,TD
 drive,401866419,20,3,,Central Connecticut,0.0,,,,3,,75,0.0,,,,,,,Punt
@@ -13902,12 +13902,12 @@ drive,401866420,6,2,,Massachusetts,0.0,,,,4,,70,21.0,,,,,,,Punt
 drive,401866420,7,2,,Sacred Heart,0.0,,,,9,,80,51.0,,,,,,,Downs
 drive,401866420,8,2,,Massachusetts,0.0,,,,1,,71,39.0,,,,,,,End of half
 drive,401866420,9,2,,Sacred Heart,0.0,,,,1,,29,0.0,,,,,,,End of half
-drive,401866420,10,2,,Massachusetts,7.0,,,,3,,32,32.0,,,,,,,TD
+drive,401866420,10,2,,Massachusetts,0.0,,,,3,,32,32.0,,,,,,,TD
 drive,401866420,11,2,,Sacred Heart,0.0,,,,1,,80,-1.0,,,,,,,End of half
-drive,401866420,12,3,,Sacred Heart,0.0,,,,5,,83,15.0,,,,,,,Punt
-drive,401866420,13,3,,Massachusetts,7.0,,,,4,,8,8.0,,,,,,,TD
+drive,401866420,12,3,,Sacred Heart,3.0,,,,5,,83,15.0,,,,,,,FG
+drive,401866420,13,3,,Massachusetts,0.0,,,,4,,8,8.0,,,,,,,TD
 drive,401866420,14,3,,Sacred Heart,0.0,,,,3,,75,40.0,,,,,,,Interception
-drive,401866420,15,3,,Sacred Heart,3.0,,,,9,,75,58.0,,,,,,,FG
+drive,401866420,15,3,,Sacred Heart,0.0,,,,9,,75,58.0,,,,,,,FG
 drive,401866420,16,3,,Massachusetts,0.0,,,,3,,69,3.0,,,,,,,Punt
 drive,401866420,17,3,,Sacred Heart,0.0,,,,2,,85,12.0,,,,,,,End of half
 drive,401866420,18,4,,Massachusetts,0.0,,,,1,,40,9.0,,,,,,,End of half
@@ -14264,7 +14264,7 @@ drive,401867796,6,1,,Louisiana Tech,0.0,,,,3,,75,16.0,,,,,,,Fumble
 drive,401867796,7,1,,LSU,0.0,,,,3,,41,-5.0,,,,,,,Punt
 drive,401867796,8,1,,Louisiana Tech,0.0,,,,3,,86,0.0,,,,,,,Punt
 drive,401867796,9,1,,LSU,0.0,,,,2,,56,33.0,,,,,,,Fumble
-drive,401867796,10,2,,Louisiana Tech,0.0,,,,3,,19,-17.0,,,,,,,Missed FG
+drive,401867796,10,2,,Louisiana Tech,7.0,,,,3,,19,19.0,,,,,,,TD
 drive,401867796,11,2,,LSU,0.0,,,,2,,64,2.0,,,,,,,Interception
 drive,401867796,12,2,,Louisiana Tech,0.0,,,,3,,60,2.0,,,,,,,Punt
 drive,401867796,13,2,,LSU,0.0,,,,19,,80,80.0,,,,,,,Interception
@@ -14273,7 +14273,7 @@ drive,401867796,15,2,,Louisiana Tech,0.0,,,,2,,70,5.0,,,,,,,End of half
 drive,401867796,16,3,,Louisiana Tech,0.0,,,,3,,75,-2.0,,,,,,,Punt
 drive,401867796,17,3,,LSU,3.0,,,,5,,52,41.0,,,,,,,FG
 drive,401867796,18,3,,Louisiana Tech,0.0,,,,7,,75,35.0,,,,,,,Downs
-drive,401867796,19,3,,LSU,7.0,,,,6,,60,60.0,,,,,,,TD
+drive,401867796,19,3,,LSU,8.0,,,,6,,60,60.0,,,,,,,TD
 drive,401867796,20,3,,Louisiana Tech,0.0,,,,2,,80,38.0,,,,,,,Interception
 drive,401867796,21,3,,LSU,3.0,,,,3,,11,6.0,,,,,,,FG
 drive,401867796,22,3,,Louisiana Tech,0.0,,,,3,,75,-5.0,,,,,,,Punt
@@ -15055,14 +15055,14 @@ drive,401868241,3,1,,West Georgia,0.0,,,,5,,60,7.0,,,,,,,Punt
 drive,401868241,4,1,,Arkansas State,7.0,,,,10,,84,84.0,,,,,,,TD
 drive,401868241,5,2,,West Georgia,0.0,,,,3,,75,-12.0,,,,,,,Punt
 drive,401868241,6,2,,Arkansas State,7.0,,,,8,,57,57.0,,,,,,,TD
-drive,401868241,7,2,,West Georgia,0.0,,,,8,,75,75.0,,,,,,,Fumble
-drive,401868241,8,2,,West Georgia,7.0,,,,9,,60,60.0,,,,,,,TD
+drive,401868241,7,2,,West Georgia,7.0,,,,8,,75,75.0,,,,,,,TD
+drive,401868241,8,2,,West Georgia,0.0,,,,9,,60,60.0,,,,,,,TD
 drive,401868241,9,3,,Arkansas State,0.0,,,,5,,75,9.0,,,,,,,End of half
 drive,401868241,10,3,,West Georgia,0.0,,,,3,,31,31.0,,,,,,,Interception
 drive,401868241,11,3,,West Georgia,0.0,,,,1,,75,6.0,,,,,,,Fumble
 drive,401868241,12,3,,Arkansas State,7.0,,,,5,,31,31.0,,,,,,,TD
 drive,401868241,13,3,,West Georgia,0.0,,,,3,,75,-6.0,,,,,,,Interception
-drive,401868241,14,3,,Arkansas State,3.0,,,,9,,39,31.0,,,,,,,FG
+drive,401868241,14,3,,Arkansas State,0.0,,,,9,,39,31.0,,,,,,,FG
 drive,401868241,15,3,,West Georgia,0.0,,,,3,,75,9.0,,,,,,,Punt
 drive,401868241,16,3,,Arkansas State,7.0,,,,10,,70,70.0,,,,,,,TD
 drive,401868241,17,4,,West Georgia,0.0,,,,7,,75,24.0,,,,,,,Punt
@@ -15228,13 +15228,13 @@ drive,401868326,9,2,,Troy,7.0,,,,10,,66,66.0,,,,,,,TD
 drive,401868326,10,2,,Alabama State,0.0,,,,6,,75,17.0,,,,,,,End of half
 drive,401868326,11,2,,Troy,7.0,,,,4,,42,42.0,,,,,,,TD
 drive,401868326,12,2,,Alabama State,0.0,,,,1,,77,-2.0,,,,,,,End of half
-drive,401868326,13,3,,Alabama State,0.0,,,,4,,64,-17.0,,,,,,,Punt
+drive,401868326,13,3,,Alabama State,8.0,,,,4,,64,64.0,,,,,,,TD
 drive,401868326,14,3,,Troy,0.0,,,,4,,75,9.0,,,,,,,Downs
-drive,401868326,15,3,,Alabama State,7.0,,,,2,,34,34.0,,,,,,,TD
+drive,401868326,15,3,,Alabama State,0.0,,,,2,,34,34.0,,,,,,,TD
 drive,401868326,16,3,,Troy,0.0,,,,4,,76,6.0,,,,,,,Downs
-drive,401868326,17,3,,Alabama State,3.0,,,,4,,30,11.0,,,,,,,FG
+drive,401868326,17,3,,Alabama State,0.0,,,,4,,30,11.0,,,,,,,FG
 drive,401868326,18,3,,Alabama State,0.0,,,,2,,60,32.0,,,,,,,Downs
-drive,401868326,19,3,,Troy,3.0,,,,10,,72,43.0,,,,,,,FG
+drive,401868326,19,3,,Troy,0.0,,,,10,,72,43.0,,,,,,,FG
 drive,401868326,20,3,,Alabama State,0.0,,,,9,,75,43.0,,,,,,,End of half
 drive,401868326,21,3,,Troy,0.0,,,,9,,55,27.0,,,,,,,Missed FG
 drive,401868326,22,4,,Alabama State,0.0,,,,3,,72,2.0,,,,,,,End of half
@@ -15410,7 +15410,7 @@ drive,401869955,1,1,,Georgia State,3.0,,,,10,,75,52.0,,,,,,,FG
 drive,401869955,2,1,,Kennesaw State,3.0,,,,5,,75,64.0,,,,,,,FG
 drive,401869955,3,1,,Georgia State,3.0,,,,11,,75,66.0,,,,,,,FG
 drive,401869955,4,1,,Kennesaw State,0.0,,,,3,,97,3.0,,,,,,,Punt
-drive,401869955,5,2,,Georgia State,7.0,,,,4,,43,43.0,,,,,,,TD
+drive,401869955,5,2,,Georgia State,8.0,,,,4,,43,43.0,,,,,,,TD
 drive,401869955,6,2,,Kennesaw State,0.0,,,,5,,75,17.0,,,,,,,Punt
 drive,401869955,7,2,,Georgia State,0.0,,,,6,,97,21.0,,,,,,,Punt
 drive,401869955,8,2,,Kennesaw State,0.0,,,,5,,83,27.0,,,,,,,Punt
@@ -15420,13 +15420,13 @@ drive,401869955,11,3,,Kennesaw State,0.0,,,,10,,78,40.0,,,,,,,Punt
 drive,401869955,12,3,,Georgia State,7.0,,,,8,,93,93.0,,,,,,,TD
 drive,401869955,13,3,,Kennesaw State,0.0,,,,4,,70,12.0,,,,,,,Punt
 drive,401869955,14,3,,Georgia State,0.0,,,,3,,81,14.0,,,,,,,Interception
-drive,401869955,15,3,,Kennesaw State,7.0,,,,3,,65,65.0,,,,,,,TD
+drive,401869955,15,3,,Kennesaw State,8.0,,,,3,,65,65.0,,,,,,,TD
 drive,401869955,16,3,,Georgia State,3.0,,,,11,,75,51.0,,,,,,,FG
 drive,401869955,17,4,,Kennesaw State,0.0,,,,4,,78,6.0,,,,,,,Downs
 drive,401869955,18,4,,Georgia State,0.0,,,,1,,28,10.0,,,,,,,Fumble
 drive,401869955,19,4,,Kennesaw State,0.0,,,,2,,82,-4.0,,,,,,,Interception
 drive,401869955,20,4,,Georgia State,0.0,,,,4,,37,9.0,,,,,,,Downs
-drive,401869955,21,4,,Kennesaw State,0.0,,,,10,,72,72.0,,,,,,,End of half
+drive,401869955,21,4,,Kennesaw State,6.0,,,,10,,72,72.0,,,,,,,TD
 drive,401869955,22,4,,Georgia State,0.0,,,,3,,52,-6.0,,,,,,,End of half
 play,401869955,0,1,15:00,Kennesaw State,0.0,0.0,0.0,0.0,1,10.0,65,0.0,Kickoff,False,False,,0.8086,0.0,"(15:00) #89 D.Kinney kickoff 65 yards to the GSU00, Touchback"
 play,401869955,1,1,14:47,Georgia State,0.0,0.0,0.0,0.0,1,10.0,75,9.0,Pass Reception,False,True,1.2523,0.8086,-0.0148,"(14:59) No Huddle-Shotgun #8 C.Brown pass complete short right to #9 R.Dorsey caught at GSU29, for 9 yards to the GSU34 (#44 B.Hopson; #5 T.Lawson)"
@@ -15606,7 +15606,7 @@ drive,401871045,19,4,,Middle Tennessee,0.0,,,,3,,75,2.0,,,,,,,Punt
 drive,401871045,20,4,,Marshall,0.0,,,,7,,68,18.0,,,,,,,Punt
 drive,401871045,21,4,,Middle Tennessee,0.0,,,,6,,80,69.0,,,,,,,Interception
 drive,401871045,22,4,,Marshall,7.0,,,,1,,2,2.0,,,,,,,TD
-drive,401871045,23,4,,Middle Tennessee,0.0,,,,10,,75,75.0,,,,,,,End of half
+drive,401871045,23,4,,Middle Tennessee,6.0,,,,10,,75,75.0,,,,,,,TD
 drive,401871045,24,4,,Marshall,0.0,,,,3,,31,-3.0,,,,,,,End of half
 play,401871045,0,1,14:54,Middle Tennessee,0.0,0.0,0.0,0.0,1,10.0,65,20.0,Kickoff,False,False,,0.6955,0.0,(15:00) #91 D.Bourgeois kickoff 65 yards to the MAR00 #3 C.Culliver return 20 yards to the MAR20 (#17 J.Lowe; #93 A.Butts)
 play,401871045,1,1,14:47,Marshall,0.0,0.0,0.0,0.0,1,10.0,80,4.0,Rush,False,True,-0.0884,0.6955,0.0137,(14:54) No Huddle-Shotgun #6 J.Barbie rush middle for 4 yards gain to the MAR24 (#91 F.Hixon; #44 K.Call)
@@ -15777,13 +15777,13 @@ drive,401871046,1,1,,Missouri State,7.0,,,,11,,75,75.0,,,,,,,TD
 drive,401871046,2,1,,Lindenwood,0.0,,,,10,,83,61.0,,,,,,,Missed FG
 drive,401871046,3,1,,Missouri State,0.0,,,,5,,78,19.0,,,,,,,Punt
 drive,401871046,4,1,,Lindenwood,0.0,,,,3,,82,-2.0,,,,,,,Punt
-drive,401871046,5,1,,Missouri State,7.0,,,,4,,48,48.0,,,,,,,TD
+drive,401871046,5,1,,Missouri State,0.0,,,,4,,48,48.0,,,,,,,TD
 drive,401871046,6,1,,Lindenwood,0.0,,,,4,,75,-7.0,,,,,,,Punt
 drive,401871046,7,2,,Missouri State,7.0,,,,7,,62,62.0,,,,,,,TD
 drive,401871046,8,2,,Lindenwood,0.0,,,,3,,70,-3.0,,,,,,,Punt
-drive,401871046,9,2,,Missouri State,0.0,,,,1,,72,72.0,,,,,,,End of half
+drive,401871046,9,2,,Missouri State,6.0,,,,1,,72,72.0,,,,,,,TD
 drive,401871046,10,2,,Lindenwood,0.0,,,,3,,75,9.0,,,,,,,Punt
-drive,401871046,11,2,,Missouri State,7.0,,,,7,,37,37.0,,,,,,,TD
+drive,401871046,11,2,,Missouri State,0.0,,,,7,,37,37.0,,,,,,,TD
 drive,401871046,12,2,,Lindenwood,0.0,,,,5,,75,2.0,,,,,,,Interception
 drive,401871046,13,2,,Missouri State,0.0,,,,6,,39,14.0,,,,,,,Missed FG
 drive,401871046,14,3,,Lindenwood,0.0,,,,6,,75,17.0,,,,,,,Punt

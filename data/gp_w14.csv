@@ -3,13 +3,13 @@ drive,401858318,1,1,,Miami,0.0,,,,3,,75,5.0,,,,,,,Punt
 drive,401858318,2,1,,Wake Forest,7.0,,,,5,,30,30.0,,,,,,,TD
 drive,401858318,3,1,,Miami,7.0,,,,8,,75,75.0,,,,,,,TD
 drive,401858318,4,1,,Wake Forest,3.0,,,,14,,83,57.0,,,,,,,FG
-drive,401858318,5,2,,Miami,0.0,,,,11,,75,75.0,,,,,,,End of half
+drive,401858318,5,2,,Miami,7.0,,,,11,,75,75.0,,,,,,,TD
 drive,401858318,6,2,,Wake Forest,0.0,,,,1,,75,15.0,,,,,,,Interception
 drive,401858318,7,2,,Miami,7.0,,,,1,,13,13.0,,,,,,,TD
 drive,401858318,8,2,,Wake Forest,7.0,,,,7,,75,75.0,,,,,,,TD
 drive,401858318,9,2,,Miami,3.0,,,,11,,65,45.0,,,,,,,FG
 drive,401858318,10,3,,Wake Forest,7.0,,,,8,,75,75.0,,,,,,,TD
-drive,401858318,11,3,,Miami,0.0,,,,13,,75,75.0,,,,,,,End of half
+drive,401858318,11,3,,Miami,7.0,,,,13,,75,75.0,,,,,,,TD
 drive,401858318,12,3,,Wake Forest,7.0,,,,11,,75,75.0,,,,,,,TD
 drive,401858318,13,4,,Miami,0.0,,,,11,,65,38.0,,,,,,,Downs
 drive,401858318,14,4,,Wake Forest,3.0,,,,8,,73,47.0,,,,,,,FG
@@ -162,7 +162,7 @@ drive,401869533,2,1,,Utah,0.0,,,,3,,80,2.0,,,,,,,Punt
 drive,401869533,3,1,,Texas Tech,3.0,,,,8,,57,50.0,,,,,,,FG
 drive,401869533,4,1,,Utah,0.0,,,,7,,75,32.0,,,,,,,Punt
 drive,401869533,5,1,,Texas Tech,7.0,,,,12,,90,90.0,,,,,,,TD
-drive,401869533,6,1,,Utah,0.0,,,,5,,75,75.0,,,,,,,End of half
+drive,401869533,6,1,,Utah,7.0,,,,5,,75,75.0,,,,,,,TD
 drive,401869533,7,2,,Texas Tech,0.0,,,,3,,75,-3.0,,,,,,,Punt
 drive,401869533,8,2,,Utah,0.0,,,,1,,70,27.0,,,,,,,Interception
 drive,401869533,9,2,,Utah,0.0,,,,5,,75,16.0,,,,,,,Punt
@@ -171,10 +171,10 @@ drive,401869533,11,2,,Utah,7.0,,,,6,,67,67.0,,,,,,,TD
 drive,401869533,12,2,,Texas Tech,3.0,,,,11,,75,45.0,,,,,,,FG
 drive,401869533,13,2,,Utah,0.0,,,,9,,75,29.0,,,,,,,End of half
 drive,401869533,14,3,,Utah,0.0,,,,6,,75,20.0,,,,,,,Downs
-drive,401869533,15,3,,Texas Tech,7.0,,,,4,,45,45.0,,,,,,,TD
+drive,401869533,15,3,,Texas Tech,6.0,,,,4,,45,45.0,,,,,,,TD
 drive,401869533,16,3,,Utah,0.0,,,,8,,75,28.0,,,,,,,Punt
 drive,401869533,17,3,,Texas Tech,7.0,,,,9,,72,72.0,,,,,,,TD
-drive,401869533,18,3,,Utah,0.0,,,,2,,75,75.0,,,,,,,End of half
+drive,401869533,18,3,,Utah,7.0,,,,2,,75,75.0,,,,,,,TD
 drive,401869533,19,3,,Texas Tech,0.0,,,,3,,75,0.0,,,,,,,Punt
 drive,401869533,20,3,,Utah,0.0,,,,3,,68,8.0,,,,,,,Punt
 drive,401869533,21,4,,Texas Tech,0.0,,,,3,,73,4.0,,,,,,,Punt
@@ -182,7 +182,7 @@ drive,401869533,22,4,,Utah,7.0,,,,8,,87,87.0,,,,,,,TD
 drive,401869533,23,4,,Texas Tech,0.0,,,,3,,76,0.0,,,,,,,Punt
 drive,401869533,24,4,,Utah,0.0,,,,5,,65,30.0,,,,,,,Downs
 drive,401869533,25,4,,Texas Tech,0.0,,,,3,,65,-6.0,,,,,,,Punt
-drive,401869533,26,4,,Utah,7.0,,,,13,,69,69.0,,,,,,,TD
+drive,401869533,26,4,,Utah,6.0,,,,13,,69,69.0,,,,,,,TD
 play,401869533,0,1,15:00,Utah,0.0,0.0,0.0,0.0,1,10.0,65,0.0,Kickoff,False,False,,0.555,0.0,"(15:00) #17 D.Curtis kickoff 65 yards to the TTU00, Touchback"
 play,401869533,1,1,14:51,Texas Tech,0.0,0.0,0.0,0.0,1,10.0,75,0.0,Pass Incompletion,False,True,-0.703,0.555,0.036,(14:58) No Huddle-Shotgun #4 T.Castellanos pass incomplete deep right to #3 C.Eakin thrown to UU42 broken up by #23 J.Bennee
 play,401869533,2,1,14:46,Texas Tech,0.0,0.0,0.0,0.0,2,10.0,75,5.0,Rush,False,True,0.0438,0.591,-0.0057,(14:51) No Huddle-Shotgun #4 T.Castellanos rush middle for 5 yards gain to the TTU30 (#1 R.Evans)
@@ -714,7 +714,7 @@ play,401869536,161,4,1:42,Toledo,16.0,17.0,16.0,17.0,3,5.0,25,7.0,Pass Reception
 play,401869536,162,4,1:37,Toledo,16.0,17.0,16.0,17.0,1,10.0,18,-3.0,Rush,False,False,-0.6031,0.0415,0.0002,(01:41) Kneel down by #6 J.Richter at BUF21 for loss of 3 yards
 play,401869536,163,4,0:55,Toledo,16.0,17.0,16.0,17.0,2,13.0,21,-1.0,Rush,False,False,-0.7119,0.0418,0.0452,(00:58) Kneel down by #6 J.Richter at BUF22 for loss of 1 yard
 play,401869536,164,4,0:30,Toledo,16.0,17.0,16.0,17.0,3,14.0,22,-1.0,Rush,False,False,-1.1138,0.0869,-0.0869,(00:30) Kneel down by #6 J.Richter at BUF23 for loss of 1 yard
-drive,401869542,1,1,,Boise State,7.0,,,,13,,75,75.0,,,,,,,TD
+drive,401869542,1,1,,Boise State,8.0,,,,13,,75,75.0,,,,,,,TD
 drive,401869542,2,1,,San Diego State,0.0,,,,3,,75,6.0,,,,,,,Punt
 drive,401869542,3,1,,Boise State,0.0,,,,4,,94,21.0,,,,,,,Interception
 drive,401869542,4,1,,San Diego State,0.0,,,,4,,24,0.0,,,,,,,Missed FG
@@ -1078,21 +1078,21 @@ play,401869545,159,4,1:10,Texas,34.0,17.0,34.0,17.0,3,10.0,50,0.0,Pass Incomplet
 play,401869545,160,4,1:05,Texas,34.0,17.0,34.0,17.0,4,10.0,50,9.0,Pass Reception,False,True,-2.6563,0.9999,0.0,"(01:08) No Huddle-Shotgun #16 A.Manning pass complete short right to #4 J.Bishop Jr. caught at UGA41, for 9 yards to the UGA41, out of bounds at UGA41, TURNOVER ON DOWNS"
 play,401869545,161,4,0:57,Georgia,34.0,17.0,34.0,17.0,1,10.0,59,-1.0,Rush,False,False,-1.3397,0.9999,0.0001,(01:03) Kneel down by #14 G.Stockton at UGA40 for loss of 1 yard
 drive,401869546,1,1,,Georgia Southern,7.0,,,,5,,75,75.0,,,,,,,TD
-drive,401869546,2,1,,Louisiana Tech,0.0,,,,9,,75,75.0,,,,,,,End of half
+drive,401869546,2,1,,Louisiana Tech,7.0,,,,9,,75,75.0,,,,,,,TD
 drive,401869546,3,1,,Georgia Southern,7.0,,,,2,,75,75.0,,,,,,,TD
 drive,401869546,4,1,,Louisiana Tech,0.0,,,,4,,75,23.0,,,,,,,Punt
 drive,401869546,5,1,,Georgia Southern,0.0,,,,9,,85,48.0,,,,,,,Interception
 drive,401869546,6,1,,Louisiana Tech,7.0,,,,3,,45,45.0,,,,,,,TD
 drive,401869546,7,2,,Georgia Southern,0.0,,,,6,,75,14.0,,,,,,,Punt
 drive,401869546,8,2,,Louisiana Tech,0.0,,,,3,,81,7.0,,,,,,,Punt
-drive,401869546,9,2,,Georgia Southern,0.0,,,,12,,64,64.0,,,,,,,End of half
+drive,401869546,9,2,,Georgia Southern,7.0,,,,12,,64,64.0,,,,,,,TD
 drive,401869546,10,2,,Louisiana Tech,0.0,,,,3,,82,-2.0,,,,,,,Punt
 drive,401869546,11,2,,Georgia Southern,3.0,,,,7,,53,49.0,,,,,,,FG
 drive,401869546,12,2,,Louisiana Tech,3.0,,,,7,,75,68.0,,,,,,,FG
 drive,401869546,13,3,,Louisiana Tech,0.0,,,,6,,75,16.0,,,,,,,Punt
-drive,401869546,14,3,,Georgia Southern,0.0,,,,5,,92,11.0,,,,,,,Punt
+drive,401869546,14,3,,Georgia Southern,8.0,,,,5,,92,92.0,,,,,,,TD
 drive,401869546,15,3,,Louisiana Tech,0.0,,,,9,,50,15.0,,,,,,,Downs
-drive,401869546,16,3,,Georgia Southern,7.0,,,,1,,65,65.0,,,,,,,TD
+drive,401869546,16,3,,Georgia Southern,0.0,,,,1,,65,65.0,,,,,,,TD
 drive,401869546,17,3,,Louisiana Tech,0.0,,,,5,,75,60.0,,,,,,,Interception
 drive,401869546,18,3,,Louisiana Tech,0.0,,,,5,,75,28.0,,,,,,,Downs
 drive,401869546,19,4,,Georgia Southern,3.0,,,,5,,53,48.0,,,,,,,FG
@@ -1268,7 +1268,7 @@ drive,401874049,9,1,,New Mexico,0.0,,,,9,,75,60.0,,,,,,,Interception
 drive,401874049,10,2,,North Dakota State,0.0,,,,3,,90,2.0,,,,,,,Punt
 drive,401874049,11,2,,New Mexico,0.0,,,,3,,56,1.0,,,,,,,Punt
 drive,401874049,12,2,,North Dakota State,0.0,,,,3,,99,0.0,,,,,,,Punt
-drive,401874049,13,2,,New Mexico,7.0,,,,8,,42,42.0,,,,,,,TD
+drive,401874049,13,2,,New Mexico,8.0,,,,8,,42,42.0,,,,,,,TD
 drive,401874049,14,2,,North Dakota State,3.0,,,,6,,68,62.0,,,,,,,FG
 drive,401874049,15,2,,New Mexico,0.0,,,,3,,75,5.0,,,,,,,Punt
 drive,401874049,16,2,,North Dakota State,7.0,,,,5,,76,76.0,,,,,,,TD
@@ -1282,7 +1282,7 @@ drive,401874049,23,3,,North Dakota State,0.0,,,,2,,75,5.0,,,,,,,Interception
 drive,401874049,24,3,,New Mexico,7.0,,,,4,,12,12.0,,,,,,,TD
 drive,401874049,25,3,,North Dakota State,0.0,,,,8,,75,23.0,,,,,,,Punt
 drive,401874049,26,4,,New Mexico,0.0,,,,3,,80,4.0,,,,,,,Punt
-drive,401874049,27,4,,North Dakota State,0.0,,,,7,,73,73.0,,,,,,,Downs
+drive,401874049,27,4,,North Dakota State,7.0,,,,7,,73,73.0,,,,,,,TD
 drive,401874049,28,4,,New Mexico,0.0,,,,4,,75,17.0,,,,,,,Punt
 drive,401874049,29,4,,North Dakota State,0.0,,,,3,,92,-3.0,,,,,,,Punt
 drive,401874049,30,4,,New Mexico,3.0,,,,3,,18,1.0,,,,,,,FG
