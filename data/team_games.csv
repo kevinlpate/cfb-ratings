@@ -11,6 +11,7 @@ Air Force,10,regular,Sat Nov 7,away,Army,83.0,False,final,W,24.0,21.0,0.368,-5.1
 Air Force,11,regular,Sat Nov 14,home,San José State,117.0,False,final,W,24.0,3.0,0.828,14.3
 Air Force,12,regular,Fri Nov 20,home,UTEP,138.0,False,final,W,52.0,3.0,0.942,23.7
 Air Force,13,regular,Fri Nov 27,away,New Mexico,52.0,False,final,L,19.0,42.0,0.37,-5.0
+Air Force,1,postseason,Wed Dec 23,neutral,UTSA,70.0,False,upcoming,,,,0.467,-1.2
 Akron,1,regular,Thu Sep 3,away,Wake Forest,3.0,False,final,L,16.0,38.0,0.058,-26.0
 Akron,2,regular,Sat Sep 12,home,Robert Morris,,True,final,W,45.0,10.0,0.894,18.7
 Akron,3,regular,Sat Sep 19,away,Minnesota,60.0,False,final,L,7.0,41.0,0.107,-19.6
@@ -35,6 +36,7 @@ Alabama,10,regular,Sat Nov 7,away,LSU,6.0,False,final,W,31.0,13.0,0.391,-4.2
 Alabama,11,regular,Sat Nov 14,away,Vanderbilt,46.0,False,final,W,21.0,6.0,0.934,22.9
 Alabama,12,regular,Sat Nov 21,home,Chattanooga,,True,final,W,47.0,0.0,1.0,60.2
 Alabama,13,regular,Sat Nov 28,home,Auburn,20.0,False,final,L,23.0,30.0,0.858,16.1
+Alabama,1,postseason,Fri Dec 18,neutral,Cincinnati,77.0,False,upcoming,,,,0.953,25.4
 App State,1,regular,Sat Sep 5,home,Maine,,True,final,W,55.0,3.0,0.895,19.2
 App State,2,regular,Sat Sep 12,away,East Carolina,98.0,False,final,W,27.0,24.0,0.296,-8.6
 App State,3,regular,Sat Sep 19,home,Charlotte,131.0,False,final,W,26.0,21.0,0.875,18.2
@@ -47,6 +49,7 @@ App State,10,regular,Sat Nov 7,home,Georgia State,102.0,False,final,L,23.0,39.0,
 App State,11,regular,Sat Nov 14,away,Marshall,120.0,False,final,W,20.0,16.0,0.579,3.0
 App State,12,regular,Sat Nov 21,home,UL Monroe,130.0,False,final,W,17.0,16.0,0.793,12.4
 App State,13,regular,Fri Nov 27,away,South Alabama,105.0,False,final,L,13.0,20.0,0.412,-3.4
+App State,1,postseason,Mon Dec 21,neutral,Middle Tennessee,111.0,False,upcoming,,,,0.537,1.4
 Arizona,1,regular,Sat Sep 5,home,Northern Arizona,,True,final,W,35.0,7.0,0.997,42.4
 Arizona,2,regular,Sat Sep 12,away,BYU,19.0,False,final,L,17.0,28.0,0.231,-11.8
 Arizona,3,regular,Sat Sep 19,home,Northern Illinois,137.0,False,final,W,42.0,17.0,0.985,34.3
@@ -59,6 +62,7 @@ Arizona,10,regular,Fri Nov 6,home,TCU,44.0,False,final,W,29.0,28.0,0.683,7.2
 Arizona,11,regular,Sat Nov 14,home,Utah,14.0,False,final,L,39.0,40.0,0.435,-2.5
 Arizona,12,regular,Sat Nov 21,away,Kansas State,81.0,False,final,W,35.0,28.0,0.774,11.3
 Arizona,13,regular,Sat Nov 28,home,Arizona State,50.0,False,final,W,42.0,21.0,0.725,9.0
+Arizona,1,postseason,Mon Dec 28,neutral,Duke,27.0,False,upcoming,,,,0.537,1.4
 Arizona State,1,regular,Sat Sep 5,home,Morgan State,,True,final,W,70.0,7.0,0.997,41.5
 Arizona State,2,regular,Sat Sep 12,away,Texas A&M,31.0,False,final,L,20.0,48.0,0.091,-21.5
 Arizona State,3,regular,Sat Sep 19,neutral,Kansas,40.0,False,final,W,24.0,17.0,0.679,7.4
@@ -71,6 +75,7 @@ Arizona State,10,regular,Sat Nov 7,home,Colorado,63.0,False,final,W,20.0,10.0,0.
 Arizona State,11,regular,Sat Nov 14,away,UCF,58.0,False,final,W,26.0,13.0,0.45,-1.9
 Arizona State,12,regular,Sat Nov 21,home,Oklahoma State,35.0,False,final,L,27.0,30.0,0.469,-1.2
 Arizona State,13,regular,Sat Nov 28,away,Arizona,24.0,False,final,L,21.0,42.0,0.275,-9.0
+Arizona State,1,postseason,Tue Dec 22,neutral,Washington,26.0,False,upcoming,,,,0.3,-7.9
 Arkansas,1,regular,Sat Sep 5,home,North Alabama,,True,final,W,31.0,14.0,0.995,39.7
 Arkansas,2,regular,Sat Sep 12,away,Utah,14.0,False,final,L,10.0,43.0,0.19,-14.1
 Arkansas,3,regular,Sat Sep 19,home,Georgia,1.0,False,final,L,17.0,45.0,0.041,-27.6
@@ -107,6 +112,7 @@ Army,10,regular,Sat Nov 7,home,Air Force,72.0,False,final,L,21.0,24.0,0.632,5.1
 Army,12,regular,Sat Nov 21,home,East Carolina,98.0,False,final,L,6.0,10.0,0.66,6.3
 Army,13,regular,Sat Nov 28,away,Rice,118.0,False,final,W,35.0,17.0,0.678,7.0
 Army,15,regular,Sat Dec 12,neutral,Navy,80.0,False,upcoming,,,,0.472,-1.0
+Army,1,postseason,Mon Dec 28,neutral,Virginia Tech,66.0,False,upcoming,,,,0.394,-4.1
 Auburn,1,regular,Sat Sep 5,neutral,Baylor,36.0,False,final,W,17.0,16.0,0.751,11.2
 Auburn,2,regular,Sat Sep 12,home,Southern Miss,123.0,False,final,W,43.0,8.0,0.941,25.2
 Auburn,3,regular,Sat Sep 19,home,Florida,21.0,False,final,L,39.0,44.0,0.422,-3.1
@@ -119,6 +125,7 @@ Auburn,10,regular,Sat Nov 7,home,Arkansas,47.0,False,final,W,26.0,23.0,0.799,12.
 Auburn,11,regular,Sat Nov 14,away,Mississippi State,62.0,False,final,W,41.0,9.0,0.503,0.1
 Auburn,12,regular,Sat Nov 21,home,Samford,,True,final,W,59.0,17.0,0.999,44.4
 Auburn,13,regular,Sat Nov 28,away,Alabama,9.0,False,final,W,30.0,23.0,0.142,-16.1
+Auburn,1,postseason,Wed Dec 30,neutral,Louisville,17.0,False,upcoming,,,,0.445,-2.1
 BYU,1,regular,Sat Sep 5,home,Utah Tech,,True,final,W,63.0,7.0,1.0,50.4
 BYU,2,regular,Sat Sep 12,home,Arizona,24.0,False,final,W,28.0,17.0,0.769,11.8
 BYU,3,regular,Sat Sep 19,away,Colorado State,128.0,False,final,W,41.0,23.0,0.898,20.1
@@ -131,6 +138,7 @@ BYU,10,regular,Sat Nov 7,away,Utah,14.0,False,final,L,20.0,28.0,0.335,-6.5
 BYU,11,regular,Sat Nov 14,home,Baylor,36.0,False,final,W,28.0,7.0,0.605,4.0
 BYU,12,regular,Sat Nov 21,away,Kansas,40.0,False,final,W,31.0,29.0,0.623,4.7
 BYU,13,regular,Sat Nov 28,home,Cincinnati,77.0,False,final,W,42.0,10.0,0.882,17.9
+BYU,1,postseason,Fri Dec 18,home,Indiana,10.0,False,upcoming,,,,0.443,-2.1
 Ball State,1,regular,Sat Sep 5,away,Ohio State,5.0,False,final,L,3.0,56.0,0.001,-53.5
 Ball State,2,regular,Sat Sep 12,home,Stony Brook,,True,final,W,41.0,17.0,0.79,12.1
 Ball State,3,regular,Sat Sep 19,away,Liberty,53.0,False,final,L,15.0,51.0,0.285,-9.0
@@ -155,6 +163,7 @@ Baylor,10,regular,Sat Nov 7,home,Iowa State,59.0,False,final,W,42.0,31.0,0.841,1
 Baylor,11,regular,Sat Nov 14,away,BYU,19.0,False,final,L,7.0,28.0,0.395,-4.0
 Baylor,12,regular,Sat Nov 21,home,Texas Tech,18.0,False,final,L,10.0,20.0,0.461,-1.5
 Baylor,13,regular,Sat Nov 28,away,Houston,37.0,False,final,L,27.0,30.0,0.462,-1.4
+Baylor,1,postseason,Thu Dec 31,neutral,Missouri,22.0,False,upcoming,,,,0.363,-5.3
 Boise State,1,regular,Sat Sep 5,away,Oregon,11.0,False,final,L,27.0,34.0,0.029,-31.3
 Boise State,2,regular,Sat Sep 12,home,Memphis,69.0,False,final,W,38.0,20.0,0.743,10.4
 Boise State,3,regular,Sat Sep 19,home,South Dakota,,True,final,W,38.0,24.0,0.997,41.1
@@ -168,6 +177,7 @@ Boise State,11,regular,Sat Nov 14,home,Oregon State,56.0,False,final,W,46.0,41.0
 Boise State,12,regular,Sat Nov 21,home,San Diego State,94.0,False,final,L,20.0,22.0,0.906,19.9
 Boise State,13,regular,Sat Nov 28,away,Colorado State,128.0,False,final,W,49.0,28.0,0.919,20.9
 Boise State,14,regular,Fri Dec 4,home,San Diego State,94.0,False,final,W,28.0,17.0,0.849,15.4
+Boise State,1,postseason,Sat Dec 19,away,Texas,4.0,False,upcoming,,,,0.063,-22.9
 Boston College,1,regular,Sat Sep 5,away,Cincinnati,77.0,False,final,L,15.0,34.0,0.392,-4.5
 Boston College,2,regular,Fri Sep 11,home,Rutgers,88.0,False,final,W,28.0,21.0,0.597,4.0
 Boston College,3,regular,Sat Sep 19,home,Maine,,True,final,W,22.0,16.0,0.982,31.1
@@ -205,6 +215,7 @@ Buffalo,11,regular,Wed Nov 11,away,Ball State,132.0,False,final,W,28.0,7.0,0.534
 Buffalo,12,regular,Wed Nov 18,home,Central Michigan,109.0,False,final,W,40.0,21.0,0.535,1.3
 Buffalo,13,regular,Fri Nov 27,away,Akron,135.0,False,final,W,17.0,9.0,0.736,9.5
 Buffalo,14,regular,Sat Dec 5,neutral,Toledo,84.0,False,final,L,16.0,17.0,0.31,-7.4
+Buffalo,1,postseason,Tue Dec 15,neutral,North Texas,61.0,False,upcoming,,,,0.216,-11.7
 California,1,regular,Sat Sep 5,home,UCLA,29.0,False,final,L,24.0,45.0,0.393,-4.5
 California,2,regular,Sat Sep 12,away,Syracuse,67.0,False,final,W,21.0,18.0,0.24,-11.4
 California,3,regular,Sat Sep 19,home,Wagner,,True,final,W,49.0,7.0,0.978,29.9
@@ -229,6 +240,7 @@ Central Michigan,10,regular,Wed Nov 4,neutral,Eastern Michigan,127.0,False,final
 Central Michigan,11,regular,Wed Nov 11,home,Sacramento State,134.0,False,final,W,28.0,7.0,0.787,12.1
 Central Michigan,12,regular,Wed Nov 18,away,Buffalo,104.0,False,final,L,21.0,40.0,0.465,-1.3
 Central Michigan,13,regular,Sat Nov 28,away,Ball State,132.0,False,final,W,17.0,10.0,0.618,4.5
+Central Michigan,1,postseason,Sat Dec 26,neutral,Marshall,120.0,False,upcoming,,,,0.585,3.2
 Charlotte,1,regular,Sat Sep 5,home,The Citadel,,True,final,L,41.0,43.0,0.847,15.7
 Charlotte,2,regular,Sat Sep 12,away,Ole Miss,13.0,False,final,L,9.0,41.0,0.004,-42.3
 Charlotte,3,regular,Sat Sep 19,away,App State,107.0,False,final,L,21.0,26.0,0.125,-18.2
@@ -253,6 +265,7 @@ Cincinnati,10,regular,Sat Nov 7,away,Houston,37.0,False,final,L,24.0,31.0,0.182,
 Cincinnati,11,regular,Sat Nov 14,away,Iowa State,59.0,False,final,L,13.0,41.0,0.428,-2.8
 Cincinnati,12,regular,Sat Nov 21,home,Colorado,63.0,False,final,W,35.0,28.0,0.564,2.4
 Cincinnati,13,regular,Sat Nov 28,away,BYU,19.0,False,final,L,10.0,42.0,0.118,-17.9
+Cincinnati,1,postseason,Fri Dec 18,neutral,Alabama,9.0,False,upcoming,,,,0.047,-25.4
 Clemson,1,regular,Sat Sep 5,away,LSU,6.0,False,final,L,10.0,51.0,0.341,-6.8
 Clemson,2,regular,Sat Sep 12,home,Georgia Southern,38.0,False,final,W,22.0,7.0,0.857,17.2
 Clemson,3,regular,Sat Sep 19,home,North Carolina,33.0,False,final,W,28.0,20.0,0.711,8.8
@@ -265,6 +278,7 @@ Clemson,10,regular,Sat Nov 7,away,Syracuse,67.0,False,final,W,18.0,13.0,0.527,1.
 Clemson,11,regular,Sat Nov 14,home,Georgia Tech,78.0,False,final,L,6.0,20.0,0.83,14.4
 Clemson,12,regular,Fri Nov 20,away,Duke,27.0,False,final,W,20.0,10.0,0.166,-14.6
 Clemson,13,regular,Sat Nov 28,home,South Carolina,30.0,False,final,W,21.0,17.0,0.43,-2.7
+Clemson,1,postseason,Tue Dec 29,neutral,Oklahoma State,35.0,False,upcoming,,,,0.43,-2.7
 Coastal Carolina,1,regular,Sat Sep 5,away,West Virginia,71.0,False,final,L,24.0,31.0,0.245,-11.5
 Coastal Carolina,2,regular,Sat Sep 12,home,Fordham,,True,final,W,45.0,7.0,0.939,23.2
 Coastal Carolina,3,regular,Sat Sep 19,away,Delaware,99.0,False,final,L,14.0,22.0,0.279,-9.3
@@ -313,6 +327,7 @@ Delaware,10,regular,Sat Nov 7,away,Kennesaw State,101.0,False,final,L,40.0,42.0,
 Delaware,11,regular,Sat Nov 14,home,Florida International,112.0,False,final,W,24.0,16.0,0.698,7.8
 Delaware,12,regular,Sat Nov 21,away,New Mexico State,126.0,False,final,W,42.0,30.0,0.645,5.6
 Delaware,13,regular,Sat Nov 28,home,Jacksonville State,82.0,False,final,L,14.0,28.0,0.568,2.6
+Delaware,1,postseason,Tue Dec 22,neutral,Miami (OH),97.0,False,upcoming,,,,0.481,-0.7
 Duke,1,regular,Sat Sep 5,home,Tulane,106.0,False,final,W,17.0,3.0,0.825,15.5
 Duke,2,regular,Sat Sep 12,away,Illinois,43.0,False,final,W,31.0,27.0,0.444,-2.3
 Duke,3,regular,Sat Sep 19,home,Stanford,73.0,False,final,W,35.0,7.0,0.805,13.7
@@ -325,6 +340,7 @@ Duke,10,regular,Sat Nov 7,away,NC State,68.0,False,final,W,41.0,3.0,0.665,6.5
 Duke,11,regular,Sat Nov 14,away,Miami,7.0,False,final,L,25.0,36.0,0.183,-13.7
 Duke,12,regular,Fri Nov 20,home,Clemson,41.0,False,final,L,10.0,20.0,0.834,14.6
 Duke,13,regular,Sat Nov 28,away,Wake Forest,3.0,False,final,L,7.0,31.0,0.156,-15.2
+Duke,1,postseason,Mon Dec 28,neutral,Arizona,24.0,False,upcoming,,,,0.463,-1.4
 East Carolina,1,regular,Sat Sep 5,away,Alabama,9.0,False,final,L,10.0,48.0,0.058,-26.0
 East Carolina,2,regular,Sat Sep 12,home,App State,107.0,False,final,L,24.0,27.0,0.704,8.6
 East Carolina,3,regular,Sat Sep 19,away,Old Dominion,116.0,False,final,W,20.0,17.0,0.472,-1.1
@@ -337,6 +353,7 @@ East Carolina,10,regular,Fri Nov 6,home,South Florida,93.0,False,final,W,20.0,17
 East Carolina,11,regular,Sat Nov 14,away,Charlotte,131.0,False,final,W,17.0,16.0,0.849,15.6
 East Carolina,12,regular,Sat Nov 21,away,Army,83.0,False,final,W,10.0,6.0,0.34,-6.3
 East Carolina,13,regular,Sat Nov 28,home,Florida Atlantic,74.0,False,final,L,16.0,42.0,0.574,2.8
+East Carolina,1,postseason,Tue Dec 29,neutral,South Carolina,30.0,False,upcoming,,,,0.115,-18.1
 Eastern Michigan,1,regular,Sat Aug 29,home,Sacramento State,134.0,False,final,W,28.0,17.0,0.267,-10.3
 Eastern Michigan,1,regular,Fri Sep 4,home,San José State,117.0,False,final,L,21.0,27.0,0.709,8.8
 Eastern Michigan,2,regular,Sat Sep 12,away,Michigan State,76.0,False,final,L,7.0,35.0,0.309,-8.0
@@ -361,6 +378,7 @@ Florida,10,regular,Sat Nov 7,home,Oklahoma,15.0,False,final,L,7.0,23.0,0.654,6.0
 Florida,11,regular,Sat Nov 14,away,Kentucky,32.0,False,final,W,21.0,14.0,0.499,-0.0
 Florida,12,regular,Sat Nov 21,home,Vanderbilt,46.0,False,final,W,34.0,27.0,0.801,12.8
 Florida,13,regular,Fri Nov 27,away,Florida State,54.0,False,final,W,26.0,10.0,0.661,6.3
+Florida,1,postseason,Thu Dec 31,neutral,Nebraska,25.0,False,upcoming,,,,0.565,2.5
 Florida Atlantic,1,regular,Sat Sep 5,away,Florida,21.0,False,final,L,21.0,66.0,0.029,-31.5
 Florida Atlantic,2,regular,Sat Sep 12,home,Navy,80.0,False,final,W,38.0,30.0,0.251,-10.8
 Florida Atlantic,3,regular,Sat Sep 19,home,Florida International,112.0,False,final,W,16.0,10.0,0.555,2.2
@@ -373,6 +391,7 @@ Florida Atlantic,10,regular,Thu Nov 5,home,UTSA,70.0,False,final,W,60.0,29.0,0.3
 Florida Atlantic,11,regular,Sat Nov 14,away,Tulsa,55.0,False,final,L,21.0,38.0,0.263,-9.6
 Florida Atlantic,12,regular,Sat Nov 21,home,South Florida,93.0,False,final,W,35.0,14.0,0.497,-0.1
 Florida Atlantic,13,regular,Sat Nov 28,away,East Carolina,98.0,False,final,W,42.0,16.0,0.426,-2.8
+Florida Atlantic,1,postseason,Fri Dec 18,home,UConn,79.0,False,upcoming,,,,0.582,3.1
 Florida International,1,regular,Sat Sep 5,away,South Florida,93.0,False,final,L,9.0,19.0,0.21,-13.4
 Florida International,2,regular,Sat Sep 12,home,Buffalo,104.0,False,final,W,33.0,20.0,0.761,11.4
 Florida International,3,regular,Sat Sep 19,away,Florida Atlantic,74.0,False,final,L,10.0,16.0,0.445,-2.2
@@ -409,6 +428,7 @@ Fresno State,10,regular,Sat Nov 7,away,Utah State,91.0,False,final,L,10.0,17.0,0
 Fresno State,11,regular,Sat Nov 14,away,Texas State,48.0,False,final,L,35.0,37.0,0.284,-8.6
 Fresno State,12,regular,Sat Nov 21,home,Colorado State,128.0,False,final,W,49.0,42.0,0.926,21.8
 Fresno State,13,regular,Sat Nov 28,home,Oregon State,56.0,False,final,L,10.0,38.0,0.492,-0.3
+Fresno State,1,postseason,Wed Dec 16,neutral,South Alabama,105.0,False,upcoming,,,,0.622,4.7
 Georgia,1,regular,Sat Sep 5,home,Tennessee State,,True,final,W,63.0,3.0,1.0,65.9
 Georgia,2,regular,Sat Sep 12,home,Western Kentucky,110.0,False,final,W,70.0,20.0,0.998,46.5
 Georgia,3,regular,Sat Sep 19,away,Arkansas,47.0,False,final,W,45.0,17.0,0.959,27.6
@@ -435,6 +455,7 @@ Georgia Southern,11,regular,Sat Nov 14,away,Georgia State,102.0,False,final,W,34
 Georgia Southern,12,regular,Sat Nov 21,away,Troy,125.0,False,final,W,45.0,7.0,0.777,11.5
 Georgia Southern,13,regular,Sat Nov 28,home,Louisiana Tech,65.0,False,final,W,41.0,3.0,0.511,0.4
 Georgia Southern,14,regular,Fri Dec 4,home,Louisiana Tech,65.0,False,final,W,41.0,17.0,0.686,7.2
+Georgia Southern,1,postseason,Tue Dec 22,neutral,Toledo,84.0,False,upcoming,,,,0.781,11.6
 Georgia State,1,regular,Fri Sep 4,home,North Carolina A&T,,True,final,W,59.0,10.0,0.739,10.0
 Georgia State,2,regular,Sat Sep 12,away,Kennesaw State,101.0,False,final,W,31.0,17.0,0.227,-12.0
 Georgia State,3,regular,Sat Sep 19,away,UCF,58.0,False,final,L,30.0,44.0,0.182,-14.4
@@ -483,6 +504,7 @@ Houston,10,regular,Sat Nov 7,home,Cincinnati,77.0,False,final,W,31.0,24.0,0.818,
 Houston,11,regular,Fri Nov 13,away,Colorado,63.0,False,final,L,32.0,42.0,0.786,12.0
 Houston,12,regular,Sat Nov 21,away,West Virginia,71.0,False,final,W,34.0,31.0,0.706,8.2
 Houston,13,regular,Sat Nov 28,home,Baylor,36.0,False,final,W,30.0,27.0,0.538,1.4
+Houston,1,postseason,Tue Dec 29,neutral,Oregon,11.0,False,upcoming,,,,0.228,-11.3
 Illinois,1,regular,Thu Sep 3,home,UAB,100.0,False,final,W,42.0,23.0,0.96,28.9
 Illinois,2,regular,Sat Sep 12,home,Duke,27.0,False,final,L,27.0,31.0,0.556,2.3
 Illinois,3,regular,Sat Sep 19,home,Southern Illinois,,True,final,W,48.0,10.0,0.996,39.1
@@ -495,6 +517,7 @@ Illinois,10,regular,Fri Nov 6,home,Nebraska,25.0,False,final,W,24.0,13.0,0.385,-
 Illinois,11,regular,Fri Nov 13,away,UCLA,29.0,False,final,L,14.0,22.0,0.213,-12.1
 Illinois,12,regular,Sat Nov 21,home,Iowa,12.0,False,final,L,17.0,34.0,0.353,-5.7
 Illinois,13,regular,Sat Nov 28,away,Northwestern,28.0,False,final,L,17.0,31.0,0.338,-6.3
+Illinois,1,postseason,Sat Dec 26,neutral,North Carolina,33.0,False,upcoming,,,,0.385,-4.4
 Indiana,1,regular,Sat Sep 5,home,North Texas,61.0,False,final,W,52.0,16.0,0.991,39.0
 Indiana,2,regular,Sat Sep 12,home,Howard,,True,final,W,55.0,0.0,1.0,64.4
 Indiana,3,regular,Sat Sep 19,home,Western Kentucky,110.0,False,final,W,38.0,0.0,0.999,47.1
@@ -508,6 +531,7 @@ Indiana,11,regular,Sat Nov 14,home,USC,16.0,False,final,W,27.0,13.0,0.77,11.3
 Indiana,12,regular,Sat Nov 21,away,Washington,26.0,False,final,L,24.0,27.0,0.776,11.5
 Indiana,13,regular,Sat Nov 28,home,Purdue,85.0,False,final,W,41.0,14.0,0.966,27.5
 Indiana,14,regular,Sat Dec 5,neutral,UCLA,29.0,False,final,W,31.0,21.0,0.76,10.6
+Indiana,1,postseason,Fri Dec 18,away,BYU,19.0,False,upcoming,,,,0.557,2.1
 Iowa,1,regular,Sat Sep 5,home,Northern Illinois,137.0,False,final,W,40.0,0.0,0.989,37.7
 Iowa,2,regular,Sat Sep 12,home,Iowa State,59.0,False,final,W,16.0,13.0,0.858,17.3
 Iowa,3,regular,Sat Sep 19,home,Northern Iowa,,True,final,W,55.0,0.0,0.999,45.2
@@ -520,6 +544,7 @@ Iowa,10,regular,Sat Nov 7,away,Northwestern,28.0,False,final,W,24.0,10.0,0.496,-
 Iowa,11,regular,Sat Nov 14,home,Purdue,85.0,False,final,W,28.0,7.0,0.909,20.2
 Iowa,12,regular,Sat Nov 21,away,Illinois,43.0,False,final,W,34.0,17.0,0.647,5.7
 Iowa,13,regular,Fri Nov 27,home,Nebraska,25.0,False,final,W,31.0,7.0,0.667,6.5
+Iowa,1,postseason,Sat Dec 19,away,Tennessee,8.0,False,upcoming,,,,0.333,-6.5
 Iowa State,1,regular,Sat Sep 5,home,Southeast Missouri State,,True,final,W,38.0,10.0,0.989,35.5
 Iowa State,2,regular,Sat Sep 12,away,Iowa,12.0,False,final,L,13.0,16.0,0.142,-17.3
 Iowa State,3,regular,Sat Sep 19,home,Bowling Green,129.0,False,final,W,55.0,7.0,0.955,26.8
@@ -532,6 +557,7 @@ Iowa State,10,regular,Sat Nov 7,away,Baylor,36.0,False,final,L,31.0,42.0,0.159,-
 Iowa State,11,regular,Sat Nov 14,home,Cincinnati,77.0,False,final,W,41.0,13.0,0.572,2.8
 Iowa State,12,regular,Fri Nov 20,away,UCF,58.0,False,final,L,17.0,48.0,0.509,0.4
 Iowa State,13,regular,Sat Nov 28,home,Kansas State,81.0,False,final,W,38.0,20.0,0.597,3.7
+Iowa State,1,postseason,Sat Jan 2,neutral,LSU,6.0,False,upcoming,,,,0.07,-22.3
 Jacksonville State,1,regular,Sat Aug 29,away,North Dakota State,75.0,False,final,L,7.0,33.0,0.264,-10.5
 Jacksonville State,1,regular,Sat Sep 5,home,Eastern Kentucky,,True,final,W,49.0,7.0,0.921,21.1
 Jacksonville State,2,regular,Sat Sep 12,away,Ohio,103.0,False,final,L,27.0,29.0,0.517,0.7
@@ -545,6 +571,7 @@ Jacksonville State,11,regular,Sat Nov 14,away,Western Kentucky,110.0,False,final
 Jacksonville State,12,regular,Sat Nov 21,home,Missouri State,122.0,False,final,W,25.0,20.0,0.776,11.4
 Jacksonville State,13,regular,Sat Nov 28,away,Delaware,99.0,False,final,W,28.0,14.0,0.432,-2.6
 Jacksonville State,14,regular,Fri Dec 4,away,Liberty,53.0,False,final,W,20.0,17.0,0.188,-13.3
+Jacksonville State,1,postseason,Wed Dec 23,neutral,Louisiana,87.0,False,upcoming,,,,0.548,1.8
 James Madison,1,regular,Sat Sep 5,home,Liberty,53.0,False,final,W,20.0,13.0,0.711,9.2
 James Madison,2,regular,Sat Sep 12,home,Wagner,,True,final,W,87.0,3.0,0.979,30.5
 James Madison,3,regular,Sat Sep 19,away,San Diego State,94.0,False,final,W,26.0,13.0,0.571,2.8
@@ -557,6 +584,7 @@ James Madison,9,regular,Thu Oct 29,home,Troy,125.0,False,final,L,21.0,24.0,0.906
 James Madison,10,regular,Thu Nov 5,away,Southern Miss,123.0,False,final,W,54.0,23.0,0.832,14.6
 James Madison,11,regular,Sat Nov 14,away,UConn,79.0,False,final,L,22.0,46.0,0.658,6.2
 James Madison,13,regular,Sat Nov 28,home,Coastal Carolina,121.0,False,final,W,66.0,10.0,0.857,16.1
+James Madison,1,postseason,Sat Dec 26,neutral,Pittsburgh,64.0,False,upcoming,,,,0.581,3.1
 Kansas,1,regular,Fri Sep 4,home,Long Island University,,True,final,W,51.0,6.0,0.99,36.2
 Kansas,2,regular,Fri Sep 11,home,Missouri,22.0,False,final,L,21.0,38.0,0.454,-1.9
 Kansas,3,regular,Sat Sep 19,neutral,Arizona State,50.0,False,final,L,17.0,24.0,0.321,-7.4
@@ -593,6 +621,7 @@ Kennesaw State,10,regular,Sat Nov 7,home,Delaware,99.0,False,final,W,42.0,40.0,0
 Kennesaw State,11,regular,Sat Nov 14,away,Sam Houston,133.0,False,final,W,26.0,7.0,0.692,7.6
 Kennesaw State,12,regular,Sat Nov 21,home,Florida International,112.0,False,final,W,35.0,24.0,0.666,6.4
 Kennesaw State,13,regular,Sat Nov 28,away,Western Kentucky,110.0,False,final,W,35.0,31.0,0.533,1.2
+Kennesaw State,1,postseason,Tue Dec 15,neutral,Tulsa,55.0,False,upcoming,,,,0.221,-11.6
 Kent State,1,regular,Sat Sep 5,away,South Carolina,30.0,False,final,L,0.0,57.0,0.018,-34.9
 Kent State,2,regular,Sat Sep 12,home,Wofford,,True,final,W,36.0,15.0,0.778,11.5
 Kent State,3,regular,Sat Sep 19,away,Ohio State,5.0,False,final,L,3.0,59.0,0.0,-54.0
@@ -617,6 +646,7 @@ Kentucky,10,regular,Sat Nov 7,away,Tennessee,8.0,False,final,L,6.0,34.0,0.249,-1
 Kentucky,11,regular,Sat Nov 14,home,Florida,21.0,False,final,L,14.0,21.0,0.501,0.0
 Kentucky,12,regular,Sat Nov 21,away,Missouri,22.0,False,final,L,14.0,28.0,0.338,-6.3
 Kentucky,13,regular,Sat Nov 28,home,Louisville,17.0,False,final,W,24.0,21.0,0.326,-6.8
+Kentucky,1,postseason,Wed Dec 30,neutral,Penn State,34.0,False,upcoming,,,,0.507,0.3
 LSU,1,regular,Sat Sep 5,home,Clemson,41.0,False,final,W,51.0,10.0,0.659,6.8
 LSU,2,regular,Sat Sep 12,home,Louisiana Tech,65.0,False,final,W,45.0,14.0,0.978,32.5
 LSU,3,regular,Sat Sep 19,away,Ole Miss,13.0,False,final,L,24.0,32.0,0.672,7.1
@@ -629,6 +659,7 @@ LSU,10,regular,Sat Nov 7,home,Alabama,9.0,False,final,L,13.0,31.0,0.609,4.2
 LSU,11,regular,Sat Nov 14,home,Texas,4.0,False,final,L,21.0,22.0,0.549,1.9
 LSU,12,regular,Sat Nov 21,away,Tennessee,8.0,False,final,L,13.0,27.0,0.456,-1.7
 LSU,13,regular,Sat Nov 28,away,Arkansas,47.0,False,final,W,25.0,10.0,0.854,15.9
+LSU,1,postseason,Sat Jan 2,neutral,Iowa State,59.0,False,upcoming,,,,0.93,22.3
 Liberty,1,regular,Sat Sep 5,away,James Madison,49.0,False,final,L,13.0,20.0,0.289,-9.2
 Liberty,2,regular,Sat Sep 12,home,Gardner-Webb,,True,final,W,24.0,23.0,0.954,25.3
 Liberty,3,regular,Sat Sep 19,home,Ball State,132.0,False,final,W,51.0,15.0,0.715,9.0
@@ -642,6 +673,7 @@ Liberty,11,regular,Sat Nov 14,home,Middle Tennessee,111.0,False,final,W,28.0,23.
 Liberty,12,regular,Sat Nov 21,home,Western Kentucky,110.0,False,final,W,45.0,14.0,0.861,16.4
 Liberty,13,regular,Sat Nov 28,away,Missouri State,122.0,False,final,W,52.0,29.0,0.863,16.4
 Liberty,14,regular,Fri Dec 4,home,Jacksonville State,82.0,False,final,L,17.0,20.0,0.812,13.3
+Liberty,1,postseason,Wed Dec 23,neutral,New Mexico,52.0,False,upcoming,,,,0.498,-0.1
 Louisiana,1,regular,Sat Sep 5,home,Lamar,,True,final,W,38.0,7.0,0.94,23.6
 Louisiana,2,regular,Sat Sep 12,away,USC,16.0,False,final,L,30.0,49.0,0.027,-30.7
 Louisiana,3,regular,Sat Sep 19,home,UAB,100.0,False,final,W,21.0,14.0,0.742,10.3
@@ -654,6 +686,7 @@ Louisiana,10,regular,Sat Nov 7,home,South Alabama,105.0,False,final,W,28.0,26.0,
 Louisiana,11,regular,Thu Nov 12,away,UL Monroe,130.0,False,final,W,42.0,21.0,0.771,11.2
 Louisiana,12,regular,Sat Nov 21,home,Coastal Carolina,121.0,False,final,W,38.0,24.0,0.753,10.4
 Louisiana,13,regular,Sat Nov 28,away,Georgia State,102.0,False,final,W,40.0,38.0,0.565,2.4
+Louisiana,1,postseason,Wed Dec 23,neutral,Jacksonville State,82.0,False,upcoming,,,,0.452,-1.8
 Louisiana Tech,1,regular,Sat Sep 5,home,Northwestern State,,True,final,W,80.0,6.0,0.939,23.6
 Louisiana Tech,2,regular,Sat Sep 12,away,LSU,6.0,False,final,L,14.0,45.0,0.022,-32.5
 Louisiana Tech,3,regular,Sat Sep 19,away,Baylor,36.0,False,final,L,19.0,36.0,0.206,-13.0
@@ -667,6 +700,7 @@ Louisiana Tech,11,regular,Sat Nov 14,home,Southern Miss,123.0,False,final,W,63.0
 Louisiana Tech,12,regular,Sat Nov 21,home,Arkansas State,119.0,False,final,W,48.0,3.0,0.89,18.5
 Louisiana Tech,13,regular,Sat Nov 28,away,Georgia Southern,38.0,False,final,L,3.0,41.0,0.489,-0.4
 Louisiana Tech,14,regular,Fri Dec 4,away,Georgia Southern,38.0,False,final,L,17.0,41.0,0.314,-7.2
+Louisiana Tech,1,postseason,Sat Jan 2,neutral,Memphis,69.0,False,upcoming,,,,0.511,0.4
 Louisville,1,regular,Sun Sep 6,neutral,Ole Miss,13.0,False,final,L,38.0,41.0,0.368,-5.6
 Louisville,2,regular,Fri Sep 11,home,Villanova,,True,final,W,59.0,13.0,0.999,46.5
 Louisville,3,regular,Sat Sep 19,home,SMU,42.0,False,final,W,41.0,31.0,0.499,-0.0
@@ -679,6 +713,7 @@ Louisville,10,regular,Sat Nov 7,away,Georgia Tech,78.0,False,final,W,44.0,17.0,0
 Louisville,11,regular,Sat Nov 14,away,North Carolina,33.0,False,final,W,16.0,14.0,0.628,4.9
 Louisville,12,regular,Sat Nov 21,home,Pittsburgh,64.0,False,final,W,42.0,10.0,0.807,13.1
 Louisville,13,regular,Sat Nov 28,away,Kentucky,32.0,False,final,L,21.0,24.0,0.674,6.8
+Louisville,1,postseason,Wed Dec 30,neutral,Auburn,20.0,False,upcoming,,,,0.555,2.1
 Marshall,1,regular,Sat Sep 5,away,Penn State,34.0,False,final,L,0.0,45.0,0.035,-30.0
 Marshall,2,regular,Sat Sep 12,home,Middle Tennessee,111.0,False,final,W,28.0,26.0,0.666,6.9
 Marshall,3,regular,Sat Sep 19,away,Missouri State,122.0,False,final,W,30.0,24.0,0.269,-9.8
@@ -691,6 +726,7 @@ Marshall,10,regular,Sat Nov 7,away,Georgia Southern,38.0,False,final,L,13.0,49.0
 Marshall,11,regular,Sat Nov 14,home,App State,107.0,False,final,L,16.0,20.0,0.421,-3.0
 Marshall,12,regular,Sat Nov 21,home,Georgia State,102.0,False,final,W,28.0,27.0,0.377,-4.7
 Marshall,13,regular,Sat Nov 28,away,UL Monroe,130.0,False,final,W,27.0,17.0,0.517,0.7
+Marshall,1,postseason,Sat Dec 26,neutral,Central Michigan,109.0,False,upcoming,,,,0.415,-3.2
 Maryland,1,regular,Sat Sep 5,home,Hampton,,True,final,W,62.0,0.0,0.991,35.9
 Maryland,2,regular,Sat Sep 12,away,UConn,79.0,False,final,W,38.0,14.0,0.681,7.6
 Maryland,3,regular,Sat Sep 19,home,Virginia Tech,66.0,False,final,L,26.0,35.0,0.597,3.9
@@ -727,6 +763,7 @@ Memphis,9,regular,Sat Oct 31,home,Army,83.0,False,final,W,49.0,22.0,0.563,2.4
 Memphis,11,regular,Thu Nov 12,away,South Florida,93.0,False,final,W,52.0,41.0,0.569,2.6
 Memphis,12,regular,Sat Nov 21,away,Navy,80.0,False,final,L,34.0,38.0,0.546,1.8
 Memphis,13,regular,Fri Nov 27,home,Temple,113.0,False,final,L,31.0,35.0,0.92,21.2
+Memphis,1,postseason,Sat Jan 2,neutral,Louisiana Tech,65.0,False,upcoming,,,,0.489,-0.4
 Miami,1,regular,Fri Sep 4,away,Stanford,73.0,False,final,W,45.0,6.0,0.926,23.6
 Miami,2,regular,Thu Sep 10,home,Florida A&M,,True,final,W,77.0,7.0,1.0,64.5
 Miami,3,regular,Fri Sep 18,away,Wake Forest,3.0,False,final,W,33.0,20.0,0.891,19.5
@@ -740,6 +777,7 @@ Miami,11,regular,Sat Nov 14,home,Duke,27.0,False,final,W,36.0,25.0,0.817,13.7
 Miami,12,regular,Sat Nov 21,home,Virginia Tech,66.0,False,final,W,28.0,20.0,0.966,27.6
 Miami,13,regular,Sat Nov 28,home,Boston College,86.0,False,final,W,45.0,11.0,0.972,28.6
 Miami,14,regular,Sat Dec 5,neutral,Wake Forest,3.0,False,final,L,31.0,34.0,0.441,-2.2
+Miami,1,postseason,Sat Dec 19,home,Texas Tech,18.0,False,upcoming,,,,0.756,10.3
 Miami (OH),1,regular,Sat Sep 5,away,Pittsburgh,64.0,False,final,L,14.0,59.0,0.129,-18.7
 Miami (OH),2,regular,Sat Sep 12,home,Holy Cross,,True,final,W,45.0,7.0,0.937,23.0
 Miami (OH),3,regular,Sat Sep 19,away,Cincinnati,77.0,False,final,L,31.0,35.0,0.185,-14.2
@@ -752,6 +790,7 @@ Miami (OH),10,regular,Tue Nov 3,home,Buffalo,104.0,False,final,L,31.0,34.0,0.72,
 Miami (OH),11,regular,Tue Nov 10,home,Ohio,103.0,False,final,W,34.0,17.0,0.482,-0.7
 Miami (OH),12,regular,Tue Nov 17,away,Kent State,136.0,False,final,W,20.0,3.0,0.735,9.5
 Miami (OH),13,regular,Tue Nov 24,away,Western Michigan,92.0,False,final,W,28.0,24.0,0.352,-5.7
+Miami (OH),1,postseason,Tue Dec 22,neutral,Delaware,99.0,False,upcoming,,,,0.519,0.7
 Michigan,1,regular,Sat Sep 5,home,Western Michigan,92.0,False,final,W,13.0,12.0,0.924,23.7
 Michigan,2,regular,Sat Sep 12,home,Oklahoma,15.0,False,final,W,17.0,10.0,0.322,-7.5
 Michigan,3,regular,Sat Sep 19,home,UTEP,138.0,False,final,W,52.0,17.0,0.975,30.9
@@ -788,6 +827,7 @@ Middle Tennessee,10,regular,Sat Nov 7,home,Western Kentucky,110.0,False,final,W,
 Middle Tennessee,11,regular,Sat Nov 14,away,Liberty,53.0,False,final,L,23.0,28.0,0.056,-24.1
 Middle Tennessee,12,regular,Sat Nov 21,away,Sam Houston,133.0,False,final,W,31.0,28.0,0.611,4.3
 Middle Tennessee,13,regular,Sat Nov 28,home,New Mexico State,126.0,False,final,W,49.0,35.0,0.648,5.7
+Middle Tennessee,1,postseason,Mon Dec 21,neutral,App State,107.0,False,upcoming,,,,0.463,-1.4
 Minnesota,1,regular,Thu Sep 3,home,Eastern Illinois,,True,final,W,59.0,7.0,0.989,36.4
 Minnesota,2,regular,Sat Sep 12,home,Mississippi State,62.0,False,final,L,13.0,38.0,0.494,-0.2
 Minnesota,3,regular,Sat Sep 19,home,Akron,135.0,False,final,W,41.0,7.0,0.893,19.6
@@ -800,6 +840,7 @@ Minnesota,10,regular,Sat Nov 7,home,UCLA,29.0,False,final,L,20.0,34.0,0.331,-6.6
 Minnesota,11,regular,Sat Nov 14,away,Penn State,34.0,False,final,L,14.0,42.0,0.275,-9.1
 Minnesota,12,regular,Sat Nov 21,home,Northwestern,28.0,False,final,W,20.0,17.0,0.364,-5.2
 Minnesota,13,regular,Fri Nov 27,away,Wisconsin,23.0,False,final,L,5.0,28.0,0.23,-11.1
+Minnesota,1,postseason,Sat Dec 26,neutral,UCF,58.0,False,upcoming,,,,0.489,-0.4
 Mississippi State,1,regular,Sat Sep 5,home,UL Monroe,130.0,False,final,W,62.0,13.0,0.848,17.0
 Mississippi State,2,regular,Sat Sep 12,away,Minnesota,60.0,False,final,W,38.0,13.0,0.506,0.2
 Mississippi State,3,regular,Sat Sep 19,away,South Carolina,30.0,False,final,W,41.0,34.0,0.525,1.0
@@ -824,6 +865,7 @@ Missouri,10,regular,Sat Nov 7,home,Texas,4.0,False,final,L,20.0,34.0,0.333,-6.6
 Missouri,11,regular,Sat Nov 14,away,Georgia,1.0,False,final,L,21.0,48.0,0.096,-19.8
 Missouri,12,regular,Sat Nov 21,home,Kentucky,32.0,False,final,W,28.0,14.0,0.662,6.3
 Missouri,13,regular,Sat Nov 28,home,Oklahoma,15.0,False,final,L,31.0,34.0,0.478,-0.8
+Missouri,1,postseason,Thu Dec 31,neutral,Baylor,36.0,False,upcoming,,,,0.637,5.3
 Missouri State,1,regular,Sat Sep 5,away,Texas A&M,31.0,False,final,L,0.0,50.0,0.017,-35.1
 Missouri State,2,regular,Sat Sep 12,home,Lindenwood,,True,final,W,48.0,14.0,0.965,27.2
 Missouri State,3,regular,Sat Sep 19,home,Marshall,120.0,False,final,L,24.0,30.0,0.731,9.8
@@ -872,6 +914,7 @@ Nebraska,10,regular,Fri Nov 6,away,Illinois,43.0,False,final,L,13.0,24.0,0.615,4
 Nebraska,11,regular,Sat Nov 14,away,Rutgers,88.0,False,final,W,31.0,0.0,0.808,13.2
 Nebraska,12,regular,Sat Nov 21,home,Ohio State,5.0,False,final,W,31.0,28.0,0.326,-6.8
 Nebraska,13,regular,Fri Nov 27,away,Iowa,12.0,False,final,L,7.0,31.0,0.333,-6.5
+Nebraska,1,postseason,Thu Dec 31,neutral,Florida,21.0,False,upcoming,,,,0.435,-2.5
 Nevada,1,regular,Sat Sep 5,home,Western Kentucky,110.0,False,final,W,49.0,14.0,0.352,-6.3
 Nevada,2,regular,Sat Sep 12,home,Montana State,,True,final,L,7.0,20.0,0.957,25.7
 Nevada,3,regular,Sat Sep 19,away,Middle Tennessee,111.0,False,final,L,20.0,27.0,0.43,-2.8
@@ -897,6 +940,7 @@ New Mexico,11,regular,Sat Nov 14,home,UNLV,89.0,False,final,L,17.0,21.0,0.857,16
 New Mexico,12,regular,Fri Nov 20,away,Wyoming,108.0,False,final,W,24.0,17.0,0.793,12.3
 New Mexico,13,regular,Fri Nov 27,home,Air Force,72.0,False,final,W,42.0,19.0,0.63,5.0
 New Mexico,14,regular,Fri Dec 4,home,North Dakota State,75.0,False,final,W,30.0,27.0,0.742,9.7
+New Mexico,1,postseason,Wed Dec 23,neutral,Liberty,53.0,False,upcoming,,,,0.502,0.1
 New Mexico State,1,regular,Sat Aug 29,away,Florida State,54.0,False,final,L,17.0,34.0,0.03,-31.2
 New Mexico State,1,regular,Sat Sep 5,home,Mercyhurst,,True,final,W,51.0,14.0,0.885,17.9
 New Mexico State,2,regular,Sat Sep 12,away,Hawai'i,115.0,False,final,L,19.0,29.0,0.402,-3.9
@@ -921,6 +965,7 @@ North Carolina,10,regular,Sat Nov 7,away,UConn,79.0,False,final,W,38.0,21.0,0.74
 North Carolina,11,regular,Sat Nov 14,home,Louisville,17.0,False,final,L,14.0,16.0,0.372,-4.9
 North Carolina,12,regular,Sat Nov 21,away,Virginia,39.0,False,final,L,24.0,41.0,0.588,3.4
 North Carolina,13,regular,Sat Nov 28,home,NC State,68.0,False,final,W,35.0,6.0,0.691,7.5
+North Carolina,1,postseason,Sat Dec 26,neutral,Illinois,43.0,False,upcoming,,,,0.615,4.4
 North Dakota State,1,regular,Sat Aug 29,home,Jacksonville State,82.0,False,final,W,33.0,7.0,0.736,10.5
 North Dakota State,1,regular,Sat Sep 5,home,Fordham,,True,final,W,38.0,0.0,0.991,35.6
 North Dakota State,2,regular,Sat Sep 12,away,Air Force,72.0,False,final,W,38.0,32.0,0.59,3.6
@@ -934,6 +979,7 @@ North Dakota State,11,regular,Sat Nov 14,away,Hawai'i,115.0,False,final,W,21.0,1
 North Dakota State,12,regular,Sat Nov 21,home,Northern Illinois,137.0,False,final,W,31.0,25.0,0.972,28.9
 North Dakota State,13,regular,Fri Nov 27,away,San José State,117.0,False,final,W,38.0,31.0,0.743,9.8
 North Dakota State,14,regular,Fri Dec 4,away,New Mexico,52.0,False,final,L,27.0,30.0,0.258,-9.7
+North Dakota State,1,postseason,Sat Jan 2,neutral,Ohio,103.0,False,upcoming,,,,0.7,7.9
 North Texas,1,regular,Sat Sep 5,away,Indiana,10.0,False,final,L,16.0,52.0,0.009,-39.0
 North Texas,2,regular,Sat Sep 12,home,UNLV,89.0,False,final,W,44.0,6.0,0.523,0.9
 North Texas,3,regular,Sat Sep 19,away,Texas State,48.0,False,final,L,35.0,49.0,0.629,5.2
@@ -947,6 +993,7 @@ North Texas,11,regular,Sat Nov 14,away,UTSA,70.0,False,final,L,16.0,35.0,0.639,5
 North Texas,12,regular,Sat Nov 21,away,Tulane,106.0,False,final,L,24.0,28.0,0.789,12.1
 North Texas,13,regular,Sat Nov 28,home,UAB,100.0,False,final,W,23.0,8.0,0.793,12.3
 North Texas,14,regular,Sat Dec 5,away,UTSA,70.0,False,final,L,38.0,39.0,0.461,-1.5
+North Texas,1,postseason,Tue Dec 15,neutral,Buffalo,104.0,False,upcoming,,,,0.784,11.7
 Northern Illinois,1,regular,Sat Sep 5,away,Iowa,12.0,False,final,L,0.0,40.0,0.011,-37.7
 Northern Illinois,2,regular,Sat Sep 12,home,Illinois State,,True,final,L,24.0,28.0,0.828,14.2
 Northern Illinois,3,regular,Sat Sep 19,away,Arizona,24.0,False,final,L,17.0,42.0,0.015,-34.3
@@ -971,6 +1018,7 @@ Northwestern,10,regular,Sat Nov 7,home,Iowa,12.0,False,final,L,10.0,24.0,0.504,0
 Northwestern,11,regular,Sat Nov 14,away,Ohio State,5.0,False,final,L,19.0,28.0,0.155,-15.3
 Northwestern,12,regular,Sat Nov 21,away,Minnesota,60.0,False,final,L,17.0,20.0,0.636,5.2
 Northwestern,13,regular,Sat Nov 28,home,Illinois,43.0,False,final,W,31.0,17.0,0.662,6.3
+Northwestern,1,postseason,Sat Dec 26,neutral,Virginia,39.0,False,upcoming,,,,0.585,3.2
 Notre Dame,1,regular,Sun Sep 6,neutral,Wisconsin,23.0,False,final,W,41.0,13.0,0.967,30.5
 Notre Dame,2,regular,Sat Sep 12,home,Rice,118.0,False,final,W,52.0,0.0,0.999,51.0
 Notre Dame,3,regular,Sat Sep 19,home,Michigan State,76.0,False,final,W,27.0,10.0,0.991,37.3
@@ -995,6 +1043,7 @@ Ohio,10,regular,Tue Nov 3,away,Akron,135.0,False,final,W,28.0,20.0,0.791,12.3
 Ohio,11,regular,Tue Nov 10,away,Miami (OH),97.0,False,final,L,17.0,34.0,0.518,0.7
 Ohio,12,regular,Tue Nov 17,home,Ball State,132.0,False,final,W,35.0,28.0,0.848,15.5
 Ohio,13,regular,Fri Nov 27,home,Toledo,84.0,False,final,L,31.0,34.0,0.408,-3.5
+Ohio,1,postseason,Sat Jan 2,neutral,North Dakota State,75.0,False,upcoming,,,,0.3,-7.9
 Ohio State,1,regular,Sat Sep 5,home,Ball State,132.0,False,final,W,56.0,3.0,0.999,53.5
 Ohio State,2,regular,Sat Sep 12,away,Texas,4.0,False,final,L,23.0,24.0,0.46,-1.6
 Ohio State,3,regular,Sat Sep 19,home,Kent State,136.0,False,final,W,59.0,3.0,1.0,54.0
@@ -1019,6 +1068,7 @@ Oklahoma,10,regular,Sat Nov 7,away,Florida,21.0,False,final,W,23.0,7.0,0.346,-6.
 Oklahoma,11,regular,Sun Nov 15,home,Ole Miss,13.0,False,final,W,24.0,17.0,0.436,-2.4
 Oklahoma,12,regular,Sat Nov 21,home,Texas A&M,31.0,False,final,W,28.0,7.0,0.645,5.6
 Oklahoma,13,regular,Sat Nov 28,away,Missouri,22.0,False,final,W,34.0,31.0,0.522,0.8
+Oklahoma,1,postseason,Sat Jan 2,neutral,Wisconsin,23.0,False,upcoming,,,,0.61,4.2
 Oklahoma State,1,regular,Sat Sep 5,away,Tulsa,55.0,False,final,L,10.0,24.0,0.554,2.3
 Oklahoma State,2,regular,Sat Sep 12,home,Oregon,11.0,False,final,W,39.0,31.0,0.023,-32.4
 Oklahoma State,3,regular,Sat Sep 19,home,Murray State,,True,final,W,59.0,0.0,0.984,31.8
@@ -1031,6 +1081,7 @@ Oklahoma State,10,regular,Sat Nov 7,away,Kansas State,81.0,False,final,W,66.0,28
 Oklahoma State,11,regular,Sat Nov 14,home,Texas Tech,18.0,False,final,L,27.0,52.0,0.614,4.4
 Oklahoma State,12,regular,Sat Nov 21,away,Arizona State,50.0,False,final,W,30.0,27.0,0.531,1.2
 Oklahoma State,13,regular,Sat Nov 28,home,Kansas,40.0,False,final,W,49.0,47.0,0.63,5.0
+Oklahoma State,1,postseason,Tue Dec 29,neutral,Clemson,41.0,False,upcoming,,,,0.57,2.7
 Old Dominion,1,regular,Sat Sep 5,home,Norfolk State,,True,final,W,31.0,10.0,0.989,35.0
 Old Dominion,2,regular,Sat Sep 12,away,Virginia Tech,66.0,False,final,L,21.0,44.0,0.246,-11.1
 Old Dominion,3,regular,Sat Sep 19,home,East Carolina,98.0,False,final,L,17.0,20.0,0.528,1.1
@@ -1055,6 +1106,7 @@ Ole Miss,10,regular,Sat Nov 7,home,Georgia,1.0,False,final,L,7.0,42.0,0.457,-1.6
 Ole Miss,11,regular,Sun Nov 15,away,Oklahoma,15.0,False,final,L,17.0,24.0,0.564,2.4
 Ole Miss,12,regular,Sat Nov 21,home,Wofford,,True,final,W,59.0,17.0,1.0,53.1
 Ole Miss,13,regular,Fri Nov 27,home,Mississippi State,62.0,False,final,W,41.0,17.0,0.911,20.2
+Ole Miss,1,postseason,Thu Dec 31,neutral,USC,16.0,False,upcoming,,,,0.558,2.2
 Oregon,1,regular,Sat Sep 5,home,Boise State,45.0,False,final,W,34.0,27.0,0.971,31.3
 Oregon,2,regular,Sat Sep 12,away,Oklahoma State,35.0,False,final,L,31.0,39.0,0.977,32.4
 Oregon,3,regular,Fri Sep 18,home,Portland State,,True,final,W,84.0,0.0,1.0,54.7
@@ -1067,6 +1119,7 @@ Oregon,10,regular,Sat Nov 7,away,Ohio State,5.0,False,final,W,41.0,28.0,0.22,-11
 Oregon,11,regular,Sat Nov 14,home,Michigan,51.0,False,final,W,31.0,7.0,0.826,14.2
 Oregon,12,regular,Fri Nov 20,away,Michigan State,76.0,False,final,W,45.0,7.0,0.871,17.0
 Oregon,13,regular,Sat Nov 28,home,Washington,26.0,False,final,L,27.0,33.0,0.843,15.1
+Oregon,1,postseason,Tue Dec 29,neutral,Houston,37.0,False,upcoming,,,,0.772,11.3
 Oregon State,1,regular,Sat Sep 5,away,Houston,37.0,False,final,L,20.0,33.0,0.103,-21.0
 Oregon State,2,regular,Sat Sep 12,home,Texas Tech,18.0,False,final,L,24.0,35.0,0.083,-22.3
 Oregon State,3,regular,Sat Sep 19,home,Montana,,True,final,W,52.0,17.0,0.967,27.3
@@ -1079,6 +1132,7 @@ Oregon State,10,regular,Sat Nov 7,home,Texas State,48.0,False,final,L,21.0,42.0,
 Oregon State,11,regular,Sat Nov 14,away,Boise State,45.0,False,final,L,41.0,46.0,0.198,-12.8
 Oregon State,12,regular,Sat Nov 21,home,Utah State,91.0,False,final,W,31.0,24.0,0.778,11.5
 Oregon State,13,regular,Sat Nov 28,away,Fresno State,90.0,False,final,W,38.0,10.0,0.508,0.3
+Oregon State,1,postseason,Wed Dec 23,neutral,Stanford,73.0,False,upcoming,,,,0.598,3.8
 Penn State,1,regular,Sat Sep 5,home,Marshall,120.0,False,final,W,45.0,0.0,0.965,30.0
 Penn State,2,regular,Sat Sep 12,away,Temple,113.0,False,final,W,27.0,9.0,0.954,27.1
 Penn State,3,regular,Sat Sep 19,home,Buffalo,104.0,False,final,W,55.0,13.0,0.991,37.6
@@ -1091,6 +1145,7 @@ Penn State,10,regular,Sat Nov 7,away,Washington,26.0,False,final,W,28.0,25.0,0.4
 Penn State,11,regular,Sat Nov 14,home,Minnesota,60.0,False,final,W,42.0,14.0,0.725,9.1
 Penn State,12,regular,Sat Nov 21,home,Rutgers,88.0,False,final,L,24.0,25.0,0.93,22.3
 Penn State,13,regular,Sat Nov 28,away,Maryland,57.0,False,final,W,27.0,26.0,0.657,6.1
+Penn State,1,postseason,Wed Dec 30,neutral,Kentucky,32.0,False,upcoming,,,,0.493,-0.3
 Pittsburgh,1,regular,Sat Sep 5,home,Miami (OH),97.0,False,final,W,59.0,14.0,0.871,18.7
 Pittsburgh,2,regular,Sat Sep 12,home,UCF,58.0,False,final,W,12.0,7.0,0.829,15.3
 Pittsburgh,3,regular,Thu Sep 17,home,Syracuse,67.0,False,final,W,27.0,13.0,0.819,14.5
@@ -1103,6 +1158,7 @@ Pittsburgh,9,regular,Sat Oct 31,home,Georgia Tech,78.0,False,final,W,34.0,11.0,0
 Pittsburgh,11,regular,Fri Nov 13,home,Florida State,54.0,False,final,L,10.0,16.0,0.587,3.3
 Pittsburgh,12,regular,Sat Nov 21,away,Louisville,17.0,False,final,L,10.0,42.0,0.193,-13.1
 Pittsburgh,13,regular,Sat Nov 28,away,California,96.0,False,final,L,17.0,41.0,0.782,11.8
+Pittsburgh,1,postseason,Sat Dec 26,neutral,James Madison,49.0,False,upcoming,,,,0.419,-3.1
 Purdue,1,regular,Fri Sep 4,home,Indiana State,,True,final,W,44.0,19.0,0.949,25.7
 Purdue,2,regular,Sat Sep 12,home,Wake Forest,3.0,False,final,L,36.0,38.0,0.276,-9.6
 Purdue,3,regular,Sat Sep 19,away,UCLA,29.0,False,final,L,38.0,52.0,0.166,-15.4
@@ -1151,6 +1207,7 @@ SMU,10,regular,Fri Nov 6,home,Virginia Tech,66.0,False,final,W,51.0,28.0,0.697,7
 SMU,11,regular,Sat Nov 14,home,Wake Forest,3.0,False,final,L,7.0,49.0,0.358,-5.5
 SMU,12,regular,Sat Nov 21,away,Notre Dame,2.0,False,final,L,3.0,24.0,0.065,-22.9
 SMU,13,regular,Sat Nov 28,away,Stanford,73.0,False,final,L,34.0,35.0,0.704,8.1
+SMU,1,postseason,Thu Dec 31,neutral,UCLA,29.0,False,upcoming,,,,0.391,-4.2
 Sacramento State,1,regular,Sat Aug 29,away,Eastern Michigan,127.0,False,final,L,17.0,28.0,0.733,10.3
 Sacramento State,1,regular,Sat Sep 5,home,Mississippi Valley State,,True,final,W,52.0,0.0,0.974,29.1
 Sacramento State,2,regular,Sat Sep 12,away,Fresno State,90.0,False,final,L,3.0,49.0,0.565,2.6
@@ -1188,6 +1245,7 @@ San Diego State,11,regular,Sat Nov 14,home,Utah State,91.0,False,final,W,30.0,13
 San Diego State,12,regular,Sat Nov 21,away,Boise State,45.0,False,final,W,22.0,20.0,0.094,-19.9
 San Diego State,13,regular,Sat Nov 28,away,Washington State,95.0,False,final,L,14.0,20.0,0.453,-1.8
 San Diego State,14,regular,Fri Dec 4,away,Boise State,45.0,False,final,L,17.0,28.0,0.151,-15.4
+San Diego State,1,postseason,Thu Dec 24,neutral,UNLV,89.0,False,upcoming,,,,0.459,-1.5
 San José State,1,regular,Sat Aug 29,away,USC,16.0,False,final,L,26.0,42.0,0.005,-43.0
 San José State,1,regular,Fri Sep 4,away,Eastern Michigan,127.0,False,final,W,27.0,21.0,0.291,-8.8
 San José State,2,regular,Sat Sep 12,home,Cal Poly,,True,final,W,30.0,20.0,0.945,23.6
@@ -1213,6 +1271,7 @@ South Alabama,10,regular,Sat Nov 7,away,Louisiana,87.0,False,final,L,26.0,28.0,0
 South Alabama,11,regular,Sat Nov 14,home,Troy,125.0,False,final,W,27.0,14.0,0.607,4.1
 South Alabama,12,regular,Sat Nov 21,away,Southern Miss,123.0,False,final,W,40.0,35.0,0.621,4.6
 South Alabama,13,regular,Fri Nov 27,home,App State,107.0,False,final,W,20.0,13.0,0.588,3.4
+South Alabama,1,postseason,Wed Dec 16,neutral,Fresno State,90.0,False,upcoming,,,,0.378,-4.7
 South Carolina,1,regular,Sat Sep 5,home,Kent State,136.0,False,final,W,57.0,0.0,0.982,34.9
 South Carolina,2,regular,Sat Sep 12,home,Towson,,True,final,W,45.0,9.0,1.0,50.9
 South Carolina,3,regular,Sat Sep 19,home,Mississippi State,62.0,False,final,L,34.0,41.0,0.475,-1.0
@@ -1225,6 +1284,7 @@ South Carolina,10,regular,Sat Nov 7,home,Texas A&M,31.0,False,final,W,17.0,9.0,0
 South Carolina,11,regular,Sat Nov 14,away,Arkansas,47.0,False,final,L,6.0,34.0,0.768,11.1
 South Carolina,12,regular,Sat Nov 21,home,Georgia,1.0,False,final,L,6.0,34.0,0.126,-17.3
 South Carolina,13,regular,Sat Nov 28,away,Clemson,41.0,False,final,L,17.0,21.0,0.57,2.7
+South Carolina,1,postseason,Tue Dec 29,neutral,East Carolina,98.0,False,upcoming,,,,0.885,18.1
 South Florida,1,regular,Sat Sep 5,home,Florida International,112.0,False,final,W,19.0,9.0,0.79,13.4
 South Florida,2,regular,Sat Sep 12,away,Army,83.0,False,final,W,28.0,24.0,0.328,-7.2
 South Florida,3,regular,Sat Sep 19,home,Delaware State,,True,final,W,59.0,17.0,0.992,35.6
@@ -1261,6 +1321,7 @@ Stanford,9,regular,Sat Oct 31,away,Louisville,17.0,False,final,L,24.0,52.0,0.054
 Stanford,11,regular,Sat Nov 14,away,Virginia Tech,66.0,False,final,W,40.0,22.0,0.182,-13.8
 Stanford,12,regular,Sat Nov 21,away,California,96.0,False,final,W,44.0,28.0,0.58,3.0
 Stanford,13,regular,Sat Nov 28,home,SMU,42.0,False,final,W,35.0,34.0,0.296,-8.1
+Stanford,1,postseason,Wed Dec 23,neutral,Oregon State,56.0,False,upcoming,,,,0.402,-3.8
 Syracuse,1,regular,Sat Sep 5,home,New Hampshire,,True,final,W,66.0,3.0,0.982,32.5
 Syracuse,2,regular,Sat Sep 12,home,California,96.0,False,final,L,18.0,21.0,0.76,11.4
 Syracuse,3,regular,Thu Sep 17,away,Pittsburgh,64.0,False,final,L,13.0,27.0,0.181,-14.5
@@ -1309,6 +1370,7 @@ Tennessee,10,regular,Sat Nov 7,home,Kentucky,32.0,False,final,W,34.0,6.0,0.751,1
 Tennessee,11,regular,Sat Nov 14,away,Texas A&M,31.0,False,final,W,22.0,7.0,0.619,4.6
 Tennessee,12,regular,Sat Nov 21,home,LSU,6.0,False,final,W,27.0,13.0,0.544,1.7
 Tennessee,13,regular,Sat Nov 28,away,Vanderbilt,46.0,False,final,W,26.0,12.0,0.864,16.5
+Tennessee,1,postseason,Sat Dec 19,home,Iowa,12.0,False,upcoming,,,,0.667,6.5
 Texas,1,regular,Sat Sep 5,home,Texas State,48.0,False,final,W,59.0,7.0,0.979,33.7
 Texas,2,regular,Sat Sep 12,home,Ohio State,5.0,False,final,W,24.0,23.0,0.54,1.6
 Texas,3,regular,Sat Sep 19,home,UTSA,70.0,False,final,W,30.0,6.0,0.981,32.6
@@ -1322,6 +1384,7 @@ Texas,11,regular,Sat Nov 14,away,LSU,6.0,False,final,W,22.0,21.0,0.451,-1.9
 Texas,12,regular,Sat Nov 21,home,Arkansas,47.0,False,final,W,45.0,3.0,0.904,19.7
 Texas,13,regular,Fri Nov 27,away,Texas A&M,31.0,False,final,W,16.0,6.0,0.817,13.6
 Texas,14,regular,Sat Dec 5,neutral,Georgia,1.0,False,final,L,17.0,34.0,0.281,-8.7
+Texas,1,postseason,Sat Dec 19,home,Boise State,45.0,False,upcoming,,,,0.937,22.9
 Texas A&M,1,regular,Sat Sep 5,home,Missouri State,122.0,False,final,W,50.0,0.0,0.983,35.1
 Texas A&M,2,regular,Sat Sep 12,home,Arizona State,50.0,False,final,W,48.0,20.0,0.909,21.5
 Texas A&M,3,regular,Sat Sep 19,home,Kentucky,32.0,False,final,L,21.0,31.0,0.972,30.3
@@ -1346,6 +1409,7 @@ Texas State,10,regular,Sat Nov 7,away,Oregon State,56.0,False,final,W,42.0,21.0,
 Texas State,11,regular,Sat Nov 14,home,Fresno State,90.0,False,final,W,37.0,35.0,0.716,8.6
 Texas State,12,regular,Sat Nov 21,home,Washington State,95.0,False,final,W,42.0,14.0,0.79,12.1
 Texas State,13,regular,Sat Nov 28,away,Utah State,91.0,False,final,L,31.0,37.0,0.756,10.4
+Texas State,1,postseason,Mon Dec 21,neutral,Western Michigan,92.0,False,upcoming,,,,0.762,10.8
 Texas Tech,1,regular,Sat Sep 5,home,Abilene Christian,,True,final,W,33.0,10.0,1.0,54.5
 Texas Tech,2,regular,Sat Sep 12,away,Oregon State,56.0,False,final,W,35.0,24.0,0.917,22.3
 Texas Tech,3,regular,Fri Sep 18,home,Houston,37.0,False,final,W,28.0,26.0,0.679,7.3
@@ -1359,6 +1423,7 @@ Texas Tech,11,regular,Sat Nov 14,away,Oklahoma State,35.0,False,final,W,52.0,27.
 Texas Tech,12,regular,Sat Nov 21,away,Baylor,36.0,False,final,W,20.0,10.0,0.539,1.5
 Texas Tech,13,regular,Thu Nov 26,home,TCU,44.0,False,final,W,48.0,27.0,0.801,12.7
 Texas Tech,14,regular,Fri Dec 4,neutral,Utah,14.0,False,final,L,33.0,34.0,0.418,-3.1
+Texas Tech,1,postseason,Sat Dec 19,away,Miami,7.0,False,upcoming,,,,0.244,-10.3
 Toledo,1,regular,Fri Sep 4,away,Michigan State,76.0,False,final,L,20.0,30.0,0.455,-1.9
 Toledo,2,regular,Sat Sep 12,home,Central Connecticut,,True,final,W,63.0,10.0,0.975,29.3
 Toledo,3,regular,Sat Sep 19,home,Temple,113.0,False,final,W,49.0,48.0,0.732,9.8
@@ -1372,6 +1437,7 @@ Toledo,11,regular,Wed Nov 11,home,Massachusetts,124.0,False,final,W,24.0,0.0,0.8
 Toledo,12,regular,Fri Nov 20,home,Bowling Green,129.0,False,final,W,19.0,0.0,0.885,18.1
 Toledo,13,regular,Fri Nov 27,away,Ohio,103.0,False,final,W,34.0,31.0,0.592,3.5
 Toledo,14,regular,Sat Dec 5,neutral,Buffalo,104.0,False,final,W,17.0,16.0,0.69,7.4
+Toledo,1,postseason,Tue Dec 22,neutral,Georgia Southern,38.0,False,upcoming,,,,0.219,-11.6
 Troy,1,regular,Sat Sep 5,home,Sam Houston,133.0,False,final,W,24.0,21.0,0.796,13.7
 Troy,2,regular,Sat Sep 12,home,Alabama State,,True,final,W,34.0,17.0,0.951,24.8
 Troy,3,regular,Sat Sep 19,away,Missouri,22.0,False,final,L,17.0,27.0,0.04,-27.6
@@ -1396,6 +1462,7 @@ Tulane,10,regular,Sat Nov 7,home,Tulsa,55.0,False,final,L,10.0,60.0,0.472,-1.1
 Tulane,11,regular,Sat Nov 14,away,Rice,118.0,False,final,W,20.0,17.0,0.422,-3.0
 Tulane,12,regular,Sat Nov 21,home,North Texas,61.0,False,final,W,28.0,24.0,0.211,-12.1
 Tulane,13,regular,Sat Nov 28,away,South Florida,93.0,False,final,L,24.0,34.0,0.295,-8.1
+Tulane,1,postseason,Thu Dec 24,neutral,Wyoming,108.0,False,upcoming,,,,0.512,0.5
 Tulsa,1,regular,Sat Sep 5,home,Oklahoma State,35.0,False,final,W,24.0,10.0,0.446,-2.3
 Tulsa,2,regular,Sat Sep 12,away,Sam Houston,133.0,False,final,W,23.0,17.0,0.714,9.1
 Tulsa,3,regular,Sat Sep 19,home,East Texas A&M,,True,final,W,42.0,0.0,0.973,28.6
@@ -1408,6 +1475,7 @@ Tulsa,10,regular,Sat Nov 7,away,Tulane,106.0,False,final,W,60.0,10.0,0.528,1.1
 Tulsa,11,regular,Sat Nov 14,home,Florida Atlantic,74.0,False,final,W,38.0,21.0,0.737,9.6
 Tulsa,12,regular,Sat Nov 21,home,Charlotte,131.0,False,final,W,42.0,14.0,0.964,27.3
 Tulsa,13,regular,Fri Nov 27,away,UTSA,70.0,False,final,L,22.0,28.0,0.559,2.2
+Tulsa,1,postseason,Tue Dec 15,neutral,Kennesaw State,101.0,False,upcoming,,,,0.779,11.6
 UAB,1,regular,Thu Sep 3,away,Illinois,43.0,False,final,L,23.0,42.0,0.04,-28.9
 UAB,2,regular,Sat Sep 12,home,UL Monroe,130.0,False,final,W,26.0,20.0,0.579,3.2
 UAB,3,regular,Sat Sep 19,away,Louisiana,87.0,False,final,L,14.0,21.0,0.258,-10.3
@@ -1432,6 +1500,7 @@ UCF,10,regular,Sat Nov 7,away,Kansas,40.0,False,final,W,33.0,32.0,0.343,-6.1
 UCF,11,regular,Sat Nov 14,home,Arizona State,50.0,False,final,L,13.0,26.0,0.55,1.9
 UCF,12,regular,Fri Nov 20,home,Iowa State,59.0,False,final,W,48.0,17.0,0.491,-0.4
 UCF,13,regular,Sat Nov 28,away,Colorado,63.0,False,final,L,28.0,47.0,0.564,2.4
+UCF,1,postseason,Sat Dec 26,neutral,Minnesota,60.0,False,upcoming,,,,0.511,0.4
 UCLA,1,regular,Sat Sep 5,away,California,96.0,False,final,W,45.0,24.0,0.607,4.5
 UCLA,2,regular,Sat Sep 12,home,San Diego State,94.0,False,final,W,28.0,10.0,0.838,15.9
 UCLA,3,regular,Sat Sep 19,home,Purdue,85.0,False,final,W,52.0,38.0,0.834,15.4
@@ -1445,6 +1514,7 @@ UCLA,11,regular,Fri Nov 13,home,Illinois,43.0,False,final,W,22.0,14.0,0.787,12.1
 UCLA,12,regular,Sat Nov 21,away,Michigan,51.0,False,final,L,16.0,18.0,0.659,6.2
 UCLA,13,regular,Sat Nov 28,home,USC,16.0,False,final,L,10.0,45.0,0.637,5.3
 UCLA,14,regular,Sat Dec 5,neutral,Indiana,10.0,False,final,L,21.0,31.0,0.24,-10.6
+UCLA,1,postseason,Thu Dec 31,neutral,SMU,42.0,False,upcoming,,,,0.609,4.2
 UConn,1,regular,Sat Sep 5,home,Lafayette,,True,final,W,56.0,7.0,0.932,23.1
 UConn,2,regular,Sat Sep 12,home,Maryland,57.0,False,final,L,14.0,38.0,0.319,-7.6
 UConn,3,regular,Sat Sep 19,away,Southern Miss,123.0,False,final,W,48.0,20.0,0.553,2.1
@@ -1457,6 +1527,7 @@ UConn,10,regular,Sat Nov 7,home,North Carolina,33.0,False,final,L,21.0,38.0,0.25
 UConn,11,regular,Sat Nov 14,home,James Madison,49.0,False,final,W,46.0,22.0,0.342,-6.2
 UConn,12,regular,Sat Nov 21,home,Old Dominion,116.0,False,final,W,29.0,21.0,0.808,13.2
 UConn,13,regular,Sat Nov 28,away,Wyoming,108.0,False,final,W,17.0,10.0,0.66,6.2
+UConn,1,postseason,Fri Dec 18,away,Florida Atlantic,74.0,False,upcoming,,,,0.418,-3.1
 UL Monroe,1,regular,Sat Sep 5,away,Mississippi State,62.0,False,final,L,13.0,62.0,0.152,-17.0
 UL Monroe,2,regular,Sat Sep 12,away,UAB,100.0,False,final,L,20.0,26.0,0.421,-3.2
 UL Monroe,3,regular,Sat Sep 19,home,SE Louisiana,,True,final,L,35.0,38.0,0.906,19.5
@@ -1481,6 +1552,7 @@ UNLV,10,regular,Sat Nov 7,home,Wyoming,108.0,False,final,L,35.0,41.0,0.792,12.4
 UNLV,11,regular,Sat Nov 14,away,New Mexico,52.0,False,final,W,21.0,17.0,0.143,-16.2
 UNLV,12,regular,Sat Nov 21,away,San José State,117.0,False,final,W,24.0,22.0,0.675,6.8
 UNLV,13,regular,Sat Nov 28,home,Nevada,114.0,False,final,W,34.0,14.0,0.722,8.9
+UNLV,1,postseason,Thu Dec 24,neutral,San Diego State,94.0,False,upcoming,,,,0.541,1.5
 USC,1,regular,Sat Aug 29,home,San José State,117.0,False,final,W,42.0,26.0,0.995,43.0
 USC,1,regular,Fri Sep 4,home,Fresno State,90.0,False,final,W,39.0,0.0,0.931,24.2
 USC,2,regular,Sat Sep 12,home,Louisiana,87.0,False,final,W,49.0,30.0,0.973,30.7
@@ -1493,6 +1565,7 @@ USC,9,regular,Sat Oct 31,home,Ohio State,5.0,False,final,W,30.0,18.0,0.176,-14.2
 USC,11,regular,Sat Nov 14,away,Indiana,10.0,False,final,L,13.0,27.0,0.23,-11.3
 USC,12,regular,Sat Nov 21,home,Maryland,57.0,False,final,W,35.0,21.0,0.861,16.4
 USC,13,regular,Sat Nov 28,away,UCLA,29.0,False,final,W,45.0,10.0,0.363,-5.3
+USC,1,postseason,Thu Dec 31,neutral,Ole Miss,13.0,False,upcoming,,,,0.442,-2.2
 UTEP,1,regular,Fri Sep 4,away,Oklahoma,15.0,False,final,L,0.0,51.0,0.008,-39.7
 UTEP,2,regular,Sat Sep 12,home,Texas Southern,,True,final,W,51.0,10.0,0.862,16.3
 UTEP,3,regular,Sat Sep 19,away,Michigan,51.0,False,final,L,17.0,52.0,0.025,-30.9
@@ -1518,6 +1591,7 @@ UTSA,11,regular,Sat Nov 14,home,North Texas,61.0,False,final,W,35.0,16.0,0.361,-
 UTSA,12,regular,Sat Nov 21,away,UAB,100.0,False,final,W,19.0,17.0,0.644,5.6
 UTSA,13,regular,Fri Nov 27,home,Tulsa,55.0,False,final,W,28.0,22.0,0.441,-2.2
 UTSA,14,regular,Sat Dec 5,home,North Texas,61.0,False,final,W,39.0,38.0,0.539,1.5
+UTSA,1,postseason,Wed Dec 23,neutral,Air Force,72.0,False,upcoming,,,,0.533,1.2
 Utah,1,regular,Thu Sep 3,home,Idaho,,True,final,W,66.0,14.0,0.996,41.8
 Utah,2,regular,Sat Sep 12,home,Arkansas,47.0,False,final,W,43.0,10.0,0.81,14.1
 Utah,3,regular,Sat Sep 19,home,Utah State,91.0,False,final,W,33.0,0.0,0.962,28.1
@@ -1567,6 +1641,7 @@ Virginia,9,regular,Sat Oct 31,away,Wake Forest,3.0,False,final,L,7.0,51.0,0.174,
 Virginia,11,regular,Sat Nov 14,home,California,96.0,False,final,W,36.0,7.0,0.826,14.3
 Virginia,12,regular,Sat Nov 21,home,North Carolina,33.0,False,final,W,41.0,24.0,0.412,-3.4
 Virginia,13,regular,Sat Nov 28,away,Virginia Tech,66.0,False,final,W,37.0,13.0,0.494,-0.2
+Virginia,1,postseason,Sat Dec 26,neutral,Northwestern,28.0,False,upcoming,,,,0.415,-3.2
 Virginia Tech,1,regular,Sat Sep 5,home,VMI,,True,final,W,73.0,3.0,0.99,35.3
 Virginia Tech,2,regular,Sat Sep 12,home,Old Dominion,116.0,False,final,W,44.0,21.0,0.754,11.1
 Virginia Tech,3,regular,Sat Sep 19,away,Maryland,57.0,False,final,W,35.0,26.0,0.403,-3.9
@@ -1579,6 +1654,7 @@ Virginia Tech,10,regular,Fri Nov 6,away,SMU,42.0,False,final,L,28.0,51.0,0.303,-
 Virginia Tech,11,regular,Sat Nov 14,home,Stanford,73.0,False,final,L,22.0,40.0,0.818,13.8
 Virginia Tech,12,regular,Sat Nov 21,away,Miami,7.0,False,final,L,20.0,28.0,0.034,-27.6
 Virginia Tech,13,regular,Sat Nov 28,home,Virginia,39.0,False,final,L,13.0,37.0,0.506,0.2
+Virginia Tech,1,postseason,Mon Dec 28,neutral,Army,83.0,False,upcoming,,,,0.606,4.1
 Wake Forest,1,regular,Thu Sep 3,home,Akron,135.0,False,final,W,38.0,16.0,0.942,26.0
 Wake Forest,2,regular,Sat Sep 12,away,Purdue,85.0,False,final,W,38.0,36.0,0.724,9.6
 Wake Forest,3,regular,Fri Sep 18,home,Miami,7.0,False,final,L,20.0,33.0,0.109,-19.5
@@ -1604,6 +1680,7 @@ Washington,10,regular,Sat Nov 7,home,Penn State,34.0,False,final,L,25.0,28.0,0.5
 Washington,11,regular,Sat Nov 14,away,Michigan State,76.0,False,final,W,21.0,14.0,0.635,5.2
 Washington,12,regular,Sat Nov 21,home,Indiana,10.0,False,final,W,27.0,24.0,0.224,-11.5
 Washington,13,regular,Sat Nov 28,away,Oregon,11.0,False,final,W,33.0,27.0,0.157,-15.1
+Washington,1,postseason,Tue Dec 22,neutral,Arizona State,50.0,False,upcoming,,,,0.7,7.9
 Washington State,1,regular,Sun Sep 6,away,Washington,26.0,False,final,L,10.0,24.0,0.059,-25.9
 Washington State,2,regular,Sat Sep 12,away,Kansas State,81.0,False,final,L,7.0,34.0,0.177,-14.9
 Washington State,3,regular,Sat Sep 19,home,Duquesne,,True,final,W,48.0,7.0,0.964,26.7
@@ -1652,6 +1729,7 @@ Western Michigan,9,regular,Sat Oct 31,home,Bowling Green,129.0,False,final,W,23.
 Western Michigan,11,regular,Tue Nov 10,away,Akron,135.0,False,final,W,42.0,14.0,0.794,12.5
 Western Michigan,12,regular,Tue Nov 17,home,Eastern Michigan,127.0,False,final,W,34.0,27.0,0.87,17.1
 Western Michigan,13,regular,Tue Nov 24,home,Miami (OH),97.0,False,final,L,24.0,28.0,0.648,5.7
+Western Michigan,1,postseason,Mon Dec 21,neutral,Texas State,48.0,False,upcoming,,,,0.238,-10.8
 Wisconsin,1,regular,Sun Sep 6,neutral,Notre Dame,2.0,False,final,L,13.0,41.0,0.033,-30.5
 Wisconsin,2,regular,Sat Sep 12,home,Western Illinois,,True,final,W,36.0,9.0,0.996,39.5
 Wisconsin,3,regular,Sat Sep 19,home,Eastern Michigan,127.0,False,final,W,54.0,10.0,0.884,18.8
@@ -1664,6 +1742,7 @@ Wisconsin,10,regular,Sat Nov 7,home,Rutgers,88.0,False,final,W,31.0,10.0,0.856,1
 Wisconsin,11,regular,Sat Nov 14,away,Maryland,57.0,False,final,L,21.0,24.0,0.727,9.2
 Wisconsin,12,regular,Sat Nov 21,away,Purdue,85.0,False,final,W,42.0,10.0,0.665,6.4
 Wisconsin,13,regular,Fri Nov 27,home,Minnesota,60.0,False,final,W,28.0,5.0,0.77,11.1
+Wisconsin,1,postseason,Sat Jan 2,neutral,Oklahoma,15.0,False,upcoming,,,,0.39,-4.2
 Wyoming,1,regular,Sat Sep 5,away,Colorado State,128.0,False,final,L,13.0,35.0,0.258,-10.8
 Wyoming,2,regular,Sat Sep 12,home,Northern Colorado,,True,final,W,21.0,13.0,0.863,16.4
 Wyoming,3,regular,Sat Sep 19,away,Central Michigan,109.0,False,final,L,10.0,24.0,0.412,-3.5
@@ -1676,3 +1755,4 @@ Wyoming,10,regular,Sat Nov 7,away,UNLV,89.0,False,final,W,41.0,35.0,0.208,-12.4
 Wyoming,11,regular,Sat Nov 14,away,UTEP,138.0,False,final,W,27.0,15.0,0.692,7.6
 Wyoming,12,regular,Fri Nov 20,home,New Mexico,52.0,False,final,L,17.0,24.0,0.207,-12.3
 Wyoming,13,regular,Sat Nov 28,home,UConn,79.0,False,final,L,10.0,17.0,0.34,-6.2
+Wyoming,1,postseason,Thu Dec 24,neutral,Tulane,106.0,False,upcoming,,,,0.488,-0.5
