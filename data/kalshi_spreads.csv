@@ -1,2 +1,4 @@
 game_id,day,time_et,game,qb_flag,vegas_line,our_line,bet,price,fair_vegas,gap_vs_vegas,our_cover,volume,state,asof_utc
-401862844,Sat Dec 12,3:00 PM,Navy vs Army,,Army -1.5,Navy -1.0,Army -7.5,0.27,0.316,0.026,0.257,12.0,live,2026-12-07T17:42:44+00:00
+401862844,Sat Dec 12,3:00 PM,Navy vs Army,,Navy -1.5,Navy -1.0,Navy -16.5,0.14,0.155,0.005,0.147,901.0,live,2026-12-08T17:42:36+00:00
+401874403,Tue Dec 15,5:30 PM,Kennesaw State vs Tulsa,,Tulsa -7.0,,,,,,,,no live market,2026-12-08T17:42:36+00:00
+401874404,Tue Dec 15,9:00 PM,Buffalo vs North Texas,,North Texas -11.5,,,,,,,,no live market,2026-12-08T17:42:36+00:00
