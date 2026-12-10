@@ -59,7 +59,7 @@ rank,team,conf,record_now,games_left,proj_wins,proj_record,w_range,p_win_out,p_b
 58,UCF,Big 12,6-6,1,6.5,6.5-6.5,6-7,51.6,100.0
 59,Iowa State,Big 12,6-6,1,6.1,6.1-6.9,6-6,7.1,100.0
 60,Minnesota,Big Ten,6-6,1,6.5,6.5-6.5,6-7,48.4,100.0
-61,North Texas,American Athletic,8-5,1,8.8,8.8-5.2,8-9,77.8,100.0
+61,North Texas,American Athletic,8-5,1,8.8,8.8-5.2,8-9,78.4,100.0
 62,Mississippi State,SEC,5-7,0,5.0,5.0-7.0,5-5,,0.0
 63,Colorado,Big 12,5-7,0,5.0,5.0-7.0,5-5,,0.0
 64,Pittsburgh,ACC,6-6,1,6.4,6.4-6.6,6-7,42.9,100.0
@@ -102,7 +102,7 @@ rank,team,conf,record_now,games_left,proj_wins,proj_record,w_range,p_win_out,p_b
 101,Kennesaw State,Conference USA,6-6,1,6.2,6.2-6.8,6-7,22.4,100.0
 102,Georgia State,Sun Belt,5-7,0,5.0,5.0-7.0,5-5,,0.0
 103,Ohio,Mid-American,8-4,1,8.3,8.3-4.7,8-9,29.4,100.0
-104,Buffalo,Mid-American,9-4,1,9.2,9.2-4.8,9-10,22.2,100.0
+104,Buffalo,Mid-American,9-4,1,9.2,9.2-4.8,9-10,21.6,100.0
 105,South Alabama,Sun Belt,7-5,1,7.4,7.4-5.6,7-8,37.8,100.0
 106,Tulane,American Athletic,6-6,1,6.5,6.5-6.5,6-7,50.6,100.0
 107,App State,Sun Belt,7-5,1,7.5,7.5-5.5,7-8,52.9,100.0

@@ -1,4 +1,5 @@
 game_id,day,time_et,game,qb_flag,vegas_line,our_line,bet,price,fair_vegas,gap_vs_vegas,our_cover,volume,state,asof_utc
-401862844,Sat Dec 12,3:00 PM,Navy vs Army,,Navy -1.5,Navy -1.0,Navy -16.5,0.14,0.155,0.005,0.147,901.0,live,2026-12-08T17:42:36+00:00
-401874403,Tue Dec 15,5:30 PM,Kennesaw State vs Tulsa,,Tulsa -7.0,,,,,,,,no live market,2026-12-08T17:42:36+00:00
-401874404,Tue Dec 15,9:00 PM,Buffalo vs North Texas,,North Texas -11.5,,,,,,,,no live market,2026-12-08T17:42:36+00:00
+401862844,Sat Dec 12,3:00 PM,Navy vs Army,,Navy -2.5,Navy -1.0,Navy -7.5,0.3,0.342,0.022,0.304,6.0,live,2026-12-09T17:42:43+00:00
+401874403,Tue Dec 15,5:30 PM,Kennesaw State vs Tulsa,,Tulsa -7.0,,Kennesaw State +6.5,0.48,0.479,-0.021,,0,live,2026-12-09T17:42:43+00:00
+401874404,Tue Dec 15,9:00 PM,Buffalo vs North Texas,,North Texas -11.5,,Buffalo +11.5,0.5,0.509,-0.011,,124.52,live,2026-12-09T17:42:43+00:00
+401932016,Wed Dec 16,7:30 PM,South Alabama vs Fresno State,,Fresno State -5.5,,,,,,,,no live market,2026-12-09T17:42:43+00:00
