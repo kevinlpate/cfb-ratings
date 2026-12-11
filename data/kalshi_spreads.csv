@@ -1,5 +1,8 @@
 game_id,day,time_et,game,qb_flag,vegas_line,our_line,bet,price,fair_vegas,gap_vs_vegas,our_cover,volume,state,asof_utc
-401862844,Sat Dec 12,3:00 PM,Navy vs Army,,Navy -3.0,Navy -1.0,Navy -11.5,0.21,0.269,0.039,0.225,35.07,live,2026-12-10T23:53:07+00:00
-401874403,Tue Dec 15,5:30 PM,Kennesaw State vs Tulsa,,Tulsa -7.0,,Kennesaw State +6.5,0.48,0.479,-0.021,,114.59,live,2026-12-10T23:53:07+00:00
-401874404,Tue Dec 15,9:00 PM,Buffalo vs North Texas,,North Texas -11.5,,Buffalo +11.5,0.49,0.509,-0.001,,767.58,live,2026-12-10T23:53:07+00:00
-401932016,Wed Dec 16,7:30 PM,South Alabama vs Fresno State,,Fresno State -5.5,,Fresno State -5.5,0.46,0.503,0.023,,2326.76,live,2026-12-10T23:53:07+00:00
+401862844,Sat Dec 12,3:00 PM,Navy vs Army,,Navy -3.0,Navy -1.0,Navy -11.5,0.22,0.269,0.029,0.225,35.07,live,2026-12-11T13:53:03+00:00
+401874403,Tue Dec 15,5:30 PM,Kennesaw State vs Tulsa,,Tulsa -7.0,,Kennesaw State +6.5,0.47,0.479,-0.011,,192.58,live,2026-12-11T13:53:03+00:00
+401874404,Tue Dec 15,9:00 PM,Buffalo vs North Texas,,North Texas -11.5,,North Texas +11.5,0.94,0.948,-0.002,,597.0,live,2026-12-11T13:53:03+00:00
+401932016,Wed Dec 16,7:30 PM,South Alabama vs Fresno State,,Fresno State -5.5,,Fresno State -5.5,0.46,0.503,0.023,,3119.97,live,2026-12-11T13:53:03+00:00
+401874405,Fri Dec 18,11:00 AM,UConn @ Florida Atlantic,,UConn -3.0,,,,,,,,no live market,2026-12-11T13:53:03+00:00
+401874406,Fri Dec 18,2:30 PM,Cincinnati vs Alabama,,Alabama -13.5,,,,,,,,no live market,2026-12-11T13:53:03+00:00
+401874295,Fri Dec 18,8:00 PM,Indiana @ BYU,,BYU -1.5,,BYU -3.5,0.41,0.432,0.002,,1344.47,live,2026-12-11T13:53:03+00:00
