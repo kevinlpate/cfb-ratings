@@ -1,1 +1,20 @@
 game_id,day,time_et,game,favorite,win_prob,win_prob_num,margin,kalshi_p,diff_pp,side_team,side_buy,side_gap,kalshi_state,kalshi_volume,kalshi_asof_utc,vegas_p,qb_flag
+401874423,Mon Dec 28,2:00 PM,Army vs Virginia Tech,Virginia Tech,60%,0.5980121048083228,3.8,,,,,,no market,,2026-12-29T05:22:46+00:00,0.404,
+401915453,Mon Dec 28,5:00 PM,Duke vs Arizona,Arizona,55%,0.5484457979361027,1.9,,,,,,no market,,2026-12-29T05:22:46+00:00,0.757,Duke: Dan Mahan led last game (usual Walker Eget)
+401874424,Tue Dec 29,2:00 PM,East Carolina vs South Carolina,South Carolina,88%,0.882525825669179,18.3,0.835,4.8,South Carolina,0.84,0.033,live,102150.79,2026-12-29T05:22:46+00:00,0.84,East Carolina: Mitch Griffis led last game (usual Emory Williams)
+401874425,Tue Dec 29,5:30 PM,Oklahoma State vs Clemson,Oklahoma State,58%,0.5791878445834273,3.1,0.415,16.4,Oklahoma State,0.42,0.139,live,52730.39,2026-12-29T05:22:46+00:00,0.431,Clemson: Trent Pearman led last game (usual Tait Reynolds)
+401874426,Tue Dec 29,9:00 PM,Houston vs Oregon,Oregon,77%,0.765031346075408,11.1,0.625,14.0,Oregon,0.63,0.115,live,42092.55,2026-12-29T05:22:46+00:00,0.596,Houston: Keisean Henderson led last game (usual Conner Weigman)
+401874427,Wed Dec 30,11:30 AM,Louisville vs Auburn,Louisville,56%,0.5563837330223305,2.2,0.205,35.1,Louisville,0.21,0.326,live,20848.3,2026-12-29T05:22:46+00:00,0.283,
+401874428,Wed Dec 30,3:00 PM,Penn State vs Kentucky,Kentucky,50%,0.5012137835738469,0.0,0.655,-15.4,Penn State,0.35,0.129,live,70235.42,2026-12-29T05:22:46+00:00,0.603,
+401874299,Wed Dec 30,7:30 PM,Miami vs Utah,Miami,58%,0.5815046062398903,3.1,0.505,7.7,Miami,0.51,0.052,live,142039.87,2026-12-29T05:22:46+00:00,0.535,Miami: WR Malachi Toney (ankle surgery) out until the playoff; 40% of Miami offensive EPA on his touches in 2026 (12/game)
+401874429,Thu Dec 31,12:00 PM,Florida vs Nebraska,Florida,55%,0.5504586356140707,2.0,0.56,-1.0,Nebraska,0.44,-0.01,live,27844.85,2026-12-29T05:22:46+00:00,0.569,
+401874396,Thu Dec 31,2:00 PM,SMU vs UCLA,UCLA,61%,0.605169882513774,4.1,0.735,-13.0,SMU,0.27,0.105,live,24717.41,2026-12-29T05:22:46+00:00,0.675,
+401874430,Thu Dec 31,3:45 PM,USC vs Ole Miss,Ole Miss,55%,0.5505991425475938,2.0,0.545,0.6,Ole Miss,0.55,-0.019,live,37561.03,2026-12-29T05:22:46+00:00,0.465,
+401874431,Thu Dec 31,7:30 PM,Baylor vs Missouri,Missouri,62%,0.6205087593189746,4.7,0.585,3.6,Missouri,0.59,0.011,live,15355.19,2026-12-29T05:22:46+00:00,0.583,
+401874320,Fri Jan 1,12:00 PM,Iowa vs Notre Dame,Notre Dame,71%,0.7087718576882333,8.4,0.775,-6.6,Iowa,0.23,0.041,live,116412.14,2026-12-29T05:22:46+00:00,0.757,
+401874342,Fri Jan 1,4:00 PM,BYU vs Georgia,Georgia,88%,0.8822605073406955,18.0,0.865,1.7,Georgia,0.87,0.002,live,475544.87,2026-12-29T05:22:46+00:00,0.885,
+401874321,Fri Jan 1,8:00 PM,Texas vs Wake Forest,Wake Forest,52%,0.5169153765232534,0.6,0.395,12.2,Wake Forest,0.4,0.097,live,165372.59,2026-12-29T05:22:46+00:00,0.417,
+401874432,Sat Jan 2,12:00 PM,Oklahoma vs Wisconsin,Oklahoma,61%,0.6087286691780966,4.2,0.57,3.9,Oklahoma,0.58,0.009,live,21139.31,2026-12-29T05:22:46+00:00,0.583,
+401874433,Sat Jan 2,3:30 PM,Memphis vs Louisiana Tech,Louisiana Tech,52%,0.5182879031065499,0.7,0.215,30.3,Louisiana Tech,0.22,0.278,live,12623.98,2026-12-29T05:22:46+00:00,0.265,
+401923399,Sat Jan 2,4:30 PM,Ohio vs North Dakota State,North Dakota State,71%,0.7135711973250928,8.6,0.775,-6.1,Ohio,0.23,0.036,live,3131.87,2026-12-29T05:22:46+00:00,0.762,Ohio: Levi Davis led last game (usual Nick Poulos)
+401874395,Sat Jan 2,7:30 PM,Iowa State vs LSU,LSU,92%,0.9182356363129164,21.4,0.695,22.3,LSU,0.7,0.198,live,19725.31,2026-12-29T05:22:46+00:00,0.687,

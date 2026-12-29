@@ -23,8 +23,8 @@ player_id,team_prev
 5079443,Oklahoma State
 5220473,Navy
 5079465,Oklahoma
-4880272,South Florida
 5177084,Mississippi State
+4880272,South Florida
 5219834,North Texas
 4685401,TCU
 5141367,BYU
@@ -37,8 +37,8 @@ player_id,team_prev
 5084084,SMU
 5141549,Kansas
 4915980,Oklahoma
-5165807,
 5104738,Purdue
+5165807,
 4870607,Auburn
 5079619,Toledo
 5079301,NC State
@@ -60,15 +60,15 @@ player_id,team_prev
 5122157,Jacksonville State
 4592532,Wisconsin
 5295814,Florida
-5224011,Tulsa
 5212654,Mercer
 5079555,Florida
+5224011,Tulsa
 5150998,Louisiana Tech
+5150297,Army
 5079604,Kansas
 5085337,Florida International
-5238868,Air Force
-5150297,Army
 5153978,James Madison
+5238868,Air Force
 5144078,Penn State
 5208095,Pittsburgh
 4685345,Georgia Southern
@@ -83,9 +83,9 @@ player_id,team_prev
 5126468,Texas Tech
 4870900,Boston College
 5158948,
+5122887,Oregon
 5080403,Arkansas State
 4819250,Nevada
-5122887,Oregon
 5078166,Washington State
 5382898,
 4838679,Auburn
@@ -113,20 +113,20 @@ player_id,team_prev
 5079542,Mississippi State
 5144959,Minnesota
 4838536,William & Mary
-5209295,
 5296439,Missouri State
+5209295,
 5141571,Tennessee
 5207934,Houston
 5159016,Colorado
-4775136,UTSA
 5191162,Indiana
+4775136,UTSA
 5141643,TCU
 5054036,Colorado State
 5075392,Texas State
 5207610,Georgia Tech
+4870928,UTEP
 5077787,Penn State
 4801306,Charlotte
-4870928,UTEP
 5141741,Michigan
 5122054,UL Monroe
 5146903,Akron
@@ -150,11 +150,11 @@ player_id,team_prev
 5193346,Old Dominion
 5205097,Nevada
 5141395,Incarnate Word
-5101124,Hawai'i
 4685291,UCF
+5101124,Hawai'i
 5164313,California
-5198324,Akron
 5084769,Central Michigan
+5198324,Akron
 4870971,Texas A&M
 4685697,Marshall
 5261479,New Mexico
@@ -168,8 +168,8 @@ player_id,team_prev
 5298739,Drake
 5148427,Sam Houston
 5141664,Kentucky
-5307005,Saginaw Valley State
 5152503,New Mexico State
+5307005,Saginaw Valley State
 5388435,
 5075800,Miami
 4881032,Western Carolina
@@ -192,8 +192,8 @@ player_id,team_prev
 4918126,BYU
 5258016,North Texas
 5107875,Stanford
-4911971,West Virginia
 5254150,Colorado State
+4911971,West Virginia
 5220197,Mississippi State
 4921108,Tennessee
 4870760,Michigan
@@ -209,8 +209,8 @@ player_id,team_prev
 5143191,Stanford
 5079364,Florida State
 5093886,Iowa
-5078244,Northwestern
 5079419,East Carolina
+5078244,Northwestern
 5222671,Southern Miss
 4921116,Missouri
 5154420,Jackson State
@@ -254,9 +254,9 @@ player_id,team_prev
 5300926,West Georgia
 5296247,West Virginia
 5123048,Kentucky
-5159087,
-5079349,Louisville
 5173431,Utah
+5079349,Louisville
+5159087,
 4871148,Florida State
 5079412,South Alabama
 4826636,Illinois
@@ -266,8 +266,8 @@ player_id,team_prev
 5258056,Wyoming
 5079322,Florida
 5146726,North Texas
-5150125,Michigan State
 4871081,Alabama
+5150125,Michigan State
 4912342,James Madison
 5083175,UCLA
 4608922,Virginia Tech
@@ -289,8 +289,8 @@ player_id,team_prev
 5224714,West Georgia
 5216509,Mississippi State
 5224792,Elon
-5095078,UConn
 4879655,Charlotte
+5095078,UConn
 5295930,Old Dominion
 5166161,New Mexico
 5092200,BYU
@@ -298,14 +298,14 @@ player_id,team_prev
 4880964,Wyoming
 5088888,Texas State
 5146722,Florida International
-5148741,App State
 4816098,Oregon
 4685509,Notre Dame
+5148741,App State
+5158373,Navy
 5141729,Texas
 5218961,Minnesota
 4837391,Tulane
 5295724,Baylor
-5158373,Navy
 5305463,Morehouse
 5151338,San José State
 5093141,Clemson
@@ -336,7 +336,6 @@ player_id,team_prev
 5030333,Vanderbilt
 5219932,Northern Illinois
 5159029,
-5293685,Army
 5110535,Arizona State
 5207925,Rice
 5209427,Mississippi State
@@ -348,11 +347,12 @@ player_id,team_prev
 4870868,Oregon
 5382529,
 5141386,Oklahoma
+5293685,Army
 4827047,Illinois
 5219089,Purdue
 5215500,Florida Atlantic
-4870802,Stanford
 5125733,Eastern Michigan
+4870802,Stanford
 5078005,Iowa State
 4816307,Northwestern
 5146712,Boise State
@@ -426,8 +426,8 @@ player_id,team_prev
 5125335,Oklahoma State
 5091725,Indiana
 4923298,Duke
-5210729,Virginia
 4689529,Toledo
+5210729,Virginia
 5078063,Toledo
 5079298,Colorado State
 5110454,Ohio State
@@ -440,8 +440,8 @@ player_id,team_prev
 4871076,Texas
 4917949,Texas Tech
 5145737,South Carolina
-4918110,Georgia
 5078223,Houston
+4918110,Georgia
 5175334,Fresno State
 5141560,Florida State
 4680018,Sam Houston
@@ -488,8 +488,8 @@ player_id,team_prev
 5146735,Indiana
 5198318,Arizona
 5289510,
-4914830,Florida Atlantic
 5031157,Boston College
+4914830,Florida Atlantic
 5290573,
 5114311,Hawai'i
 5079687,North Carolina
@@ -521,8 +521,8 @@ player_id,team_prev
 4869422,Utah State
 4907671,Mississippi State
 5218891,Illinois
-5122082,Utah
 4832804,TCU
+5122082,Utah
 5150424,Notre Dame
 5100582,Illinois
 5228764,Ohio
@@ -562,12 +562,12 @@ player_id,team_prev
 5191056,Ball State
 5149831,UNLV
 4711408,Auburn
-4710860,West Virginia
 5079524,NC State
 5328488,
 5159036,
-5079354,Mississippi State
+4710860,West Virginia
 5294063,Vanderbilt
+5079354,Mississippi State
 5094032,Yale
 5165117,California
 5218787,Duke
@@ -578,11 +578,11 @@ player_id,team_prev
 5223093,Georgia Southern
 5152414,Texas State
 5081367,South Florida
-5218381,Louisiana Tech
 5079647,Ole Miss
+5218381,Louisiana Tech
 4870860,Texas
-5294438,Kansas State
 5228760,Charlotte
+5294438,Kansas State
 5141975,USC
 5264686,
 5121453,Louisiana Tech
@@ -592,36 +592,36 @@ player_id,team_prev
 5224178,Ole Miss
 5081089,Georgia Southern
 5083370,Nebraska
-5200482,TCU
 4877014,Arkansas State
+5200482,TCU
 4838527,Georgia Southern
 4870876,Oregon
 5156183,South Alabama
 4827049,Mississippi State
-5122006,North Texas
 5210515,Syracuse
-5086096,Florida State
+5122006,North Texas
 4698179,Georgia Southern
+5086096,Florida State
 5077803,UConn
 5164365,Miami
 5215395,Wyoming
 5295460,New Mexico State
 5069231,Jacksonville State
 4871039,Ohio State
-5229589,Bethune-Cookman
 5079580,Tennessee
+5229589,Bethune-Cookman
 5239156,Wake Forest
 5265446,Kennesaw State
 5079613,Texas
 5093837,Arizona
 5263766,
 5136838,Kentucky
-5264658,Southern Miss
 5161012,
 4869694,Central Michigan
 4922988,Oregon
 5224217,Eastern Kentucky
 5219572,New Mexico
+5264658,Southern Miss
 5166797,Washington
 5125593,Georgia Tech
 5127885,UCLA
@@ -647,26 +647,26 @@ player_id,team_prev
 5076106,Missouri
 4940235,UNLV
 4870941,Virginia Tech
-5194308,North Texas
-5085609,Louisville
 5382869,
+5085609,Louisville
+5194308,North Texas
 5141586,Oregon
 5088952,Utah Tech
 5158998,
 5229489,Oklahoma
 5164343,Alabama
-4917048,Florida Atlantic
 5151342,San José State
-5079376,Auburn
 4870954,Florida State
+5079376,Auburn
+4917048,Florida Atlantic
 4379471,Clemson
 5164350,Florida State
 5164351,Western Michigan
 5162858,Toledo
 4917945,Florida
-5153730,App State
 5149265,Texas State
 4871040,Utah
+5153730,App State
 4869294,Northern Illinois
 4826505,South Florida
 4812474,Georgia State
@@ -674,8 +674,8 @@ player_id,team_prev
 4870912,Ole Miss
 5075529,South Alabama
 5121384,Fresno State
-4870768,Notre Dame
 4870922,Florida State
+4870768,Notre Dame
 4921154,Florida
 5265478,Jacksonville State
 5209337,
@@ -694,10 +694,10 @@ player_id,team_prev
 4832875,Maryland
 4804882,Kansas State
 5154809,SE Louisiana
-4429804,Tulane
 4918417,Virginia Tech
 5193300,Bowling Green
 5079499,Washington
+4429804,Tulane
 5164338,Washington
 5078225,Kansas State
 5199859,Georgia Tech
@@ -722,22 +722,22 @@ player_id,team_prev
 5122018,Bowling Green
 5158988,
 5079772,Ohio State
-5220352,Middle Tennessee
 5081107,Nebraska
 4613165,Utah State
 5296212,Iowa State
+5220352,Middle Tennessee
 5141656,Ohio State
 5159831,Arizona State
 4910239,Syracuse
 5162399,Liberty
 4909541,Massachusetts
-4875853,Tarleton State
 5222394,Kent State
+4875853,Tarleton State
 5164749,Cincinnati
 5117836,Liberty
 5221043,USC
-4685297,Oregon State
 5230932,Toledo
+4685297,Oregon State
 5326947,
 5078533,Florida Atlantic
 5087930,Albany State
@@ -745,18 +745,18 @@ player_id,team_prev
 5222654,Louisiana
 4870776,Alabama
 5207842,SMU
-5194309,UTSA
 4896389,Baylor
 5388762,
+5194309,UTSA
 5121893,Florida
 5125595,Florida International
 5214448,Michigan State
 4870601,Arkansas State
 4879192,Idaho State
 5102556,Pittsburgh
-4702790,UTSA
 5214955,James Madison
 4683210,South Carolina
+4702790,UTSA
 5217177,
 4870870,Boston College
 5290862,
@@ -776,17 +776,17 @@ player_id,team_prev
 5078453,Georgia
 5079429,Cincinnati
 5079345,Texas A&M
-4917054,UTSA
-5146987,North Texas
 5119307,Missouri
 5193277,Northern Illinois
+5146987,North Texas
 5114313,Stanford
-4685565,Oregon
 5157187,Boise State
+4685565,Oregon
+4917054,UTSA
 5121664,Florida International
 5148822,Wake Forest
-4799991,Vanderbilt
 5095360,Auburn
+4799991,Vanderbilt
 5079745,Miami
 5193102,Charlotte
 4920229,San Diego State
@@ -803,23 +803,23 @@ player_id,team_prev
 5122096,Louisiana
 5211691,Kentucky
 5075390,Rutgers
-4711421,Memphis
 4916941,Texas Tech
+4711421,Memphis
 5294137,Kentucky
 5156928,Louisiana
 4899484,Penn State
 4867887,Texas Tech
 5231354,Stanford
-5087747,Stony Brook
 5099305,Louisville
 5141505,Wisconsin
 5079627,Baylor
+5087747,Stony Brook
 5024359,Washington State
 5211694,Eastern Michigan
-4837269,Tulane
-5224355,
-5160504,
 5153408,Mercer
+5224355,
+4837269,Tulane
+5160504,
 5214940,Rutgers
 5218753,Clemson
 5079661,Miami
@@ -844,18 +844,18 @@ player_id,team_prev
 5121936,Arizona
 4870699,Coastal Carolina
 5229332,Georgia State
-5146728,Houston
 4877714,UTEP
+5146728,Houston
 5218881,Hawai'i
 5078227,James Madison
 5147191,Kennesaw State
-5150460,UConn
 5300740,Youngstown State
+5150460,UConn
 4917119,Virginia Tech
 5156057,Stanford
+4870927,Ohio State
 4924150,Kansas
 5142319,Wisconsin
-4870927,Ohio State
 4685393,Auburn
 5260691,Michigan State
 4685516,Tulane
@@ -868,10 +868,10 @@ player_id,team_prev
 5149004,Georgia State
 5295921,Old Dominion
 5079492,Texas Tech
-5157287,Oregon State
 5081213,UCF
 5121666,Arkansas
 5161011,
+5157287,Oregon State
 5084802,UTSA
 5208218,Stanford
 5158951,
@@ -879,8 +879,8 @@ player_id,team_prev
 5084772,Northwestern
 5146764,Stanford
 5193288,Central Michigan
-5089003,Temple
 5158829,Georgia State
+5089003,Temple
 5215629,Georgia Tech
 5209464,South Carolina
 5153318,Chattanooga
@@ -895,14 +895,15 @@ player_id,team_prev
 5095915,Western Kentucky
 5132652,Mississippi State
 5148656,UCF
+5220476,Navy
 5141391,Tennessee
 5225335,VMI
 4885469,Lindenwood
 4702561,Purdue
 5217200,Middle Tennessee
+4895711,Sam Houston
 5195481,Tennessee
 5296438,Missouri State
-4895711,Sam Houston
 5151339,Utah State
 5089549,Western Carolina
 5092410,Maryland
@@ -913,8 +914,8 @@ player_id,team_prev
 4702560,Southern Miss
 5200108,Duke
 5142704,Kansas
-5218754,Clemson
 5226511,Northern Illinois
+5218754,Clemson
 5041960,East Carolina
 5226083,East Carolina
 5220443,Sam Houston
@@ -937,7 +938,6 @@ player_id,team_prev
 5076952,UTSA
 5083135,Oklahoma
 4714341,Boise State
-5220476,Navy
 5104888,Sam Houston
 5084293,TCU
 4701593,Troy
@@ -945,10 +945,10 @@ player_id,team_prev
 5149910,Vanderbilt
 5384681,
 4870965,Oregon State
-5079686,UCF
 5079556,Texas
 4685464,Indiana
 5224354,Charleston Southern
+5079686,UCF
 5168770,Northern Colorado
 4726152,Temple
 5211769,Illinois
@@ -971,8 +971,8 @@ player_id,team_prev
 5079357,Texas
 5160955,BYU
 5085509,Dartmouth
-5091744,Tulane
 4921113,Missouri
+5091744,Tulane
 5146743,Massachusetts
 5164346,Kansas State
 5293035,
@@ -986,13 +986,13 @@ player_id,team_prev
 5295735,UL Monroe
 5074243,Rutgers
 5120970,Arkansas
-4869324,East Carolina
 5382841,
+4869324,East Carolina
 5146719,Arkansas
 5220133,Toledo
-5215467,Florida Atlantic
 5153499,Southeast Missouri State
 4871010,Louisiana
+5215467,Florida Atlantic
 5154227,Kennesaw State
 5221048,Arkansas State
 5148535,Iowa State
@@ -1000,10 +1000,10 @@ player_id,team_prev
 5085354,Miami (OH)
 5084704,Buffalo
 5165154,California
-5150316,Army
 5091828,Western Kentucky
 4920164,Mississippi State
 5291801,
+5150316,Army
 5207804,Bowling Green
 5214651,
 5224790,Elon
@@ -1019,12 +1019,12 @@ player_id,team_prev
 5293671,Arkansas
 4700147,Wisconsin
 5295923,Old Dominion
-4870770,Miami
 4716507,Western Kentucky
+4870770,Miami
 5122072,UL Monroe
-5220469,Navy
 5216575,Central Michigan
 5027432,Kent State
+5220469,Navy
 4685492,UCLA
 5120454,Cincinnati
 4912280,Wyoming

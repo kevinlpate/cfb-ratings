@@ -1,1 +1,148 @@
 kind,game_id,i,period,clock,offense,hs,as,ha,aa,down,distance,ytg,yards,play_type,scoring,scrim,epa,wp,wpa,text
+drive,401862844,1,1,,Army,7.0,,,,6,,75,75.0,,,,,,,TD
+drive,401862844,2,1,,Navy,7.0,,,,15,,75,75.0,,,,,,,TD
+drive,401862844,3,1,,Army,7.0,,,,7,,75,75.0,,,,,,,TD
+drive,401862844,4,2,,Navy,7.0,,,,14,,77,77.0,,,,,,,TD
+drive,401862844,5,2,,Army,3.0,,,,10,,75,53.0,,,,,,,FG
+drive,401862844,6,2,,Army,0.0,,,,1,,65,29.0,,,,,,,End of half
+drive,401862844,7,2,,Navy,3.0,,,,9,,70,34.0,,,,,,,FG
+drive,401862844,8,3,,Navy,7.0,,,,2,,68,68.0,,,,,,,TD
+drive,401862844,9,3,,Army,0.0,,,,3,,75,6.0,,,,,,,Punt
+drive,401862844,10,3,,Navy,0.0,,,,9,,77,50.0,,,,,,,Downs
+drive,401862844,11,3,,Army,7.0,,,,10,,73,73.0,,,,,,,TD
+drive,401862844,12,4,,Navy,0.0,,,,8,,80,27.0,,,,,,,Fumble
+drive,401862844,13,4,,Army,3.0,,,,4,,41,20.0,,,,,,,FG
+drive,401862844,14,4,,Navy,0.0,,,,3,,68,2.0,,,,,,,Punt
+drive,401862844,15,4,,Army,0.0,,,,13,,84,51.0,,,,,,,End of half
+play,401862844,0,1,15:00,Navy,0.0,0.0,0.0,0.0,1,10.0,65,0.0,Kickoff,False,False,,0.5217,0.0,"(15:00) #99 L.Gossett kickoff 65 yards to the Army00, Touchback"
+play,401862844,1,1,14:51,Army,0.0,0.0,0.0,0.0,1,10.0,75,0.0,Rush,False,True,-0.703,0.5217,-0.0247,(14:56) #27 S.Howard rush right for 0 yards to the Army25 (#16 G.Sessi)
+play,401862844,2,1,14:14,Army,0.0,0.0,0.0,0.0,2,10.0,75,4.0,Rush,False,True,-0.0622,0.4969,-0.0026,(14:22) Shotgun #7 G.Nwawuihe rush right for 4 yards gain to the Army29 (#93 A.Lyczek; #94 X.Arrington)
+play,401862844,3,1,13:27,Army,0.0,0.0,0.0,0.0,3,6.0,71,7.0,Pass Reception,False,True,1.6958,0.4943,0.0451,"(13:43) Shotgun #3 C.Hellums pass complete short right to #44 P.Poloskey caught at Army36, for 7 yards to the Army36, out of bounds at Army36, 1ST DOWN"
+play,401862844,4,1,12:55,Army,0.0,0.0,0.0,0.0,1,10.0,64,4.0,Rush,False,True,-0.1623,0.5394,0.012,(13:00) Shotgun #7 G.Nwawuihe rush middle for 4 yards gain to the Army40 (#22 M.Williams; #94 X.Arrington)
+play,401862844,5,1,12:14,Army,0.0,0.0,0.0,0.0,2,6.0,60,3.0,Rush,False,True,-0.4003,0.5513,-0.0242,(12:20) Shotgun #6 B.Luter rush middle for 3 yards gain to the Army43 (#13 C.Robinson)
+play,401862844,6,1,11:30,Army,0.0,0.0,7.0,0.0,3,3.0,57,57.0,Rushing Touchdown,True,True,5.7097,0.5271,0.1148,"(11:40) Shotgun #6 B.Luter rush middle for 57 yards gain to the Navy00 TOUCHDOWN, clock 11:30, 1ST DOWN #95 D.Jones kick attempt good (H: #98 M.Faulk, LS: #55 O.Walter)"
+play,401862844,7,1,11:30,Army,7.0,0.0,7.0,0.0,1,10.0,65,0.0,Kickoff,False,False,,0.6419,0.0,"(11:30) #95 D.Jones kickoff 65 yards to the Navy00, Touchback"
+play,401862844,8,1,11:21,Navy,7.0,0.0,7.0,0.0,1,10.0,75,7.0,Rush,False,True,0.6046,0.6419,0.0102,(11:27) Shotgun #8 J.Gutierrez rush middle for 7 yards gain to the Navy32 (#42 E.Walton)
+play,401862844,9,1,10:51,Navy,7.0,0.0,7.0,0.0,2,3.0,68,3.0,Rush,False,True,0.2304,0.6521,0.0225,"(10:57) Shotgun #8 J.Gutierrez rush middle for 3 yards gain to the Navy35 (#47 N.Nixon; #42 E.Walton), 1ST DOWN"
+play,401862844,10,1,10:11,Navy,7.0,0.0,7.0,0.0,1,10.0,65,5.0,Rush,False,True,0.1088,0.6747,-0.036,(10:16) Shotgun #8 J.Gutierrez rush middle for 5 yards gain to the Navy40 (#32 C.Williams)
+play,401862844,11,1,9:32,Navy,7.0,0.0,7.0,0.0,2,5.0,60,13.0,Pass Reception,False,True,1.5207,0.6387,-0.0156,"(09:44) #8 J.Gutierrez pass complete short right to #81 C.Smith caught at Navy46, for 13 yards to the Army47 (#42 E.Walton), 1ST DOWN"
+play,401862844,12,1,9:06,Navy,7.0,0.0,7.0,0.0,1,10.0,47,8.0,Rush,False,True,0.7735,0.6231,-0.0333,(09:11) Shotgun #26 M.Barrow rush middle for 8 yards gain to the Army39 (#32 C.Williams)
+play,401862844,13,1,8:35,Navy,7.0,0.0,7.0,0.0,2,2.0,39,1.0,Rush,False,True,-0.8006,0.5898,0.0034,(08:40) #23 C.Robinson rush left for 1 yard gain to the Army38 (#99 J.Bousum)
+play,401862844,14,1,7:58,Navy,7.0,0.0,7.0,0.0,3,1.0,38,2.0,Rush,False,True,0.6295,0.5933,-0.0059,"(08:04) #40 V.Listorti rush middle for 2 yards gain to the Army36 (#7 J.Mayes; #50 D.Miller), 1ST DOWN"
+play,401862844,15,1,7:21,Navy,7.0,0.0,7.0,0.0,1,10.0,36,4.0,Rush,False,True,-0.0715,0.5873,-0.0113,(07:27) Shotgun #23 C.Robinson rush middle for 4 yards gain to the Army32 (#50 D.Miller)
+play,401862844,16,1,6:50,Navy,7.0,0.0,7.0,0.0,2,6.0,32,7.0,Rush,False,True,0.3822,0.5761,-0.0214,"(06:55) Shotgun #8 J.Gutierrez rush middle for 7 yards gain to the Army25 (#96 D.Stowers; #13 C.Williams), 1ST DOWN"
+play,401862844,17,1,6:16,Navy,7.0,0.0,7.0,0.0,1,10.0,25,9.0,Pass Reception,False,True,0.6477,0.5547,-0.0277,"(06:23) Shotgun #8 J.Gutierrez pass complete short right to #33 L.Walker caught at Army20, for 9 yards to the Army16 (#6 J.Porter), out of bounds"
+play,401862844,18,1,5:42,Navy,7.0,0.0,7.0,0.0,2,1.0,16,6.0,Rush,False,True,-0.4615,0.527,0.0002,"(05:47) #8 J.Gutierrez rush right for 6 yards gain to the Army10 (#10 C.Searight), 1ST DOWN"
+play,401862844,19,1,5:03,Navy,7.0,0.0,7.0,0.0,1,10.0,10,2.0,Rush,False,True,-0.1629,0.5272,-0.0004,(05:08) Shotgun #8 J.Gutierrez rush right for 2 yards gain to the Army08 (#50 D.Miller)
+play,401862844,20,1,4:21,Navy,7.0,0.0,7.0,0.0,2,8.0,8,3.0,Rush,False,True,-0.0848,0.5268,0.0149,(04:27) Shotgun #8 J.Gutierrez rush middle for 3 yards gain to the Army05 (#42 E.Walton; #29 K.Woolfolk)
+play,401862844,21,1,3:37,Navy,7.0,0.0,7.0,0.0,3,5.0,5,3.0,Rush,False,True,-0.0898,0.5417,0.0503,(03:45) Shotgun #8 J.Gutierrez rush middle for 3 yards gain to the Army02 (#52 K.Harris-Miller)
+play,401862844,22,1,2:55,Navy,7.0,0.0,7.0,7.0,4,2.0,2,2.0,Pass Reception,True,True,2.8514,0.592,-0.0691,"(02:53) Shotgun #8 J.Gutierrez pass complete short right to #23 C.Robinson caught at Army00, for 2 yards to the Army00 QB hurried by #47 N.Nixon TOUCHDOWN, clock 02:55, 1ST DOWN. The previous play is "
+play,401862844,23,1,2:55,Navy,7.0,7.0,7.0,7.0,1,10.0,65,0.0,Kickoff,False,False,,0.5229,0.0,"(02:55) #99 L.Gossett kickoff 65 yards to the Army00, Touchback"
+play,401862844,24,1,2:45,Army,7.0,7.0,7.0,7.0,1,10.0,75,2.0,Rush,False,True,-0.4526,0.5229,-0.0091,(02:55) Shotgun #3 C.Hellums rush middle for 2 yards gain to the Army27 (#58 C.Cauley)
+play,401862844,25,1,2:09,Army,7.0,7.0,7.0,7.0,2,8.0,73,8.0,Rush,False,True,1.2876,0.5138,-0.003,"(02:16) #7 G.Nwawuihe rush left for 8 yards gain to the Army35 (#13 C.Robinson), 1ST DOWN"
+play,401862844,26,1,1:28,Army,7.0,7.0,7.0,7.0,1,10.0,65,5.0,Rush,False,True,0.1088,0.5109,0.0432,(01:34) Shotgun #6 B.Luter rush left for 5 yards gain to the Army40 (#22 M.Williams; #58 C.Cauley)
+play,401862844,27,1,0:46,Army,7.0,7.0,7.0,7.0,2,5.0,60,11.0,Rush,False,True,1.3716,0.554,0.0276,"(00:50) Shotgun #6 B.Luter rush right for 11 yards gain to the Navy49 (#22 M.Williams; #18 W.Miller), 1ST DOWN"
+play,401862844,28,1,0:13,Army,7.0,7.0,7.0,7.0,1,10.0,49,1.0,Rush,False,True,-0.8565,0.5817,-0.0208,(00:13) #3 C.Hellums rush middle for 1 yard gain to the Navy48 (#95 G.Willis)
+play,401862844,29,2,14:52,Army,7.0,7.0,7.0,7.0,2,9.0,48,14.0,Rush,False,True,1.6821,0.5609,0.058,"(14:58) #3 C.Hellums rush left for 14 yards gain to the Navy34 (#28 B.Allen; #22 M.Williams), 1ST DOWN"
+play,401862844,30,2,14:11,Army,7.0,7.0,14.0,7.0,1,10.0,34,34.0,Passing Touchdown,True,True,2.9367,0.6189,0.0378,"(14:12) #3 C.Hellums pass complete deep left to #84 B.Anderson caught at Navy10, for 34 yards to the Navy00 TOUCHDOWN, clock 14:11, 1ST DOWN #95 D.Jones kick attempt good (H: #98 M.Faulk, LS: #55 O.Wa"
+play,401862844,31,2,14:06,Army,14.0,7.0,14.0,7.0,1,10.0,65,18.0,Kickoff,False,False,,0.6567,0.0,(14:11) #95 D.Jones kickoff 60 yards to the Navy05 #10 N.Bell return 18 yards to the Navy23 (#10 C.Searight)
+play,401862844,32,2,13:58,Navy,14.0,7.0,14.0,7.0,1,10.0,77,7.0,Rush,False,True,0.5735,0.6567,-0.0072,(14:02) Shotgun #8 J.Gutierrez rush middle for 7 yards gain to the Navy30 (#42 E.Walton; #17 J.Hammond)
+play,401862844,33,2,13:21,Navy,14.0,7.0,14.0,7.0,2,3.0,70,2.0,Rush,False,True,-0.5895,0.6494,0.007,(13:26) #8 J.Gutierrez rush middle for 2 yards gain to the Navy32 (#47 N.Nixon; #42 E.Walton)
+play,401862844,34,2,12:47,Navy,14.0,7.0,14.0,7.0,3,1.0,68,2.0,Rush,False,True,0.8897,0.6565,-0.0088,"(12:52) #8 J.Gutierrez rush middle for 2 yards gain to the Navy34 (#29 K.Woolfolk; #42 E.Walton), 1ST DOWN"
+play,401862844,35,2,12:10,Navy,14.0,7.0,14.0,7.0,1,10.0,66,0.0,Pass Incompletion,False,True,-0.9865,0.6477,0.0134,(12:12) #8 J.Gutierrez pass incomplete short left to #84 J.Collins thrown to Army47 broken up by #32 C.Williams
+play,401862844,36,2,12:03,Navy,14.0,7.0,14.0,7.0,2,10.0,66,4.0,Rush,False,True,-0.105,0.6611,-0.0011,(12:10) Shotgun #5 B.Woodson rush right for 4 yards gain to the Navy38 (#29 K.Woolfolk)
+play,401862844,37,2,11:22,Navy,14.0,7.0,14.0,7.0,3,6.0,62,7.0,Pass Reception,False,True,2.1516,0.66,-0.0397,"(11:31) Shotgun #8 J.Gutierrez pass complete short left to #26 M.Barrow caught at Navy42, for 7 yards to the Navy45 (#17 J.Hammond), out of bounds, 1ST DOWN"
+play,401862844,38,2,10:58,Navy,14.0,7.0,14.0,7.0,1,10.0,55,8.0,Rush,False,True,0.9421,0.6203,-0.0215,(11:04) Shotgun #8 J.Gutierrez rush middle for 8 yards gain to the Army47 (#42 E.Walton)
+play,401862844,39,2,10:27,Navy,14.0,7.0,14.0,7.0,2,2.0,47,5.0,Rush,False,True,0.0396,0.5988,-0.0041,"(10:30) #8 J.Gutierrez rush right for 5 yards gain to the Army42 (#47 N.Nixon), 1ST DOWN"
+play,401862844,40,2,9:58,Navy,14.0,7.0,14.0,7.0,1,10.0,42,5.0,Penalty,False,False,,0.5947,0.0285,(09:59) PENALTY Navy False Start (#73 S.Crowley) 5 yards from Army42 to Army47. NO PLAY
+play,401862844,41,2,9:36,Navy,14.0,7.0,14.0,7.0,1,15.0,47,2.0,Rush,False,True,-0.5991,0.6233,0.0131,(09:42) Shotgun #26 M.Barrow rush right for 2 yards gain to the Army45 (#42 E.Walton)
+play,401862844,42,2,8:47,Navy,14.0,7.0,14.0,7.0,2,13.0,45,21.0,Pass Reception,False,True,2.1855,0.6364,-0.0797,"(09:03) #8 J.Gutierrez pass complete deep right to #23 C.Robinson caught at Army24, for 21 yards to the Army24 QB hurried by #99 J.Bousum and #29 K.Woolfolk, out of bounds at Army24, 1ST DOWN"
+play,401862844,43,2,8:43,Navy,14.0,7.0,14.0,7.0,1,10.0,24,16.0,Rush,False,True,0.3618,0.5567,-0.0384,"(08:45) #23 C.Robinson rush right for 16 yards gain to the Army08 (#42 E.Walton), 1ST DOWN"
+play,401862844,44,2,8:11,Navy,14.0,7.0,14.0,7.0,1,8.0,8,2.0,Rush,False,True,-0.2091,0.5183,0.0037,(08:15) Shotgun #8 J.Gutierrez rush right for 2 yards gain to the Army06 (#31 V.Afolabi)
+play,401862844,45,2,7:37,Navy,14.0,7.0,14.0,7.0,2,6.0,6,0.0,Pass Incompletion,False,True,-0.2951,0.522,0.0285,(07:40) Shotgun #8 J.Gutierrez pass incomplete short left to #88 M.Barlow thrown to Army00
+play,401862844,46,2,7:32,Navy,14.0,7.0,14.0,14.0,3,6.0,6,6.0,Passing Touchdown,True,True,2.8238,0.5505,-0.0247,"(07:34) Shotgun #8 J.Gutierrez pass complete short left to #88 M.Barlow caught at Army00, for 6 yards to the Army00 TOUCHDOWN, clock 07:32 #44 N.Bartley kick attempt good (H: #11 J.Carlson, LS: #92 R."
+play,401862844,47,2,7:32,Navy,14.0,14.0,14.0,14.0,1,10.0,65,0.0,Kickoff,False,False,,0.5258,0.0,(07:32) #99 L.Gossett kickoff 65 yards to the Army00 fair catch by #23 L.Benson III at Army00
+play,401862844,48,2,7:19,Army,14.0,14.0,14.0,14.0,1,10.0,75,6.0,Rush,False,True,0.3334,0.5258,0.0016,(07:28) Shotgun #7 G.Nwawuihe rush middle for 6 yards gain to the Army31 (#99 C.Herock; #45 C.Johnson)
+play,401862844,49,2,6:39,Army,14.0,14.0,14.0,14.0,2,4.0,69,10.0,Rush,False,True,1.0854,0.5273,0.0349,"(06:45) Shotgun #1 Z.Mundell rush left for 10 yards gain to the Army41 (#16 G.Sessi), 1ST DOWN"
+play,401862844,50,2,5:44,Army,14.0,14.0,14.0,14.0,1,10.0,59,7.0,Rush,False,True,0.6972,0.5622,0.0151,(05:49) Shotgun #6 B.Luter rush left for 7 yards gain to the Army48 (#99 C.Herock; #22 M.Williams)
+play,401862844,51,2,5:01,Army,14.0,14.0,14.0,14.0,2,3.0,52,10.0,Rush,False,True,0.6669,0.5773,0.0252,"(05:08) Shotgun #6 B.Luter rush middle for 10 yards gain to the Navy42 (#22 M.Williams), 1ST DOWN"
+play,401862844,52,2,4:20,Army,14.0,14.0,14.0,14.0,1,10.0,42,0.0,Pass Incompletion,False,True,-0.9085,0.6026,-0.0222,(04:27) Shotgun #6 B.Luter pass incomplete deep right to #2 A.Self thrown to Navy00
+play,401862844,53,2,4:05,Army,14.0,14.0,14.0,14.0,2,10.0,42,7.0,Rush,False,True,0.4942,0.5804,0.0064,(04:10) Shotgun #7 G.Nwawuihe rush left for 7 yards gain to the Navy35 (#93 A.Lyczek)
+play,401862844,54,2,3:31,Army,14.0,14.0,14.0,14.0,3,3.0,35,4.0,Rush,False,True,0.8673,0.5867,0.0322,"(03:37) #7 G.Nwawuihe rush right for 4 yards gain to the Navy31 (#28 B.Allen), 1ST DOWN"
+play,401862844,55,2,2:51,Army,14.0,14.0,14.0,14.0,1,10.0,31,3.0,Rush,False,True,-0.1808,0.6189,-0.0132,(02:55) Shotgun #3 C.Hellums rush middle for 3 yards gain to the Navy28 (#94 X.Arrington)
+play,401862844,56,2,2:14,Army,14.0,14.0,14.0,14.0,2,7.0,28,5.0,Rush,False,True,0.07,0.6057,-0.0103,(02:20) Shotgun #3 C.Hellums rush middle for 5 yards gain to the Navy23 (#39 J.Grant)
+play,401862844,57,2,1:13,Army,14.0,14.0,14.0,14.0,3,2.0,23,1.0,Rush,False,True,-0.5117,0.5954,0.0,Shotgun #7 G.Nwawuihe rush middle for 1 yard gain to the Navy22 (#13 C.Robinson)
+play,401862844,58,2,1:12,Army,14.0,14.0,14.0,14.0,3,2.0,23,5.0,Penalty,False,False,,0.5954,-0.0651,PENALTY Army False Start 5 yards from Navy22 to Navy27. NO PLAY
+play,401862844,59,2,1:12,Army,14.0,14.0,17.0,14.0,4,6.0,27,44.0,Field Goal Good,True,False,,0.5302,0.0978,D. Jones 44 yd FG GOOD
+play,401862844,60,2,1:03,Army,17.0,14.0,14.0,14.0,0,0.0,65,29.0,Fumble Recovery (Own),False,True,,0.6281,-0.2806,"(01:03) #95 D.Jones kickoff 64 yards to the Navy01 #10 N.Bell return 4 yards to the Navy01 fumbled by #10 N.Bell at Navy01 recovered by Navy #10 N.Bell at Navy05 (#95 D.Jones), out of bounds"
+play,401862844,61,2,0:57,Navy,14.0,14.0,17.0,14.0,1,10.0,70,4.0,Rush,False,True,-0.1399,0.3475,0.26,(01:03) Shotgun #8 J.Gutierrez rush right for 4 yards gain to the Navy34 (#15 Z.Tallman; #52 K.Harris-Miller)
+play,401862844,62,2,0:38,Navy,17.0,14.0,17.0,14.0,2,6.0,66,15.0,Pass Reception,False,True,1.9093,0.6075,-0.0334,"(00:38) Shotgun #8 J.Gutierrez pass complete short middle to #26 M.Barrow caught at Navy49, for 15 yards to the Navy49 (#13 C.Williams), 1ST DOWN"
+play,401862844,63,2,0:33,Navy,17.0,14.0,17.0,14.0,1,10.0,51,0.0,Pass Incompletion,False,True,-1.1302,0.5741,0.0234,(00:34) Shotgun #8 J.Gutierrez pass incomplete short left to #88 M.Barlow thrown to Army40 broken up by #6 J.Porter
+play,401862844,64,2,0:28,Navy,17.0,14.0,17.0,14.0,2,10.0,51,0.0,Pass Incompletion,False,True,-1.0057,0.5975,0.0437,(00:28) Shotgun #8 J.Gutierrez pass incomplete short right to #84 J.Collins thrown to Army45 broken up by #7 J.Mayes
+play,401862844,65,2,0:21,Navy,17.0,14.0,17.0,14.0,3,10.0,51,8.0,Rush,False,True,0.6771,0.6411,-0.0007,"(00:26) Shotgun #8 J.Gutierrez rush left for 8 yards gain to the Army43 (#6 J.Porter; #15 Z.Tallman), out of bounds"
+play,401862844,66,2,0:18,Navy,17.0,14.0,17.0,14.0,4,2.0,43,3.0,Rush,False,True,2.1932,0.6404,-0.0955,"(00:18) Shotgun #8 J.Gutierrez rush middle for 3 yards gain to the Army40 (#32 C.Williams), 1ST DOWN"
+play,401862844,67,2,0:16,Navy,17.0,14.0,17.0,14.0,1,10.0,40,0.0,Pass Incompletion,False,True,-0.8458,0.545,0.0162,"(00:15) Shotgun #8 J.Gutierrez pass incomplete, Spike"
+play,401862844,68,2,0:07,Navy,17.0,14.0,17.0,14.0,2,10.0,40,0.0,Pass Incompletion,False,True,-1.0264,0.5611,0.045,(00:16) Shotgun #8 J.Gutierrez pass incomplete deep right to #23 C.Robinson thrown to Army12 QB hurried by #96 D.Stowers and #42 E.Walton
+play,401862844,69,2,0:02,Navy,17.0,14.0,17.0,14.0,3,10.0,40,4.0,Pass Reception,False,True,-0.1656,0.6061,0.0277,"(00:07) Shotgun #8 J.Gutierrez pass complete short left to #26 M.Barrow caught at Army36, for 4 yards to the Army36, End Of Play"
+play,401862844,70,2,0:00,Navy,17.0,14.0,17.0,17.0,4,6.0,36,53.0,Field Goal Good,True,False,,0.6338,-0.2714,Nolan Bartley 53 Yd Field Goal 
+play,401862844,71,3,14:52,Army,17.0,17.0,17.0,17.0,1,10.0,65,32.0,Kickoff,False,False,,0.3624,0.0,(15:00) #95 D.Jones kickoff 65 yards to the Navy00 #10 N.Bell return 32 yards to the Navy32 (#9 R.Houston)
+play,401862844,72,3,14:46,Navy,17.0,17.0,17.0,17.0,1,10.0,68,2.0,Rush,False,True,-0.5837,0.3624,0.0137,(14:53) No Huddle-Shotgun #26 M.Barrow rush left for 2 yards gain to the Navy34 (#32 C.Williams)
+play,401862844,73,3,14:04,Navy,17.0,17.0,17.0,24.0,2,8.0,66,66.0,Passing Touchdown,True,True,6.103,0.3761,-0.0807,Casey Smith 66 Yd pass from Jackson Gutierrez (Nolan Bartley Kick)
+play,401862844,74,3,14:04,Navy,17.0,24.0,17.0,24.0,1,10.0,65,0.0,Kickoff,False,False,,0.2954,0.0,(14:04) #99 L.Gossett kickoff 65 yards to the Army00 fair catch by #23 L.Benson III at Army00
+play,401862844,75,3,13:57,Army,17.0,24.0,17.0,24.0,1,10.0,75,2.0,Rush,False,True,-0.4526,0.2954,-0.0072,(14:04) #3 C.Hellums rush right for 2 yards gain to the Army27 (#58 C.Cauley; #13 C.Robinson)
+play,401862844,76,3,13:15,Army,17.0,24.0,17.0,24.0,2,8.0,73,2.0,Rush,False,True,-0.3126,0.2883,-0.0122,(13:19) Shotgun #27 S.Howard rush right for 2 yards gain to the Army29 (#22 M.Williams; #58 C.Cauley)
+play,401862844,77,3,12:27,Army,17.0,24.0,17.0,24.0,3,6.0,71,2.0,Rush,False,True,-0.2072,0.2761,-0.0175,(12:36) Shotgun #7 G.Nwawuihe rush middle for 2 yards gain to the Army31 (#58 C.Cauley; #45 C.Johnson)
+play,401862844,78,3,11:49,Army,17.0,24.0,17.0,24.0,4,4.0,69,8.0,Punt Return,False,False,,0.2586,-0.0797,(11:57) #46 J.Wagenseller punt 54 yards to the Navy15 #23 C.Robinson return 8 yards to the Navy23 (#16 D.Moss)
+play,401862844,79,3,11:42,Navy,17.0,24.0,17.0,24.0,1,10.0,77,4.0,Rush,False,True,-0.1037,0.1789,0.002,(11:47) Shotgun #8 J.Gutierrez rush middle for 4 yards gain to the Navy27 (#52 K.Harris-Miller)
+play,401862844,80,3,11:09,Navy,17.0,24.0,17.0,24.0,2,6.0,73,7.0,Rush,False,True,0.9773,0.1809,-0.0062,"(11:14) Shotgun #8 J.Gutierrez rush middle for 7 yards gain to the Navy34 (#6 J.Porter), 1ST DOWN"
+play,401862844,81,3,10:35,Navy,17.0,24.0,17.0,24.0,1,10.0,66,4.0,Rush,False,True,-0.1564,0.1747,-0.0222,(10:41) Shotgun #8 J.Gutierrez rush middle for 4 yards gain to the Navy38 (#13 C.Williams; #50 D.Miller)
+play,401862844,82,3,9:56,Navy,17.0,24.0,17.0,24.0,2,6.0,62,1.0,Rush,False,True,-0.7726,0.1525,0.0041,(10:02) #26 M.Barrow rush right for 1 yard gain to the Navy39 (#7 J.Mayes)
+play,401862844,83,3,9:10,Navy,17.0,24.0,17.0,24.0,3,5.0,61,5.0,Pass Reception,False,True,1.8956,0.1566,-0.0141,"(09:22) Shotgun #8 J.Gutierrez pass complete short left to #81 C.Smith caught at Navy44, for 5 yards to the Navy44, End Of Play, 1ST DOWN. #15 Z.Tallman injured on the play"
+play,401862844,84,3,8:53,Navy,17.0,24.0,17.0,24.0,1,10.0,56,20.0,Pass Reception,False,True,1.3594,0.1425,-0.0231,"(08:59) No Huddle-Shotgun #8 J.Gutierrez pass complete short right to #88 M.Barlow caught at Army45, for 20 yards to the Army36 (#10 C.Searight), 1ST DOWN"
+play,401862844,85,3,8:25,Navy,17.0,24.0,17.0,24.0,1,10.0,36,5.0,Penalty,False,False,,0.1194,0.0091,(08:30) PENALTY Navy Illegal Snap (#69 C.Nichols) 5 yards from Army36 to Army41. NO PLAY
+play,401862844,86,3,7:27,Navy,17.0,24.0,17.0,24.0,2,10.0,36,7.0,Rush,False,True,0.4062,0.1286,-0.0132,(07:33) Shotgun #23 C.Robinson rush middle for 7 yards gain to the Army29 (#32 C.Williams)
+play,401862844,87,3,6:43,Navy,17.0,24.0,17.0,24.0,3,3.0,29,2.0,Rush,False,True,-0.4655,0.1154,0.0022,(06:49) Shotgun #26 M.Barrow rush left for 2 yards gain to the Army27 (#13 C.Williams; #32 C.Williams)
+play,401862844,88,3,5:58,Navy,17.0,24.0,17.0,24.0,4,1.0,27,0.0,Rush,False,True,-4.2756,0.1176,0.1481,"(06:05) #8 J.Gutierrez rush right for 0 yards to the Army27 (#29 K.Woolfolk; #48 B.Banks), TURNOVER ON DOWNS"
+play,401862844,89,3,5:35,Army,17.0,24.0,17.0,24.0,1,10.0,73,-2.0,Sack,False,True,-0.9689,0.2656,-0.0405,"(05:49) Shotgun #3 C.Hellums sacked for loss of 3 yards to the Army24 (#94 X.Arrington, #45 C.Johnson)"
+play,401862844,90,3,4:56,Army,17.0,24.0,17.0,24.0,2,13.0,76,2.0,Rush,False,True,-0.1582,0.2252,0.0,(05:03) Shotgun #6 B.Luter rush middle for 2 yards gain to the Army26 (#58 C.Cauley)
+play,401862844,91,3,4:03,Army,17.0,24.0,17.0,24.0,3,11.0,74,11.0,Pass Reception,False,True,2.089,0.2252,0.0533,"(04:14) Shotgun #3 C.Hellums pass complete short left to #44 P.Poloskey caught at Army37, for 11 yards to the Army37 (#18 W.Miller), 1ST DOWN"
+play,401862844,92,3,3:30,Army,17.0,24.0,17.0,24.0,1,10.0,63,8.0,Rush,False,True,1.036,0.2784,0.0499,(03:39) #7 G.Nwawuihe rush left for 8 yards gain to the Army45 (#18 W.Miller; #22 M.Williams)
+play,401862844,93,3,2:50,Army,17.0,24.0,17.0,24.0,2,2.0,55,0.0,Rush,False,True,-1.3609,0.3283,-0.0227,(02:55) #7 G.Nwawuihe rush middle for 0 yards to the Army45 (#58 C.Cauley)
+play,401862844,94,3,2:10,Army,17.0,24.0,17.0,24.0,3,2.0,55,0.0,Rush,False,True,-0.9738,0.3056,-0.0409,(02:15) Shotgun #3 C.Hellums rush middle for 0 yards to the Army45 (#58 C.Cauley; #94 X.Arrington)
+play,401862844,95,3,1:26,Army,17.0,24.0,17.0,24.0,4,2.0,55,3.0,Rush,False,True,2.3411,0.2647,0.0239,"(01:33) Shotgun #3 C.Hellums rush middle for 3 yards gain to the Army48 (#58 C.Cauley), 1ST DOWN"
+play,401862844,96,3,0:46,Army,17.0,24.0,17.0,24.0,1,10.0,52,29.0,Rush,False,True,1.3441,0.2886,0.0574,"(00:54) Shotgun #6 B.Luter rush middle for 29 yards gain to the Navy23 (#56 M.Parker), 1ST DOWN"
+play,401862844,97,3,0:06,Army,17.0,24.0,17.0,24.0,1,10.0,23,7.0,Rush,False,True,0.3213,0.346,0.0089,(00:06) Shotgun #6 B.Luter rush right for 7 yards gain to the Navy16 (#16 G.Sessi)
+play,401862844,98,4,14:53,Army,17.0,24.0,24.0,24.0,2,3.0,16,16.0,Passing Touchdown,True,True,2.3427,0.3549,0.0101,"(15:00) #3 C.Hellums pass complete short left to #5 N.Dolbin caught at Navy00, for 16 yards to the Navy00 TOUCHDOWN, clock 14:53, 1ST DOWN #95 D.Jones kick attempt good (H: #98 M.Faulk, LS: #55 O.Walt"
+play,401862844,99,4,14:46,Army,24.0,24.0,24.0,24.0,1,10.0,65,24.0,Kickoff,False,False,,0.365,0.0,(14:53) #95 D.Jones kickoff 59 yards to the Navy06 #10 N.Bell return 46 yards to the Army48 (#10 C.Searight) PENALTY Navy Holding (#47 H.Beacham) 10 yards from Navy30 to Navy20
+play,401862844,100,4,14:39,Navy,24.0,24.0,24.0,24.0,1,10.0,80,11.0,Rush,False,True,0.7788,0.365,-0.0197,"(14:43) No Huddle-Shotgun #8 J.Gutierrez rush middle for 11 yards gain to the Navy31 (#32 C.Williams), 1ST DOWN"
+play,401862844,101,4,14:07,Navy,24.0,24.0,24.0,24.0,1,10.0,69,8.0,Rush,False,True,1.0103,0.3453,-0.0272,(14:13) Shotgun #8 J.Gutierrez rush right for 8 yards gain to the Navy39 (#15 Z.Tallman)
+play,401862844,102,4,13:28,Navy,24.0,24.0,24.0,24.0,2,2.0,61,2.0,Rush,False,True,-0.062,0.3181,-0.014,"(13:37) #34 J.Jones rush middle for 2 yards gain to the Navy41 (#6 J.Porter; #50 D.Miller), 1ST DOWN"
+play,401862844,103,4,12:55,Navy,24.0,24.0,24.0,24.0,1,10.0,59,4.0,Rush,False,True,-0.1673,0.3041,0.0133,(13:00) Shotgun #8 J.Gutierrez rush middle for 4 yards gain to the Navy45 (#15 Z.Tallman; #56 N.Buchys)
+play,401862844,104,4,12:21,Navy,24.0,24.0,24.0,24.0,2,6.0,55,8.0,Rush,False,True,1.2131,0.3174,-0.0142,"(12:26) #26 M.Barrow rush right for 8 yards gain to the Army47 (#99 J.Bousum; #15 Z.Tallman), 1ST DOWN"
+play,401862844,105,4,11:51,Navy,24.0,24.0,24.0,24.0,1,10.0,47,15.0,Penalty,False,False,,0.3032,0.0562,(11:51) #8 J.Gutierrez rush middle for 9 yards gain to the Army38 (#47 N.Nixon) PENALTY Navy Chop Block (#56 M.Parker) 15 yards from Army47 to Navy38. NO PLAY
+play,401862844,106,4,11:13,Navy,24.0,24.0,24.0,24.0,1,25.0,62,5.0,Pass Reception,False,True,0.028,0.3594,0.007,"(11:30) Shotgun #8 J.Gutierrez pass complete short middle to #84 J.Collins caught at Navy43, for 5 yards to the Navy43 (#52 K.Harris-Miller)"
+play,401862844,107,4,10:48,Navy,24.0,24.0,24.0,24.0,2,20.0,57,4.0,Rush,False,True,-0.0902,0.3664,0.0239,(10:52) Shotgun #8 J.Gutierrez rush middle for 4 yards gain to the Navy47 (#52 K.Harris-Miller; #31 V.Afolabi)
+play,401862844,108,4,10:05,Navy,24.0,24.0,24.0,24.0,3,16.0,53,0.0,Fumble Recovery (Opponent),False,True,-4.0865,0.3903,0.2333,"(10:10) Shotgun #8 J.Gutierrez sacked for loss of 6 yards to the Navy41 (#99 J.Bousum), fumble by #8 J.Gutierrez recovered by Army #99 J.Bousum at Navy41, End Of Play"
+play,401862844,109,4,9:57,Army,24.0,24.0,24.0,24.0,1,10.0,41,14.0,Rush,False,True,0.4992,0.6236,0.022,"(10:03) Shotgun #6 B.Luter rush middle for 14 yards gain to the Navy27 (#18 W.Miller), 1ST DOWN"
+play,401862844,110,4,9:22,Army,24.0,24.0,24.0,24.0,1,10.0,27,3.0,Rush,False,True,-0.1525,0.6455,-0.0177,(09:27) Shotgun #6 B.Luter rush left for 3 yards gain to the Navy24 (#58 C.Cauley)
+play,401862844,111,4,8:38,Army,24.0,24.0,24.0,24.0,2,7.0,24,4.0,Rush,False,True,-0.0515,0.6278,-0.0073,(08:45) Shotgun #6 B.Luter rush left for 4 yards gain to the Navy20 (#53 M.Bleazard)
+play,401862844,112,4,7:58,Army,24.0,24.0,24.0,24.0,3,3.0,20,-1.0,Rush,False,True,-0.7452,0.6205,-0.0828,(08:05) #6 B.Luter rush right for 1 yard loss to the Navy21 (#94 X.Arrington; #18 W.Miller)
+play,401862844,113,4,7:26,Army,24.0,24.0,27.0,24.0,4,4.0,21,38.0,Field Goal Good,True,False,,0.5377,0.1166,"(07:29) #95 D.Jones field goal attempt from 38 yards GOOD (H: #98 M.Faulk, LS: #55 O.Walter), clock 07:26"
+play,401862844,114,4,7:21,Army,27.0,24.0,27.0,24.0,1,10.0,65,26.0,Kickoff,False,False,,0.6543,0.0,(07:26) #95 D.Jones kickoff 59 yards to the Navy06 #34 J.Jones return 26 yards to the Navy32 (#10 C.Searight)
+play,401862844,115,4,7:13,Navy,27.0,24.0,27.0,24.0,1,10.0,68,2.0,Rush,False,True,-0.5837,0.6543,0.0098,(07:18) No Huddle-Shotgun #26 M.Barrow rush left for 2 yards gain to the Navy34 (#47 N.Nixon; #96 D.Stowers)
+play,401862844,116,4,6:44,Navy,27.0,24.0,27.0,24.0,2,8.0,66,0.0,Pass Incompletion,False,True,-0.6779,0.6642,0.0388,(06:46) Shotgun #8 J.Gutierrez pass incomplete short right to #81 C.Smith thrown to Navy37 broken up by #99 J.Bousum
+play,401862844,117,4,6:37,Navy,27.0,24.0,27.0,24.0,3,8.0,66,0.0,Pass Incompletion,False,True,-0.344,0.703,0.0472,(06:44) Shotgun #8 J.Gutierrez pass incomplete deep right to #81 C.Smith thrown to Army45
+play,401862844,118,4,6:22,Navy,27.0,24.0,27.0,24.0,4,8.0,66,0.0,Punt,False,False,,0.7502,-0.0057,(06:35) #11 J.Carlson punt 50 yards to the Army16
+play,401862844,119,4,6:14,Army,27.0,24.0,27.0,24.0,1,10.0,84,4.0,Rush,False,True,-0.07,0.7445,-0.0024,(06:19) Shotgun #7 G.Nwawuihe rush middle for 4 yards gain to the Army20 (#22 M.Williams)
+play,401862844,120,4,5:32,Army,27.0,24.0,27.0,24.0,2,6.0,80,5.0,Rush,False,True,0.0758,0.7421,0.0273,(05:37) Shotgun #6 B.Luter rush middle for 5 yards gain to the Army25 (#13 C.Robinson)
+play,401862844,121,4,4:46,Army,27.0,24.0,27.0,24.0,3,1.0,75,0.0,Rush,False,True,-0.4689,0.7694,-0.0601,(04:51) Shotgun #6 B.Luter rush right for 0 yards to the Army25 (#56 M.Parker; #93 A.Lyczek)
+play,401862844,122,4,4:16,Army,27.0,24.0,27.0,24.0,4,1.0,75,26.0,Rush,False,True,3.2802,0.7093,0.1719,"(04:18) Shotgun #6 B.Luter rush right for 26 yards gain to the Navy49 (#13 C.Robinson; #45 C.Johnson), 1ST DOWN"
+play,401862844,123,4,3:29,Army,27.0,24.0,27.0,24.0,1,10.0,49,7.0,Rush,False,True,0.575,0.8812,0.0154,(03:38) Shotgun #7 G.Nwawuihe rush right for 7 yards gain to the Navy42 (#13 C.Robinson; #58 C.Cauley)
+play,401862844,124,4,2:56,Army,27.0,24.0,27.0,24.0,2,3.0,42,4.0,Rush,False,True,0.0927,0.8965,0.0115,"(03:01) Shotgun #3 C.Hellums rush right for 4 yards gain to the Navy38 (#58 C.Cauley; #95 G.Willis), 1ST DOWN"
+play,401862844,125,4,2:13,Army,27.0,24.0,27.0,24.0,1,10.0,38,5.0,Rush,False,True,0.0848,0.908,0.0131,(02:20) Shotgun #3 C.Hellums rush middle for 5 yards gain to the Navy33 (#16 G.Sessi)
+play,401862844,126,4,1:52,Army,27.0,24.0,27.0,24.0,2,5.0,33,4.0,Rush,False,True,-0.0786,0.9211,-0.0043,(01:58) Shotgun #6 B.Luter rush middle for 4 yards gain to the Navy29 (#58 C.Cauley; #22 M.Williams)
+play,401862844,127,4,1:13,Army,27.0,24.0,27.0,24.0,3,1.0,29,0.0,Rush,False,True,-0.8561,0.9169,0.032,(01:16) #6 B.Luter rush middle for 0 yards to the Navy29 (#93 A.Lyczek)
+play,401862844,128,4,1:10,Army,27.0,24.0,27.0,24.0,4,1.0,29,2.0,Rush,False,True,1.2032,0.9489,0.0323,"(01:13) Shotgun #6 B.Luter rush middle for 2 yards gain to the Navy27 (#97 M.Reyes; #45 C.Johnson), 1ST DOWN"
+play,401862844,129,4,1:07,Army,27.0,24.0,27.0,24.0,1,10.0,27,-2.0,Rush,False,False,-0.745,0.9812,0.0048,(01:06) Kneel down by #3 C.Hellums at Navy29 for loss of 2 yards
+play,401862844,130,4,1:01,Army,27.0,24.0,27.0,24.0,2,12.0,29,-2.0,Rush,False,False,-1.1838,0.986,-0.0014,(01:07) Kneel down by #3 C.Hellums at Navy31 for loss of 2 yards
+play,401862844,131,4,0:33,Army,27.0,24.0,27.0,24.0,3,14.0,31,-2.0,Rush,False,False,-1.3772,0.9846,0.0154,(00:33) Kneel down by #3 C.Hellums at Navy33 for loss of 2 yards
