@@ -4311,6 +4311,158 @@ play,401874422,155,4,0:27,UCF,17.0,3.0,24.0,3.0,3,8.0,63,63.0,Passing Touchdown,
 play,401874422,156,4,0:15,UCF,24.0,3.0,24.0,3.0,1,10.0,65,32.0,Kickoff,False,False,,0.9978,0.0,(00:21) #15 W.Stone kickoff 65 yards to the MIN00 #89 Q.Hendryx return 32 yards to the MIN32 (#15 W.Stone) PENALTY UCF Horse Collar Tackle (#15 W.Stone) 15 yards from MIN32 to MIN47
 play,401874422,157,4,0:05,Minnesota,24.0,3.0,24.0,3.0,1,10.0,53,12.0,Rush,False,True,0.8548,0.9978,-0.0003,"(00:10) No Huddle-Shotgun #23 T.Thomas rush right for 12 yards gain to the UCF41 (#34 J.Culbreath; #55 N.Mercer), 1ST DOWN"
 play,401874422,158,4,0:05,Minnesota,24.0,3.0,24.0,3.0,1,10.0,41,1.0,Rush,False,True,-0.6718,0.9975,0.0025,(00:05) No Huddle-Shotgun #23 T.Thomas rush right for 1 yard gain to the UCF40 (#10 S.Edwards; #99 T.Collins)
+drive,401874423,1,1,,Virginia Tech,0.0,,,,3,,75,9.0,,,,,,,Punt
+drive,401874423,2,1,,Army,7.0,,,,8,,80,80.0,,,,,,,TD
+drive,401874423,3,1,,Virginia Tech,0.0,,,,7,,69,69.0,,,,,,,End of half
+drive,401874423,4,1,,Army,7.0,,,,12,,75,75.0,,,,,,,TD
+drive,401874423,5,2,,Virginia Tech,0.0,,,,3,,81,21.0,,,,,,,Interception
+drive,401874423,6,2,,Army,7.0,,,,10,,72,72.0,,,,,,,TD
+drive,401874423,7,2,,Virginia Tech,3.0,,,,7,,79,50.0,,,,,,,FG
+drive,401874423,8,2,,Army,0.0,,,,3,,75,8.0,,,,,,,Punt
+drive,401874423,9,2,,Army,6.0,,,,3,,4,4.0,,,,,,,TD
+drive,401874423,10,2,,Army,0.0,,,,1,,1,0.0,,,,,,,End of half
+drive,401874423,11,3,,Army,0.0,,,,3,,72,8.0,,,,,,,Punt
+drive,401874423,12,3,,Virginia Tech,0.0,,,,5,,94,11.0,,,,,,,Punt
+drive,401874423,13,3,,Army,7.0,,,,4,,50,50.0,,,,,,,TD
+drive,401874423,14,3,,Virginia Tech,0.0,,,,8,,54,37.0,,,,,,,Downs
+drive,401874423,15,3,,Army,0.0,,,,9,,83,35.0,,,,,,,Punt
+drive,401874423,16,4,,Virginia Tech,0.0,,,,4,,92,9.0,,,,,,,Punt
+drive,401874423,17,4,,Virginia Tech,0.0,,,,4,,29,-1.0,,,,,,,Downs
+drive,401874423,18,4,,Army,0.0,,,,5,,70,23.0,,,,,,,Downs
+drive,401874423,19,4,,Virginia Tech,6.0,,,,3,,53,53.0,,,,,,,TD
+drive,401874423,20,4,,Army,0.0,,,,8,,44,39.0,,,,,,,End of half
+play,401874423,0,1,15:00,Army,0.0,0.0,0.0,0.0,1,10.0,65,0.0,Kickoff,False,False,,0.5351,0.0,(15:00) #95 D.Jones kickoff 40 yards to the VT25 fair catch by at VT25
+play,401874423,1,1,14:51,Virginia Tech,0.0,0.0,0.0,0.0,1,10.0,75,1.0,Pass Reception,False,True,-0.5875,0.5351,-0.0037,"(14:59) Shotgun #17 E.Grunkemeyer pass complete short left to #3 Q.Brown caught at VT21, for 1 yard to the VT26 (#42 E.Walton; #13 C.Williams)"
+play,401874423,2,1,14:31,Virginia Tech,0.0,0.0,0.0,0.0,2,9.0,74,5.0,Pass Reception,False,True,0.0527,0.5314,-0.0066,"(14:38) No Huddle-Shotgun #17 E.Grunkemeyer pass complete short right to #3 Q.Brown caught at VT25, for 5 yards to the VT31 (#10 C.Searight)"
+play,401874423,3,1,14:01,Virginia Tech,0.0,0.0,0.0,0.0,3,4.0,69,3.0,Rush,False,True,-0.1889,0.5248,-0.0114,(14:08) Shotgun #17 E.Grunkemeyer rush middle for 3 yards gain to the VT34 (#96 D.Stowers; #52 K.Harris-Miller)
+play,401874423,4,1,13:21,Virginia Tech,0.0,0.0,0.0,0.0,4,1.0,66,0.0,Punt,False,False,,0.5134,-0.0011,(13:25) #95 N.Totten punt 46 yards to the Army20 fair catch by #23 L.Benson III at Army20
+play,401874423,5,1,13:10,Army,0.0,0.0,0.0,0.0,1,10.0,80,60.0,Rush,False,True,3.7681,0.5123,-0.0861,"(13:20) #7 G.Nwawuihe rush right for 60 yards gain to the VT20 (#5 J.Clarke), out of bounds, 1ST DOWN"
+play,401874423,6,1,12:34,Army,0.0,0.0,0.0,0.0,1,10.0,20,2.0,Rush,False,True,-0.2053,0.4262,0.0221,"(12:42) #3 C.Hellums rush middle for 2 yards gain to the VT18 (#30 C.Jones, Jr.; #34 C.Harris)"
+play,401874423,7,1,11:45,Army,0.0,0.0,0.0,0.0,2,8.0,18,2.0,Rush,False,True,-0.2183,0.4483,0.028,(11:54) Shotgun #7 G.Nwawuihe rush middle for 2 yards gain to the VT16 (#34 C.Harris; #45 E.Mensah)
+play,401874423,8,1,11:02,Army,0.0,0.0,0.0,0.0,3,6.0,16,2.0,Rush,False,True,-0.2671,0.4764,0.041,(11:10) Shotgun #3 C.Hellums rush middle for 2 yards gain to the VT14 (#94 E.Fall; #3 K.Spencer)
+play,401874423,9,1,10:17,Army,0.0,0.0,0.0,0.0,4,4.0,14,5.0,Rush,False,True,0.8844,0.5174,-0.1013,"(10:25) #3 C.Hellums rush right for 5 yards gain to the VT09 (#31 J.Abbey), 1ST DOWN"
+play,401874423,10,1,9:34,Army,0.0,0.0,0.0,0.0,1,9.0,9,5.0,Rush,False,True,0.0903,0.4161,-0.0082,(09:44) Shotgun #3 C.Hellums rush middle for 5 yards gain to the VT04 (#5 J.Clarke)
+play,401874423,11,1,8:47,Army,0.0,0.0,0.0,0.0,2,4.0,4,3.0,Pass Reception,False,True,-0.1201,0.4079,0.0234,"(08:57) Shotgun #3 C.Hellums pass complete short middle to #1 Z.Mundell caught at VT06, for 3 yards to the VT01 (#94 E.Fall)"
+play,401874423,12,1,8:17,Army,0.0,0.0,0.0,7.0,3,1.0,1,1.0,Rushing Touchdown,True,True,2.454,0.4313,0.1128,"(08:17) #3 C.Hellums rush middle for 1 yard gain to the VT00 TOUCHDOWN, clock 08:17 #95 D.Jones kick attempt good (H: #98 M.Faulk, LS: #55 O.Walter)"
+play,401874423,13,1,8:17,Army,0.0,7.0,7.0,7.0,1,10.0,65,0.0,Kickoff,False,False,,0.5441,0.0,"(08:17) #95 D.Jones kickoff 34 yards to the VT31 muffed by Virginia Tech at VT31 recovered by VT #13 J.Hairston at VT31, End Of Play"
+play,401874423,14,1,8:10,Virginia Tech,7.0,7.0,0.0,7.0,1,10.0,69,10.0,Rush,False,True,0.9483,0.5441,-0.1296,"(08:12) Shotgun #16 J.Overton, Jr. rush left for 10 yards gain to the VT41 (#50 D.Miller; #32 C.Williams), out of bounds, 1ST DOWN"
+play,401874423,15,1,7:34,Virginia Tech,0.0,7.0,0.0,7.0,1,10.0,59,16.0,Rush,False,True,1.3066,0.4144,0.0188,"(07:42) Shotgun #16 J.Overton, Jr. rush middle for 16 yards gain to the Army43 (#99 J.Bousum; #50 D.Miller), 1ST DOWN"
+play,401874423,16,1,6:54,Virginia Tech,0.0,7.0,0.0,7.0,1,10.0,43,4.0,Rush,False,True,-0.1056,0.4332,0.0017,"(07:00) Shotgun #16 J.Overton, Jr. rush middle for 4 yards gain to the Army39 (#47 N.Nixon)"
+play,401874423,17,1,6:15,Virginia Tech,0.0,7.0,0.0,7.0,2,6.0,39,11.0,Rush,False,True,0.6939,0.4349,0.0286,"(06:22) Shotgun #16 J.Overton, Jr. rush right for 11 yards gain to the Army28 (#13 C.Williams), 1ST DOWN"
+play,401874423,18,1,5:36,Virginia Tech,0.0,7.0,0.0,7.0,1,10.0,28,4.0,Rush,False,True,-0.0432,0.4636,-0.0074,(05:40) Shotgun #26 M.Mickens rush middle for 4 yards gain to the Army24 (#96 D.Stowers)
+play,401874423,19,1,5:05,Virginia Tech,0.0,7.0,0.0,7.0,2,6.0,24,17.0,Pass Reception,False,True,0.6105,0.4561,0.0498,"(05:11) Shotgun #17 E.Grunkemeyer pass complete short right to #85 L.Reynolds caught at Army22, for 17 yards to the Army07 (#32 C.Williams), 1ST DOWN"
+play,401874423,20,1,4:49,Virginia Tech,0.0,7.0,7.0,7.0,1,7.0,7,7.0,Rushing Touchdown,True,True,2.1968,0.5059,0.0027,"(04:49) No Huddle-Shotgun #16 J.Overton, Jr. rush middle for 7 yards gain to the Army00 TOUCHDOWN, clock 04:49 #17 J.Love kick attempt good (H: #95 N.Totten, LS: #96 C.Epling)"
+play,401874423,21,1,4:49,Virginia Tech,7.0,7.0,7.0,7.0,1,10.0,65,0.0,Kickoff,False,False,,0.5086,0.0,"(04:49) #93 C.Byrd kickoff 65 yards to the Army00, Touchback"
+play,401874423,22,1,4:38,Army,7.0,7.0,7.0,7.0,1,10.0,75,0.0,Rush,False,True,-0.703,0.5086,0.0123,"(04:47) #7 G.Nwawuihe rush middle for 0 yards to the Army25 (#56 D.Jennings; #20 C.Chadwick, Jr.)"
+play,401874423,23,1,4:02,Army,7.0,7.0,7.0,7.0,2,10.0,75,1.0,Rush,False,True,-0.2928,0.521,0.0295,(04:06) Shotgun #7 G.Nwawuihe rush middle for 1 yard gain to the Army26 (#56 D.Jennings; #45 E.Mensah)
+play,401874423,24,1,3:19,Army,7.0,7.0,7.0,7.0,3,9.0,74,8.0,Rush,False,True,0.2721,0.5504,-0.0004,(03:28) Shotgun #1 Z.Mundell rush right for 8 yards gain to the Army34 (#1 T.Flowers; #5 J.Clarke)
+play,401874423,25,1,2:43,Army,7.0,7.0,7.0,7.0,4,1.0,66,4.0,Rush,False,True,1.8484,0.55,-0.0673,"(02:47) #3 C.Hellums rush middle for 4 yards gain to the Army38 (#3 K.Spencer), 1ST DOWN"
+play,401874423,26,1,1:47,Army,7.0,7.0,7.0,7.0,1,10.0,62,12.0,Rush,False,True,1.1116,0.4828,-0.0304,"(01:59) #6 B.Luter rush middle for 12 yards gain to the Army50 (#3 K.Spencer; #37 M.Williams), 1ST DOWN"
+play,401874423,27,1,1:10,Army,7.0,7.0,7.0,7.0,1,10.0,50,20.0,Rush,False,True,1.0272,0.4523,-0.0107,"(01:17) Shotgun #6 B.Luter rush middle for 20 yards gain to the VT30 (#1 T.Flowers), 1ST DOWN"
+play,401874423,28,1,0:36,Army,7.0,7.0,7.0,7.0,1,10.0,30,4.0,Rush,False,True,-0.0492,0.4417,0.0065,(00:36) #7 G.Nwawuihe rush middle for 4 yards gain to the VT26 (#44 B.Clatterbaugh)
+play,401874423,29,2,14:53,Army,7.0,7.0,7.0,7.0,2,6.0,26,7.0,Rush,False,True,0.259,0.4482,-0.0197,"(14:58) #3 C.Hellums rush middle for 7 yards gain to the VT19 (#1 T.Flowers), 1ST DOWN"
+play,401874423,30,2,14:11,Army,7.0,7.0,7.0,7.0,1,10.0,19,4.0,Rush,False,True,-0.0245,0.4285,-0.0011,"(14:17) #33 J.Rendina rush middle for 4 yards gain to the VT15 (#30 C.Jones, Jr.)"
+play,401874423,31,2,13:30,Army,7.0,7.0,7.0,7.0,2,6.0,15,2.0,Rush,False,True,-0.2094,0.4275,0.0212,"(13:34) #6 B.Luter rush middle for 2 yards gain to the VT13 (#30 C.Jones, Jr.)"
+play,401874423,32,2,12:35,Army,7.0,7.0,7.0,7.0,3,4.0,13,5.0,Rush,False,True,0.5188,0.4486,-0.053,"(12:46) Shotgun #6 B.Luter rush middle for 5 yards gain to the VT08 (#30 C.Jones, Jr.; #45 E.Mensah), 1ST DOWN"
+play,401874423,33,2,11:57,Army,7.0,7.0,7.0,14.0,1,8.0,8,8.0,Rushing Touchdown,True,True,2.3196,0.3957,-0.0544,"(11:58) Shotgun #6 B.Luter rush middle for 8 yards gain to the VT00 TOUCHDOWN, clock 11:57 #95 D.Jones kick attempt good (H: #98 M.Faulk, LS: #55 O.Walter)"
+play,401874423,34,2,11:50,Army,7.0,14.0,7.0,14.0,1,10.0,65,18.0,Kickoff,False,False,,0.3413,0.0,(11:54) #95 D.Jones kickoff 56 yards to the VT09 #4 T.Denmark return 18 yards to the VT27 (#19 J.Moss; #38 B.Fisher)
+play,401874423,35,2,11:47,Virginia Tech,7.0,14.0,7.0,14.0,1,10.0,73,12.0,Penalty,False,False,,0.3413,-0.0487,"(11:47) No Huddle-Shotgun #16 J.Overton, Jr. rush right for 2 yards gain (2) to the VT29 (#7 J.Mayes) PENALTY VT Holding (#13 J.Hairston) 10 yards from VT29 to VT19"
+play,401874423,36,2,10:51,Virginia Tech,7.0,14.0,7.0,14.0,1,18.0,81,15.0,Pass Reception,False,True,1.7062,0.2925,0.0316,"(11:07) No Huddle-Shotgun #17 E.Grunkemeyer pass complete short right to #11 D.Brown caught at VT17, for 15 yards to the VT34 (#48 B.Banks; #7 J.Mayes)"
+play,401874423,37,2,10:30,Virginia Tech,7.0,14.0,7.0,14.0,2,3.0,66,6.0,Rush,False,True,0.542,0.3241,0.037,"(10:36) No Huddle-Shotgun #16 J.Overton, Jr. rush middle for 6 yards gain to the VT40 (#32 C.Williams), 1ST DOWN"
+play,401874423,38,2,9:55,Virginia Tech,7.0,14.0,7.0,14.0,1,10.0,60,0.0,Pass Interception Return,False,True,-6.4791,0.3611,-0.0552,(09:55) No Huddle-Shotgun #17 E.Grunkemeyer pass intercepted by #13 C.Williams at Army28 QB hurried by #48 B.Banks #13 C.Williams return 0 yards to the Army28 (#3 Q.Brown). The previous play is under 
+play,401874423,39,2,9:38,Army,7.0,14.0,7.0,14.0,1,10.0,72,5.0,Rush,False,True,0.0998,0.3059,-0.0002,"(09:44) #7 G.Nwawuihe rush middle for 5 yards gain to the Army33 (#11 D.Smith; #20 C.Chadwick, Jr.)"
+play,401874423,40,2,8:59,Army,7.0,14.0,7.0,14.0,2,5.0,67,5.0,Rush,False,True,0.8029,0.3057,-0.0377,"(09:06) #7 G.Nwawuihe rush middle for 5 yards gain to the Army38 (#1 T.Flowers; #3 K.Spencer), 1ST DOWN"
+play,401874423,41,2,8:21,Army,7.0,14.0,7.0,14.0,1,10.0,62,5.0,Rush,False,True,0.1104,0.2681,-0.0122,(08:26) Shotgun #3 C.Hellums rush middle for 5 yards gain to the Army43 (#3 K.Spencer)
+play,401874423,42,2,7:40,Army,7.0,14.0,7.0,14.0,2,5.0,57,5.0,Rush,False,True,0.8345,0.2558,-0.0055,"(07:44) Shotgun #3 C.Hellums rush middle for 5 yards gain to the Army48 (#3 K.Spencer; #30 C.Jones, Jr.), 1ST DOWN"
+play,401874423,43,2,6:56,Army,7.0,14.0,7.0,14.0,1,10.0,52,3.0,Rush,False,True,-0.4041,0.2503,0.0004,(07:03) #34 C.Smith rush middle for 3 yards gain to the VT49 (#5 J.Clarke; #45 E.Mensah)
+play,401874423,44,2,6:07,Army,7.0,14.0,7.0,14.0,2,7.0,49,3.0,Rush,False,True,-0.4173,0.2508,0.0133,(06:16) #6 B.Luter rush middle for 3 yards gain to the VT46 (#3 K.Spencer; #45 E.Mensah)
+play,401874423,45,2,5:30,Army,7.0,14.0,7.0,14.0,3,4.0,46,3.0,Rush,False,True,-0.4128,0.2641,0.0215,"(05:35) Shotgun #7 G.Nwawuihe rush middle for 3 yards gain to the VT43 (#3 K.Spencer; #30 C.Jones, Jr.)"
+play,401874423,46,2,5:00,Army,7.0,14.0,7.0,14.0,4,1.0,43,5.0,Penalty,False,False,,0.2856,-0.0474,"PENALTY VT Offside (#36 R.Adirika) 5 yards from VT43 to VT38, 1ST DOWN. NO PLAY"
+play,401874423,47,2,4:25,Army,7.0,14.0,7.0,14.0,1,10.0,38,2.0,Rush,False,True,-0.4188,0.2382,0.0115,(04:28) Shotgun #7 G.Nwawuihe rush middle for 2 yards gain to the VT36 (#56 D.Jennings)
+play,401874423,48,2,3:52,Army,7.0,14.0,7.0,14.0,2,8.0,36,3.0,Rush,False,True,-0.3001,0.2497,0.0131,"(03:56) Shotgun #7 G.Nwawuihe rush left for 3 yards gain to the VT33 (#20 C.Chadwick, Jr.)"
+play,401874423,49,2,3:12,Army,7.0,14.0,7.0,21.0,3,5.0,33,33.0,Rushing Touchdown,True,True,3.8135,0.2628,-0.1114,"(03:16) Shotgun #6 B.Luter rush left for 33 yards gain to the VT00 TOUCHDOWN, clock 03:12, 1ST DOWN #95 D.Jones kick attempt good (H: #98 M.Faulk, LS: #55 O.Walter)"
+play,401874423,50,2,3:12,Army,7.0,21.0,7.0,21.0,1,10.0,65,0.0,Kickoff,False,False,,0.1514,0.0,"(03:12) #95 D.Jones kickoff 44 yards to the VT21 muffed by #13 J.Hairston at VT21 recovered by VT #4 T.Denmark at VT21, End Of Play"
+play,401874423,51,2,2:44,Virginia Tech,7.0,21.0,7.0,21.0,1,10.0,79,1.0,Rush,False,True,-0.4911,0.1514,-0.0151,"(02:47) No Huddle-Shotgun #16 J.Overton, Jr. rush left for 1 yard gain to the VT22 (#10 C.Searight; #52 K.Harris-Miller)"
+play,401874423,52,2,2:31,Virginia Tech,7.0,21.0,7.0,21.0,2,9.0,78,34.0,Rush,False,True,3.4088,0.1363,0.0596,"(02:37) No Huddle-Shotgun #16 J.Overton, Jr. rush middle for 34 yards gain to the Army44 (#42 E.Walton), 1ST DOWN"
+play,401874423,53,2,2:07,Virginia Tech,7.0,21.0,7.0,21.0,1,10.0,44,4.0,Rush,False,True,-0.1109,0.1959,-0.0147,"(02:13) No Huddle-Shotgun #16 J.Overton, Jr. rush left for 4 yards gain to the Army40 (#6 J.Porter)"
+play,401874423,54,2,1:54,Virginia Tech,7.0,21.0,7.0,21.0,2,6.0,40,14.0,Rush,False,True,0.8038,0.1811,0.0564,"(01:57) No Huddle-Shotgun #16 J.Overton, Jr. rush middle for 14 yards gain to the Army26 (#50 D.Miller), 1ST DOWN"
+play,401874423,55,2,1:45,Virginia Tech,7.0,21.0,7.0,21.0,1,10.0,26,5.0,Penalty,False,False,,0.2375,0.0028,"(01:45) No Huddle-Shotgun #16 J.Overton, Jr. rush middle for 4 yards gain to the Army22 (#13 C.Williams) PENALTY Army Illegal Substitution (#11 D.Thom-Rogers) 5 yards from Army26 to Army21. NO PLAY"
+play,401874423,56,2,1:40,Virginia Tech,7.0,21.0,7.0,21.0,1,5.0,21,15.0,Penalty,False,False,,0.2403,-0.05,PENALTY VT Personal Foul (#85 L.Reynolds) 15 yards from Army21 to Army36. NO PLAY
+play,401874423,57,2,1:37,Virginia Tech,7.0,21.0,7.0,21.0,1,20.0,36,0.0,Pass Incompletion,False,True,-0.9177,0.1902,-0.0074,"(01:40) No Huddle-Shotgun #17 E.Grunkemeyer pass incomplete short right to #16 J.Overton, Jr. thrown to Army44"
+play,401874423,58,2,1:26,Virginia Tech,7.0,21.0,7.0,21.0,2,20.0,36,5.0,Rush,False,True,0.0478,0.1828,-0.0289,"(01:35) No Huddle-Shotgun #16 J.Overton, Jr. rush left for 5 yards gain to the Army31 (#96 D.Stowers)"
+play,401874423,59,2,1:13,Virginia Tech,7.0,21.0,7.0,21.0,3,15.0,31,2.0,Pass Reception,False,True,-0.5901,0.1539,0.0165,"(01:23) Shotgun #17 E.Grunkemeyer pass complete short right to #3 Q.Brown caught at Army33, for 2 yards to the Army29 (#32 C.Williams; #19 J.Moss)"
+play,401874423,60,2,1:11,Virginia Tech,7.0,21.0,10.0,21.0,4,13.0,29,47.0,Field Goal Good,True,False,,0.1703,0.0269,"(01:11) #17 J.Love field goal attempt from 47 yards GOOD (H: #95 N.Totten, LS: #96 C.Epling), clock 01:11"
+play,401874423,61,2,1:11,Virginia Tech,10.0,21.0,10.0,21.0,1,10.0,65,0.0,Kickoff,False,False,,0.1973,0.0,(01:11) #93 C.Byrd kickoff 56 yards to the Army09 fair catch by #27 S.Howard at Army09
+play,401874423,62,2,1:04,Army,10.0,21.0,10.0,21.0,1,10.0,75,0.0,Rush,False,True,-0.703,0.1973,-0.0108,"(01:08) Shotgun #1 Z.Mundell rush left for 0 yards to the Army25 (#30 C.Jones, Jr.)"
+play,401874423,63,2,0:59,Army,10.0,21.0,10.0,21.0,2,10.0,75,3.0,Rush,False,True,-0.1522,0.1865,0.0445,(01:05) Shotgun #6 B.Luter rush middle for 3 yards gain to the Army28 (#33 K.Wylie)
+play,401874423,64,2,0:57,Army,10.0,21.0,10.0,21.0,3,7.0,72,5.0,Rush,False,True,0.0343,0.231,0.0195,(00:58) Shotgun #6 B.Luter rush middle for 5 yards gain to the Army33 (#34 C.Harris)
+play,401874423,65,2,0:45,Army,10.0,21.0,10.0,21.0,4,2.0,67,-21.0,Punt Return,False,False,,0.2505,-0.1057,"(00:54) #46 J.Wagenseller punt 42 yards to the VT25 muffed by #3 Q.Brown at VT25 recovered by Army #64 B.Wraalstad at VT04, End Of Play"
+play,401874423,66,2,0:32,Army,10.0,21.0,10.0,21.0,1,4.0,4,2.0,Rush,False,True,-0.3797,0.1449,-0.0023,(00:36) Shotgun #33 J.Rendina rush middle for 2 yards gain to the VT02 (#45 E.Mensah)
+play,401874423,67,2,0:19,Army,10.0,21.0,10.0,21.0,2,2.0,2,1.0,Rush,False,True,-0.3861,0.1426,0.0292,(00:21) #3 C.Hellums rush right for 1 yard gain to the VT01 (#94 E.Fall)
+play,401874423,68,2,0:04,Army,10.0,21.0,12.0,27.0,4,1.0,1,1.0,Rushing Touchdown,True,True,2.7858,0.1718,-0.1333,"C. Hellums run for 1 yd, for a TD (D. Jones KICK)"
+play,401874423,69,2,0:04,Army,12.0,27.0,12.0,27.0,0,0.0,3,0.0,Defensive 2pt Conversion,True,False,,0.0385,-0.001,"#95 D.Jones kick attempt failed ( blocked by #3 K.Spencer) (H: #98 M.Faulk, LS: #55 O.Walter) recovered by VT #20 C.Chadwick, Jr. at VT47 #20 C.Chadwick, Jr. defensive PAT Successful PENALTY"
+play,401874423,70,2,0:02,Army,12.0,27.0,12.0,27.0,1,10.0,65,7.0,Kickoff,False,False,,0.0375,0.0,(00:02) #95 D.Jones kickoff 31 yards to the VT34 #13 J.Hairston return 7 yards to the VT41 (#19 J.Moss; #26 D.Clerk)
+play,401874423,71,2,0:01,Army,12.0,27.0,10.0,21.0,3,1.0,1,0.0,Fumble Recovery (Own),False,True,-0.3318,0.0375,0.1546,"(00:16) Army West Point rush for 0 yards to the VT01 fumbled by Army West Point at recovered by Army #3 C.Hellums at VT01, End Of Play"
+play,401874423,72,3,15:00,Army,10.0,21.0,12.0,27.0,1,10.0,72,3.0,Rush,False,True,-0.3326,0.1921,-0.0798,#7 G.Nwawuihe rush middle for 3 yards gain to the Army31 (#37 M.Williams)
+play,401874423,73,3,14:52,Virginia Tech,12.0,27.0,12.0,27.0,1,10.0,65,15.0,Kickoff,False,False,,0.1123,0.0,#93 C.Byrd kickoff 52 yards to the Army13 #23 L.Benson III return 15 yards to the Army28 (#26 A.Santiago)
+play,401874423,74,3,14:02,Army,12.0,27.0,12.0,27.0,2,7.0,69,6.0,Rush,False,True,0.2992,0.1123,-0.0309,(14:11) #3 C.Hellums rush middle for 6 yards gain to the Army37 (#3 K.Spencer)
+play,401874423,75,3,13:25,Army,12.0,27.0,12.0,27.0,3,1.0,63,-1.0,Rush,False,True,-0.9075,0.0814,0.0024,(13:31) #33 J.Rendina rush middle for 1 yard loss to the Army36 (#44 B.Clatterbaugh; #32 D.Dandy)
+play,401874423,76,3,12:33,Army,12.0,27.0,12.0,27.0,4,2.0,64,0.0,Punt,False,False,,0.0838,0.0097,(12:43) #46 J.Wagenseller punt 58 yards to the VT06
+play,401874423,77,3,12:19,Virginia Tech,12.0,27.0,12.0,27.0,1,10.0,94,2.0,Rush,False,True,-0.1898,0.0935,-0.0044,"(12:31) Shotgun #16 J.Overton, Jr. rush middle for 2 yards gain to the VT08 (#52 K.Harris-Miller; #13 C.Williams). #52 K.Harris-Miller injured on the play"
+play,401874423,78,3,11:59,Virginia Tech,12.0,27.0,12.0,27.0,2,8.0,92,9.0,Rush,False,True,0.5513,0.0891,0.0168,"(12:09) Shotgun #16 J.Overton, Jr. rush right for 9 yards gain to the VT17 (#13 C.Williams), 1ST DOWN"
+play,401874423,79,3,11:43,Virginia Tech,12.0,27.0,12.0,27.0,1,10.0,83,3.0,Rush,False,True,-0.2049,0.106,-0.0092,"(11:50) No Huddle-Shotgun #16 J.Overton, Jr. rush middle for 3 yards gain to the VT20 (#50 D.Miller; #32 C.Williams)"
+play,401874423,80,3,11:11,Virginia Tech,12.0,27.0,12.0,27.0,2,7.0,80,0.0,Pass Incompletion,False,True,-0.375,0.0967,-0.0117,(11:12) Shotgun #17 E.Grunkemeyer pass incomplete short left to #11 D.Brown thrown to VT24
+play,401874423,81,3,11:01,Virginia Tech,12.0,27.0,12.0,27.0,3,7.0,80,-3.0,Sack,False,True,-0.2217,0.085,-0.0113,(11:09) Shotgun #17 E.Grunkemeyer sacked for loss of 3 yards to the VT17 (#96 D.Stowers)
+play,401874423,82,3,10:28,Virginia Tech,12.0,27.0,12.0,27.0,4,10.0,83,0.0,Punt,False,False,,0.0737,-0.0251,(10:31) #95 N.Totten punt 33 yards to the VT50
+play,401874423,83,3,10:20,Army,12.0,27.0,12.0,27.0,1,10.0,50,8.0,Rush,False,True,0.8388,0.0485,-0.0054,(10:26) Shotgun #6 B.Luter rush left for 8 yards gain to the VT42 (#33 K.Wylie; #2 J.White)
+play,401874423,84,3,9:37,Army,12.0,27.0,12.0,27.0,2,2.0,42,2.0,Rush,False,True,-0.1864,0.0431,0.0029,"(09:41) Shotgun #6 B.Luter rush left for 2 yards gain to the VT40 (#34 C.Harris), 1ST DOWN"
+play,401874423,85,3,8:50,Army,12.0,27.0,12.0,27.0,1,10.0,40,16.0,Rush,False,True,0.5076,0.0461,-0.005,"(08:57) Shotgun #7 G.Nwawuihe rush middle for 16 yards gain to the VT24 (#14 S.Robinson), out of bounds, 1ST DOWN"
+play,401874423,86,3,8:11,Army,12.0,27.0,12.0,34.0,1,10.0,24,24.0,Passing Touchdown,True,True,2.6814,0.041,-0.0285,"(08:10) Shotgun #3 C.Hellums pass complete deep middle to #1 Z.Mundell caught at VT01, for 24 yards to the VT00 TOUCHDOWN, clock 08:11, 1ST DOWN #95 D.Jones kick attempt good (H: #98 M.Faulk, LS: #55 "
+play,401874423,87,3,8:01,Army,12.0,34.0,12.0,34.0,1,10.0,65,25.0,Kickoff,False,False,,0.0125,0.0,(08:09) #95 D.Jones kickoff 44 yards to the VT21 #4 T.Denmark return 25 yards to the VT46 (#30 K.Waliagha; #53 P.Goodrich Jr.)
+play,401874423,88,3,7:54,Virginia Tech,12.0,34.0,12.0,34.0,1,10.0,54,5.0,Rush,False,True,0.1069,0.0125,0.0001,"(07:57) Shotgun #16 J.Overton, Jr. rush middle for 5 yards gain to the Army49 (#96 D.Stowers)"
+play,401874423,89,3,7:10,Virginia Tech,12.0,34.0,12.0,34.0,2,5.0,49,4.0,Rush,False,True,-0.1564,0.0127,0.0016,"(07:22) Shotgun #16 J.Overton, Jr. rush middle for 4 yards gain to the Army45 (#6 J.Porter)"
+play,401874423,90,3,6:27,Virginia Tech,12.0,34.0,12.0,34.0,3,1.0,45,12.0,Pass Reception,False,True,1.3313,0.0142,0.0041,"(06:37) Shotgun #17 E.Grunkemeyer pass complete short middle to #13 J.Hairston caught at Army35, for 12 yards to the Army33 (#7 J.Mayes; #13 C.Williams), 1ST DOWN"
+play,401874423,91,3,5:51,Virginia Tech,12.0,34.0,12.0,34.0,1,10.0,33,14.0,Rush,False,True,0.2986,0.0183,0.0279,"(05:56) Shotgun #16 J.Overton, Jr. rush middle for 14 yards gain to the Army19 (#99 J.Bousum), 1ST DOWN"
+play,401874423,92,3,5:28,Virginia Tech,12.0,34.0,12.0,34.0,1,10.0,19,1.0,Rush,False,True,-0.2809,0.0462,-0.0308,"(05:33) Shotgun #16 J.Overton, Jr. rush middle for 1 yard gain to the Army18 (#50 D.Miller; #56 N.Buchys)"
+play,401874423,93,3,4:51,Virginia Tech,12.0,34.0,12.0,34.0,2,9.0,18,-1.0,Rush,False,True,-0.5281,0.0154,-0.0022,"(04:56) Shotgun #16 J.Overton, Jr. rush right for 1 yard loss to the Army19 (#56 N.Buchys)"
+play,401874423,94,3,3:55,Virginia Tech,12.0,34.0,12.0,34.0,3,10.0,19,2.0,Rush,False,True,-0.3677,0.0132,-0.0009,"(04:10) Shotgun #16 J.Overton, Jr. rush middle for 2 yards gain to the Army17 (#95 M.Gemma)"
+play,401874423,95,3,3:28,Virginia Tech,12.0,34.0,12.0,34.0,4,8.0,17,0.0,Pass Incompletion,False,True,-3.6836,0.0123,-0.0083,"(03:30) Shotgun #17 E.Grunkemeyer pass incomplete short middle to #11 D.Brown thrown to Army04, TURNOVER ON DOWNS"
+play,401874423,96,3,3:21,Army,12.0,34.0,12.0,34.0,1,10.0,83,1.0,Rush,False,True,-0.407,0.0041,0.0004,"(03:27) Shotgun #7 G.Nwawuihe rush middle for 1 yard gain to the Army18 (#30 C.Jones, Jr.)"
+play,401874423,97,3,2:39,Army,12.0,34.0,12.0,34.0,2,9.0,82,2.0,Rush,False,True,-0.1729,0.0044,-0.0015,(02:45) Shotgun #27 S.Howard rush right for 2 yards gain to the Army20 (#7 S.Covil; #9 I.Brown-Murray)
+play,401874423,98,3,1:57,Army,12.0,34.0,12.0,34.0,3,7.0,80,6.0,Pass Reception,False,True,0.0926,0.0029,0.0025,"(02:01) Shotgun #3 C.Hellums pass complete short middle to #27 S.Howard caught at Army16, for 6 yards to the Army26 (#11 D.Smith)"
+play,401874423,99,3,1:15,Army,12.0,34.0,12.0,34.0,4,1.0,74,10.0,Rush,False,True,1.8753,0.0054,-0.0029,"(01:19) #3 C.Hellums rush middle for 10 yards gain to the Army36 (#7 S.Covil; #32 D.Dandy), 1ST DOWN"
+play,401874423,100,3,0:33,Army,12.0,34.0,12.0,34.0,1,10.0,64,7.0,Rush,False,True,0.7106,0.0025,-0.0012,(00:33) Shotgun #6 B.Luter rush middle for 7 yards gain to the Army43 (#7 S.Covil; #1 T.Flowers)
+play,401874423,101,4,14:53,Army,12.0,34.0,12.0,34.0,2,3.0,57,3.0,Rush,False,True,0.2517,0.0012,-0.0004,"(14:56) Shotgun #27 S.Howard rush right for 3 yards gain to the Army46 (#11 D.Smith), 1ST DOWN"
+play,401874423,102,4,14:09,Army,12.0,34.0,12.0,34.0,1,10.0,54,1.0,Rush,False,True,-0.9211,0.0008,0.0,(14:13) #7 G.Nwawuihe rush middle for 1 yard gain to the Army47 (#1 T.Flowers)
+play,401874423,103,4,13:22,Army,12.0,34.0,12.0,34.0,2,9.0,53,3.0,Rush,False,True,-0.3979,0.0008,-0.0001,(13:31) Shotgun #6 B.Luter rush middle for 3 yards gain to the Army50 (#34 C.Harris; #36 R.Adirika)
+play,401874423,104,4,12:37,Army,12.0,34.0,12.0,34.0,3,6.0,50,2.0,Rush,False,True,-0.5575,0.0007,0.0002,(12:42) Shotgun #27 S.Howard rush left for 2 yards gain to the VT48 (#34 C.Harris)
+play,401874423,105,4,11:53,Army,12.0,34.0,12.0,34.0,4,4.0,48,0.0,Punt,False,False,,0.0009,0.0034,(11:53) #46 J.Wagenseller punt 40 yards to the VT08
+play,401874423,106,4,11:44,Virginia Tech,12.0,34.0,12.0,34.0,1,10.0,92,10.0,Rush,False,True,0.3604,0.0043,-0.0004,"(11:51) Shotgun #26 M.Mickens rush right for 10 yards gain to the VT18 (#50 D.Miller), 1ST DOWN"
+play,401874423,107,4,11:04,Virginia Tech,12.0,34.0,12.0,34.0,1,10.0,82,-4.0,Rush,False,True,-0.7209,0.004,-0.0005,(11:09) Shotgun #22 B.Baker rush middle for 4 yards loss to the VT14 (#99 J.Bousum)
+play,401874423,108,4,10:18,Virginia Tech,12.0,34.0,12.0,34.0,2,14.0,86,1.0,Rush,False,True,-0.0965,0.0035,-0.0013,(10:24) Shotgun #26 M.Mickens rush left for 1 yard gain to the VT15 (#50 D.Miller) PENALTY VT Personal Foul (#54 M.Troutman III) 7 yards from VT15 to VT08
+play,401874423,109,4,9:37,Virginia Tech,12.0,34.0,12.0,34.0,3,20.0,92,9.0,Pass Reception,False,True,0.0357,0.0021,-0.0007,"(09:48) Shotgun #22 B.Baker pass complete short left to #3 Q.Brown caught at VT09, for 9 yards to the VT17 (#42 E.Walton)"
+play,401874423,110,4,9:08,Virginia Tech,12.0,34.0,12.0,34.0,4,11.0,83,1.0,Punt Return,False,False,,0.0014,0.0031,"(09:15) #95 N.Totten punt 55 yards to the Army28 muffed by #23 L.Benson III at Army28 recovered by VT #21 Z.Cleveland at Army29, End Of Play"
+play,401874423,111,4,8:59,Virginia Tech,12.0,34.0,12.0,34.0,1,10.0,29,6.0,Rush,False,True,0.2074,0.0046,-0.0029,(09:02) Shotgun #26 M.Mickens rush middle for 6 yards gain to the Army23 (#32 C.Williams)
+play,401874423,112,4,8:25,Virginia Tech,12.0,34.0,12.0,34.0,2,4.0,23,2.0,Rush,False,True,-0.3049,0.0016,-0.0002,(08:28) Shotgun #26 M.Mickens rush middle for 2 yards gain to the Army21 (#96 D.Stowers; #50 D.Miller)
+play,401874423,113,4,7:46,Virginia Tech,12.0,34.0,12.0,34.0,3,2.0,21,0.0,Pass Incompletion,False,True,-0.6175,0.0015,-0.0005,(07:45) Shotgun #22 B.Baker pass incomplete short right to #5 M.Jackson thrown to Army11
+play,401874423,114,4,7:37,Virginia Tech,12.0,34.0,12.0,34.0,4,2.0,21,-9.0,Sack,False,True,-4.8039,0.001,-0.0008,"(07:43) #22 B.Baker sacked for loss of 9 yards to the Army30 (#99 J.Bousum), TURNOVER ON DOWNS"
+play,401874423,115,4,7:28,Army,12.0,34.0,12.0,34.0,1,10.0,70,15.0,Rush,False,True,1.4162,0.0002,-0.0,"(07:35) #34 C.Smith rush middle for 15 yards gain to the Army45 (#14 S.Robinson; #15 B.Johnson), 1ST DOWN"
+play,401874423,116,4,6:47,Army,12.0,34.0,12.0,34.0,1,10.0,55,4.0,Rush,False,True,-0.1608,0.0002,0.0,(06:53) #3 C.Hellums rush middle for 4 yards gain to the Army49 (#33 K.Wylie)
+play,401874423,117,4,6:08,Army,12.0,34.0,12.0,34.0,2,6.0,51,1.0,Rush,False,True,-0.9287,0.0002,-0.0001,(06:13) Shotgun #7 G.Nwawuihe rush left for 1 yard gain to the Army50 (#33 K.Wylie)
+play,401874423,118,4,5:21,Army,12.0,34.0,12.0,34.0,3,5.0,50,3.0,Rush,False,True,-0.3804,0.0001,0.0,(05:31) Shotgun #6 B.Luter rush middle for 3 yards gain to the VT47 (#15 B.Johnson; #33 K.Wylie)
+play,401874423,119,4,4:54,Army,12.0,34.0,12.0,34.0,4,2.0,47,0.0,Rush,False,True,-4.1581,0.0001,0.0005,"(04:57) Shotgun #6 B.Luter rush left for 0 yards to the VT47 (#32 D.Dandy; #44 B.Clatterbaugh), TURNOVER ON DOWNS"
+play,401874423,120,4,4:48,Virginia Tech,12.0,34.0,12.0,34.0,1,10.0,53,10.0,Rush,False,True,0.7429,0.0007,-0.0003,"(04:52) Shotgun #27 M.Hawkins, Jr. rush right for 10 yards gain to the Army43 (#6 J.Porter), out of bounds, 1ST DOWN"
+play,401874423,121,4,4:27,Virginia Tech,12.0,34.0,12.0,34.0,1,10.0,43,4.0,Rush,False,True,-0.1056,0.0004,-0.0,"(04:31) No Huddle-Shotgun #27 M.Hawkins, Jr. rush middle for 4 yards gain to the Army39 (#19 J.Moss)"
+play,401874423,122,4,4:02,Virginia Tech,12.0,34.0,18.0,34.0,2,6.0,39,39.0,Rushing Touchdown,True,True,3.4579,0.0004,0.0002,"(04:09) No Huddle-Shotgun #22 B.Baker rush middle for 39 yards gain to the Army00 TOUCHDOWN, clock 04:02, 1ST DOWN #22 B.Baker rush attempt failed"
+play,401874423,123,4,4:01,Virginia Tech,18.0,34.0,18.0,34.0,1,10.0,65,0.0,Kickoff,False,False,,0.0005,0.0,"(04:02) #17 J.Love onside kickoff 11 yards to the VT46, End Of Play"
+play,401874423,124,4,3:49,Army,18.0,34.0,18.0,34.0,1,10.0,44,2.0,Rush,False,True,-0.5297,0.0005,0.0,(03:58) #7 G.Nwawuihe rush middle for 2 yards gain to the VT42 (#19 M.Lamah)
+play,401874423,125,4,3:12,Army,18.0,34.0,18.0,34.0,2,8.0,42,6.0,Rush,False,True,0.2989,0.0005,0.0003,(03:16) #3 C.Hellums rush middle for 6 yards gain to the VT36 (#19 M.Lamah; #39 T.Wiggins)
+play,401874423,126,4,3:07,Army,18.0,34.0,18.0,34.0,3,2.0,36,1.0,Rush,False,True,-0.8238,0.0008,-0.0005,(03:09) Shotgun #3 C.Hellums rush middle for 1 yard gain to the VT35 (#44 B.Clatterbaugh)
+play,401874423,127,4,2:30,Army,18.0,34.0,18.0,34.0,1,10.0,20,0.0,Pass Incompletion,False,True,-0.3748,0.0004,-0.0002,(02:30) Shotgun #6 B.Luter pass incomplete deep right to #11 T.Olawole thrown to VT00
+play,401874423,128,4,2:22,Army,18.0,34.0,18.0,34.0,2,10.0,20,7.0,Rush,False,True,0.224,0.0002,0.0,(02:27) Shotgun #6 B.Luter rush middle for 7 yards gain to the VT13 (#32 D.Dandy)
+play,401874423,129,4,1:53,Army,18.0,34.0,18.0,34.0,3,3.0,13,6.0,Rush,False,True,0.572,0.0002,-0.0001,"(01:58) Shotgun #6 B.Luter rush middle for 6 yards gain to the VT07 (#39 T.Wiggins), 1ST DOWN"
+play,401874423,130,4,1:10,Army,18.0,34.0,18.0,34.0,1,7.0,7,2.0,Rush,False,True,-0.2418,0.0002,-0.0,(01:25) #34 C.Smith rush middle for 2 yards gain to the VT05 (#7 S.Covil; #45 E.Mensah)
+play,401874423,131,4,0:40,Army,18.0,34.0,18.0,34.0,2,5.0,5,0.0,Rush,False,True,-0.323,0.0002,-0.0002,(00:40) Shotgun #34 C.Smith rush middle for 0 yards to the VT05 (#44 B.Clatterbaugh)
 drive,401915245,1,1,,Stanford,7.0,,,,2,,75,75.0,,,,,,,TD
 drive,401915245,2,1,,Oregon State,0.0,,,,3,,75,4.0,,,,,,,Punt
 drive,401915245,3,1,,Stanford,3.0,,,,7,,63,37.0,,,,,,,FG
@@ -4504,6 +4656,179 @@ play,401915245,163,4,0:45,Oregon State,28.0,50.0,35.0,50.0,1,3.0,3,3.0,Rushing T
 play,401915245,164,4,0:44,Oregon State,35.0,50.0,35.0,50.0,1,10.0,65,0.0,Kickoff,False,False,,0.0003,0.0,"(00:45) #98 J.Oh onside kickoff 8 yards to the OSU43, End Of Play"
 play,401915245,165,4,0:35,Stanford,35.0,50.0,35.0,50.0,1,10.0,43,-1.0,Rush,False,False,-1.1611,0.0003,0.0001,(00:43) Kneel down by #17 C.Mirer at OSU44 for loss of 1 yard
 play,401915245,166,4,0:24,Stanford,35.0,50.0,35.0,50.0,2,11.0,44,-1.0,Rush,False,False,-1.2568,0.0005,-0.0005,(00:24) Kneel down by #17 C.Mirer at OSU45 for loss of 1 yard
+drive,401915453,1,1,,Duke,0.0,,,,11,,75,60.0,,,,,,,Missed FG
+drive,401915453,2,1,,Arizona,0.0,,,,8,,80,69.0,,,,,,,Fumble
+drive,401915453,3,1,,Duke,0.0,,,,7,,79,45.0,,,,,,,Downs
+drive,401915453,4,1,,Arizona,0.0,,,,3,,66,-8.0,,,,,,,Punt
+drive,401915453,5,2,,Duke,0.0,,,,8,,70,33.0,,,,,,,Punt
+drive,401915453,6,2,,Arizona,0.0,,,,3,,98,8.0,,,,,,,Fumble
+drive,401915453,7,2,,Duke,0.0,,,,8,,18,4.0,,,,,,,Missed FG
+drive,401915453,8,2,,Arizona,3.0,,,,10,,80,71.0,,,,,,,FG
+drive,401915453,9,2,,Duke,0.0,,,,2,,98,8.0,,,,,,,End of half
+drive,401915453,10,3,,Arizona,7.0,,,,11,,68,68.0,,,,,,,TD
+drive,401915453,11,3,,Duke,0.0,,,,3,,75,2.0,,,,,,,Punt
+drive,401915453,12,3,,Arizona,7.0,,,,6,,67,67.0,,,,,,,TD
+drive,401915453,13,3,,Duke,7.0,,,,7,,75,75.0,,,,,,,TD
+drive,401915453,14,3,,Arizona,0.0,,,,3,,82,1.0,,,,,,,Punt
+drive,401915453,15,3,,Duke,0.0,,,,5,,56,27.0,,,,,,,Downs
+drive,401915453,16,4,,Arizona,0.0,,,,7,,71,46.0,,,,,,,Missed FG
+drive,401915453,17,4,,Duke,0.0,,,,2,,75,75.0,,,,,,,End of half
+drive,401915453,18,4,,Arizona,7.0,,,,12,,75,75.0,,,,,,,TD
+drive,401915453,19,4,,Duke,0.0,,,,10,,78,44.0,,,,,,,Missed FG
+drive,401915453,20,4,,Arizona,0.0,,,,1,,66,-1.0,,,,,,,End of half
+play,401915453,0,1,15:00,Arizona,0.0,0.0,0.0,0.0,1,10.0,65,0.0,Kickoff,False,False,,0.5171,0.0,"(15:00) #19 M.Salgado-Medina kickoff 65 yards to the DUKE00, Touchback"
+play,401915453,1,1,14:55,Duke,0.0,0.0,0.0,0.0,1,10.0,75,11.0,Rush,False,True,0.9306,0.5171,0.0036,"(14:59) Shotgun #20 N.Sheppard rush middle for 11 yards gain to the DUKE36 (#17 L.Molette III), 1ST DOWN"
+play,401915453,2,1,14:32,Duke,0.0,0.0,0.0,0.0,1,10.0,64,9.0,Rush,False,True,1.3817,0.5207,-0.0552,(14:35) Shotgun #20 N.Sheppard rush left for 9 yards gain to the DUKE45 (#13 C.Chapa)
+play,401915453,3,1,13:53,Duke,0.0,0.0,0.0,0.0,2,1.0,55,3.0,Rush,False,True,-0.2425,0.4656,-0.0109,"(13:58) Shotgun #10 D.Mahan rush right for 3 yards gain to the DUKE48 (#8 J.Cole), 1ST DOWN"
+play,401915453,4,1,13:14,Duke,0.0,0.0,0.0,0.0,1,10.0,52,14.0,Rush,False,True,0.9135,0.4546,-0.028,"(13:19) Shotgun #0 C.Campbell Jr. rush left for 14 yards gain to the ARIZ38 (#17 L.Molette III), 1ST DOWN"
+play,401915453,5,1,12:57,Duke,0.0,0.0,0.0,0.0,1,10.0,38,4.0,Pass Reception,False,True,-0.0805,0.4266,0.0108,"(12:57) No Huddle-Shotgun #10 D.Mahan pass complete short left to #4 J.Solomon caught at ARIZ41, for 4 yards to the ARIZ34 (#6 T.Brown), out of bounds"
+play,401915453,6,1,12:30,Duke,0.0,0.0,0.0,0.0,2,6.0,34,-2.0,Rush,False,True,-1.2527,0.4374,0.0365,"(12:33) No Huddle-Shotgun #10 D.Mahan rush left for 2 yards loss to the ARIZ36 (#38 K.Moorer Jr.), out of bounds"
+play,401915453,7,1,11:53,Duke,0.0,0.0,0.0,0.0,3,8.0,36,9.0,Pass Reception,False,True,1.6865,0.474,-0.0407,"(12:01) No Huddle-Shotgun #10 D.Mahan pass complete short right to #6 J.Burton caught at ARIZ39, for 9 yards to the ARIZ27 (#8 J.Cole), 1ST DOWN"
+play,401915453,8,1,11:39,Duke,0.0,0.0,0.0,0.0,1,10.0,27,5.0,Penalty,False,False,,0.4332,0.0067,PENALTY DUKE False Start 5 yards from ARIZ27 to ARIZ32. NO PLAY
+play,401915453,9,1,11:20,Duke,0.0,0.0,0.0,0.0,1,15.0,32,5.0,Rush,False,True,0.0442,0.4399,-0.0373,"(11:23) Shotgun #20 N.Sheppard rush right for 5 yards gain to the ARIZ27 (#8 J.Cole; #7 C.Kennedy), out of bounds PENALTY ARIZ UNR: Unnecessary Roughness 14 yards from ARIZ27 to ARIZ13, 1ST DOWN"
+play,401915453,10,1,10:52,Duke,0.0,0.0,0.0,0.0,1,10.0,13,-2.0,Rush,False,True,-0.4344,0.4026,0.0325,"(10:55) Shotgun #10 D.Mahan rush right for 2 yards loss to the ARIZ15 (#48 C.Blomstrom; #8 J.Cole), out of bounds"
+play,401915453,11,1,10:12,Duke,0.0,0.0,0.0,0.0,2,12.0,15,0.0,Rush,False,True,-0.3819,0.4351,0.0422,(10:17) Shotgun #10 D.Mahan rush right for 0 yards to the ARIZ15 (#6 T.Brown)
+play,401915453,12,1,9:31,Duke,0.0,0.0,0.0,0.0,3,12.0,15,0.0,Pass Incompletion,False,True,-0.6347,0.4773,0.0433,(09:33) Shotgun #10 D.Mahan pass incomplete short middle to #4 J.Solomon thrown to ARIZ14
+play,401915453,13,1,9:26,Duke,0.0,0.0,0.0,0.0,4,12.0,15,32.0,Field Goal Missed,False,False,,0.5206,-0.0663,"(09:26) #25 G.Strange field goal attempt from 32 yards NO GOOD (H: #41 K.Reynoldson, LS: #52 J.Fitzgerald), clock 09:26"
+play,401915453,14,1,9:15,Arizona,0.0,0.0,0.0,0.0,1,10.0,80,8.0,Pass Reception,False,True,0.7987,0.4543,0.0231,"(09:21) Shotgun #1 N.Fifita pass complete short middle to #24 Q.Craig caught at ARIZ20, for 8 yards to the ARIZ28 (#42 K.Johnson)"
+play,401915453,15,1,8:57,Arizona,0.0,0.0,0.0,0.0,2,2.0,72,8.0,Rush,False,True,0.4401,0.4773,0.0051,"(08:59) Shotgun #1 N.Fifita rush middle for 8 yards gain to the ARIZ36 (#42 K.Johnson), 1ST DOWN"
+play,401915453,16,1,8:27,Arizona,0.0,0.0,0.0,0.0,1,10.0,64,24.0,Rush,False,True,1.9581,0.4824,0.0467,"(08:29) Shotgun #17 I.Mizell rush left for 24 yards gain to the DUKE40 (#9 C.Ojarikre), out of bounds, 1ST DOWN"
+play,401915453,17,1,7:51,Arizona,0.0,0.0,0.0,0.0,1,10.0,40,11.0,Rush,False,True,0.4007,0.5292,0.004,"(07:54) Shotgun #24 Q.Craig rush right for 11 yards gain to the DUKE29 (#30 W.Felder Jr.; #35 A.Pellicciotta), 1ST DOWN"
+play,401915453,18,1,7:27,Arizona,0.0,0.0,0.0,0.0,1,10.0,29,5.0,Pass Reception,False,True,0.0771,0.5332,-0.0032,"(07:35) No Huddle-Shotgun #1 N.Fifita pass complete short right to #17 I.Mizell caught at DUKE25, for 5 yards to the DUKE24 (#42 K.Johnson)"
+play,401915453,19,1,6:46,Arizona,0.0,0.0,0.0,0.0,2,5.0,24,0.0,Rush,False,True,-0.5601,0.53,-0.0377,(06:49) Shotgun #1 N.Fifita rush right for 0 yards to the DUKE24 (#15 K.O'Connor)
+play,401915453,20,1,5:59,Arizona,0.0,0.0,0.0,0.0,3,5.0,24,13.0,Pass Reception,False,True,0.7496,0.4924,0.0813,"(06:10) Shotgun #1 N.Fifita pass complete short right to #8 S.King caught at DUKE09, for 13 yards to the DUKE11 (#0 D.Flowers; #18 K.Smith), 1ST DOWN"
+play,401915453,21,1,5:32,Arizona,0.0,0.0,0.0,0.0,1,10.0,11,0.0,Fumble Recovery (Opponent),False,True,-5.1477,0.5736,-0.0552,"(05:32) Shotgun #1 N.Fifita sacked for loss of 10 yards to the DUKE21 (#15 K.O'Connor), fumble by #1 N.Fifita recovered by DUKE #24 B.Gompers at DUKE21, End Of Play"
+play,401915453,22,1,5:22,Duke,0.0,0.0,0.0,0.0,1,10.0,79,1.0,Rush,False,True,-0.4911,0.5185,0.0097,(05:25) Shotgun #0 C.Campbell Jr. rush left for 1 yard gain to the DUKE22 (#13 C.Chapa)
+play,401915453,23,1,4:47,Duke,0.0,0.0,0.0,0.0,2,9.0,78,5.0,Penalty,False,False,,0.5282,0.0315,PENALTY DUKE False Start (#44 N.Kurisky) 5 yards from DUKE22 to DUKE17. NO PLAY
+play,401915453,24,1,4:17,Duke,0.0,0.0,0.0,0.0,2,14.0,83,6.0,Pass Reception,False,True,0.0691,0.5597,-0.0084,"(04:25) Shotgun #10 D.Mahan pass complete short left to #44 N.Kurisky caught at DUKE20, for 6 yards to the DUKE23 (#6 T.Brown)"
+play,401915453,25,1,3:40,Duke,0.0,0.0,0.0,0.0,3,8.0,77,38.0,Pass Reception,False,True,3.9575,0.5513,-0.1265,"(03:48) Shotgun #10 D.Mahan pass complete short middle to #6 J.Burton caught at DUKE37, for 38 yards to the ARIZ39 (#17 L.Molette III), out of bounds, 1ST DOWN"
+play,401915453,26,1,3:23,Duke,0.0,0.0,0.0,0.0,1,10.0,39,5.0,Penalty,False,False,,0.4249,0.0037,(03:23) Shotgun #20 N.Sheppard rush right for 1 yard gain to the ARIZ38 (#6 T.Brown; #38 K.Moorer Jr.) PENALTY ARIZ Illegal Substitution 5 yards from ARIZ39 to ARIZ34. NO PLAY
+play,401915453,27,1,1:47,Duke,0.0,0.0,0.0,0.0,1,5.0,34,2.0,Fumble Recovery (Own),False,True,-0.4317,0.4286,0.0752,(02:32) Shotgun #6 J.Burton rush left for 20 yards loss to the DUKE46 fumbled by #6 J.Burton at ARIZ44 recovered by DUKE #6 J.Burton at ARIZ46 (#15 M.Hartzog)
+play,401915453,28,1,1:17,Duke,0.0,0.0,0.0,0.0,2,25.0,54,14.0,Pass Reception,False,True,1.5505,0.5038,-0.0031,"(01:28) Shotgun #20 N.Sheppard pass complete short right to #0 C.Campbell Jr. caught at ARIZ49, for 14 yards to the ARIZ40 (#6 T.Brown; #16 E.Roussaw Jr.)"
+play,401915453,29,1,0:54,Duke,0.0,0.0,0.0,0.0,3,11.0,40,6.0,Rush,False,True,0.279,0.5007,0.0128,(00:55) Shotgun #0 C.Campbell Jr. rush middle for 6 yards gain to the ARIZ34 (#16 E.Roussaw Jr.)
+play,401915453,30,1,0:19,Duke,0.0,0.0,0.0,0.0,4,5.0,34,0.0,Pass Incompletion,False,True,-3.7574,0.5135,-0.0363,"(00:20) Shotgun #10 D.Mahan pass incomplete short middle to #4 J.Solomon thrown to ARIZ25, TURNOVER ON DOWNS"
+play,401915453,31,1,0:08,Arizona,0.0,0.0,0.0,0.0,1,10.0,66,2.0,Rush,False,True,-0.6162,0.4772,-0.0114,(00:15) Shotgun #24 Q.Craig rush right for 2 yards gain to the ARIZ36 (#93 S.Onuoha)
+play,401915453,32,1,0:08,Arizona,0.0,0.0,0.0,0.0,2,8.0,64,0.0,Pass Incompletion,False,True,-0.7413,0.4658,-0.0209,(00:00) Shotgun #1 N.Fifita pass incomplete short right to #17 I.Mizell thrown to ARIZ41 broken up by #95 P.Watson
+play,401915453,33,2,14:53,Arizona,0.0,0.0,0.0,0.0,3,8.0,64,-10.0,Sack,False,True,-0.6583,0.4449,-0.0461,(14:59) Shotgun #1 N.Fifita sacked for loss of 10 yards to the ARIZ26 (#95 P.Watson)
+play,401915453,34,2,14:17,Arizona,0.0,0.0,0.0,0.0,4,18.0,74,0.0,Punt,False,False,,0.3989,0.0846,(14:22) #37 C.Ridley punt 44 yards to the DUKE30 fair catch by #21 K.Cotton at DUKE30
+play,401915453,35,2,14:10,Duke,0.0,0.0,0.0,0.0,1,10.0,70,3.0,Rush,False,True,-0.3564,0.4835,0.0325,(14:15) Shotgun #20 N.Sheppard rush right for 3 yards gain to the DUKE33 (#17 L.Molette III)
+play,401915453,36,2,13:20,Duke,0.0,0.0,0.0,0.0,2,7.0,67,14.0,Pass Reception,False,True,1.9538,0.516,-0.0602,"(13:32) Shotgun #10 D.Mahan pass complete short right to #1 J.Little caught at DUKE47, for 14 yards to the DUKE47 (#12 D.Bootle II), out of bounds, 1ST DOWN"
+play,401915453,37,2,12:52,Duke,0.0,0.0,0.0,0.0,1,10.0,53,4.0,Rush,False,True,-0.1543,0.4558,0.0015,(12:56) Shotgun #22 J.Tanelus rush left for 4 yards gain to the ARIZ49 (#15 M.Hartzog; #41 J.Savaiinaea)
+play,401915453,38,2,12:15,Duke,0.0,0.0,0.0,0.0,2,6.0,49,0.0,Rush,False,True,-1.1608,0.4574,0.0335,(12:18) Shotgun #20 N.Sheppard rush left for 0 yards to the ARIZ49 (#3 T.Smith)
+play,401915453,39,2,11:27,Duke,0.0,0.0,0.0,0.0,3,6.0,49,12.0,Pass Reception,False,True,2.359,0.4909,-0.063,"(11:39) Shotgun #10 D.Mahan pass complete short right to #20 N.Sheppard caught at DUKE47, for 12 yards to the ARIZ37 (#39 J.Buggie; #95 L.Palu), 1ST DOWN"
+play,401915453,40,2,10:49,Duke,0.0,0.0,0.0,0.0,1,10.0,37,0.0,Pass Incompletion,False,True,-0.7519,0.4278,0.0179,(10:52) Shotgun #10 D.Mahan pass incomplete deep left to #4 J.Solomon thrown to ARIZ07
+play,401915453,41,2,10:42,Duke,0.0,0.0,0.0,0.0,2,10.0,37,0.0,Rush,False,True,-0.966,0.4457,0.0408,(10:44) Shotgun #20 N.Sheppard rush middle for 0 yards to the ARIZ37 (#96 Z.Siulepa; #17 L.Molette III)
+play,401915453,42,2,9:59,Duke,0.0,0.0,0.0,0.0,3,10.0,37,0.0,Pass Incompletion,False,True,-1.0142,0.4865,0.0417,(10:04) Shotgun #10 D.Mahan pass incomplete short left thrown to ARIZ40 broken up by #48 C.Blomstrom QB hurried by #48 C.Blomstrom
+play,401915453,43,2,9:41,Duke,0.0,0.0,0.0,0.0,4,10.0,37,0.0,Punt,False,False,,0.5282,-0.0497,(09:47) #41 K.Reynoldson punt 35 yards to the ARIZ02
+play,401915453,44,2,9:36,Arizona,0.0,0.0,0.0,0.0,1,10.0,98,3.0,Rush,False,True,-0.1012,0.4785,-0.0146,(09:40) Shotgun #24 Q.Craig rush middle for 3 yards gain to the ARIZ05 (#24 B.Gompers)
+play,401915453,45,2,8:51,Arizona,0.0,0.0,0.0,0.0,2,7.0,95,5.0,Pass Reception,False,True,0.0479,0.4638,-0.0034,"(08:57) Shotgun #1 N.Fifita pass complete short middle to #5 G.Richardson caught at ARIZ09, for 5 yards to the ARIZ10 (#35 A.Pellicciotta)"
+play,401915453,46,2,8:38,Arizona,0.0,0.0,0.0,0.0,3,2.0,90,0.0,Fumble Recovery (Opponent),False,True,-4.3797,0.4605,-0.0482,"(08:38) Shotgun #1 N.Fifita pass complete short left to #11 C.Hunter caught at ARIZ08, for 8 yards to the ARIZ18 fumbled by #11 C.Hunter at ARIZ14 forced by #42 K.Johnson recovered by DUKE #24 B.Gompe"
+play,401915453,47,2,8:01,Duke,0.0,0.0,0.0,0.0,1,10.0,18,2.0,Rush,False,True,-0.1937,0.4123,0.0098,(08:03) Shotgun #20 N.Sheppard rush left for 2 yards gain to the ARIZ16 (#95 L.Palu)
+play,401915453,48,2,7:22,Duke,0.0,0.0,0.0,0.0,2,8.0,16,7.0,Rush,False,True,0.2447,0.4221,-0.0056,"(07:23) Shotgun #10 D.Mahan rush left for 7 yards gain to the ARIZ09 (#30 X.Hiler), out of bounds"
+play,401915453,49,2,6:48,Duke,0.0,0.0,0.0,0.0,3,1.0,9,0.0,Rush,False,True,-0.4024,0.4164,0.0597,(06:52) Shotgun #20 N.Sheppard rush right for 0 yards to the ARIZ09 (#15 M.Hartzog)
+play,401915453,50,2,6:03,Duke,0.0,0.0,0.0,0.0,4,1.0,9,2.0,Rush,False,True,0.7463,0.4761,-0.0895,"(06:15) Shotgun #10 D.Mahan rush middle for 2 yards gain to the ARIZ07 (#6 T.Brown), 1ST DOWN"
+play,401915453,51,2,5:34,Duke,0.0,0.0,0.0,0.0,1,7.0,7,0.0,Pass Incompletion,False,True,-0.4104,0.3867,0.0105,(05:40) Shotgun #10 D.Mahan pass incomplete short left to #20 N.Sheppard thrown to ARIZ13 QB hurried by #16 E.Roussaw Jr.
+play,401915453,52,2,5:31,Duke,0.0,0.0,0.0,0.0,2,7.0,7,0.0,Pass Incompletion,False,True,-0.2774,0.3972,0.0436,(05:33) Shotgun #10 D.Mahan pass incomplete short right to #44 N.Kurisky thrown to ARIZ12
+play,401915453,53,2,5:23,Duke,0.0,0.0,0.0,0.0,3,7.0,7,0.0,Pass Reception,False,True,-0.325,0.4408,0.0516,"(05:29) Shotgun #10 D.Mahan pass complete short left to #0 C.Campbell Jr. caught at ARIZ13, for 0 yards to the ARIZ07 PENALTY DUKE Holding (#15 J.Taylor) 10 yards from ARIZ07 to ARIZ17"
+play,401915453,54,2,5:20,Duke,0.0,0.0,0.0,0.0,3,17.0,17,10.0,Penalty,False,False,,0.4924,0.0196,(05:20) Shotgun #20 N.Sheppard rush left for 7 yards gain to the ARIZ10 (#21 J.Price) PENALTY DUKE Holding (#15 J.Taylor) 10 yards from ARIZ17 to ARIZ27. NO PLAY
+play,401915453,55,2,4:47,Duke,0.0,0.0,0.0,0.0,3,27.0,27,13.0,Pass Reception,False,True,1.6465,0.512,0.0071,"(04:58) Shotgun #10 D.Mahan pass complete short right to #15 J.Taylor caught at ARIZ34, for 13 yards to the ARIZ14 (#44 P.Williams)"
+play,401915453,56,2,4:11,Duke,0.0,0.0,0.0,0.0,4,14.0,14,32.0,Field Goal Missed,False,False,,0.5191,-0.051,"(04:13) #25 G.Strange field goal attempt from 32 yards NO GOOD (H: #41 K.Reynoldson, LS: #52 J.Fitzgerald), clock 04:11"
+play,401915453,57,2,4:05,Arizona,0.0,0.0,0.0,0.0,1,10.0,80,2.0,Rush,False,True,-0.3624,0.4681,-0.0373,(04:10) Shotgun #24 Q.Craig rush left for 21 yards gain (2) to the ARIZ41 (#9 C.Ojarikre) PENALTY ARIZ Holding (#14 C.Rusk) 10 yards from ARIZ22 to ARIZ12
+play,401915453,58,2,3:38,Arizona,0.0,0.0,0.0,0.0,1,18.0,88,8.0,Pass Reception,False,True,0.2109,0.4307,0.025,"(03:47) Shotgun #1 N.Fifita pass complete short right to #20 C.Smith caught at ARIZ10, for 8 yards to the ARIZ20 (#0 D.Flowers)"
+play,401915453,59,2,2:54,Arizona,0.0,0.0,0.0,0.0,2,10.0,80,21.0,Pass Reception,False,True,2.2857,0.4557,0.0544,"(03:06) Shotgun #1 N.Fifita pass complete short right to #14 C.Rusk caught at ARIZ35, for 21 yards to the ARIZ41 (#24 B.Gompers), 1ST DOWN"
+play,401915453,60,2,2:19,Arizona,0.0,0.0,0.0,0.0,1,10.0,59,21.0,Pass Reception,False,True,1.5644,0.5101,0.027,"(02:28) Shotgun #1 N.Fifita pass complete deep right to #18 B.Phelps caught at DUKE38, for 21 yards to the DUKE38, out of bounds at DUKE38, 1ST DOWN"
+play,401915453,61,2,1:50,Arizona,0.0,0.0,0.0,0.0,1,10.0,38,9.0,Pass Reception,False,True,0.8008,0.5371,0.0095,"(01:58) No Huddle-Shotgun #1 N.Fifita pass complete short left to #3 K.Reescano caught at DUKE43, for 9 yards to the DUKE29 (#15 K.O'Connor; #9 C.Ojarikre)"
+play,401915453,62,2,1:26,Arizona,0.0,0.0,0.0,0.0,2,1.0,29,5.0,Pass Reception,False,True,-0.3876,0.5467,-0.0103,"(01:29) No Huddle-Shotgun #1 N.Fifita pass complete short right to #17 I.Mizell caught at DUKE26, for 5 yards to the DUKE24 (#30 W.Felder Jr.), out of bounds, 1ST DOWN"
+play,401915453,63,2,1:17,Arizona,0.0,0.0,0.0,0.0,1,10.0,24,10.0,Rush,False,True,0.1332,0.5364,-0.0087,"(01:24) Shotgun #1 N.Fifita rush right for 10 yards gain to the DUKE14 (#15 K.O'Connor), out of bounds, 1ST DOWN"
+play,401915453,64,2,1:07,Arizona,0.0,0.0,0.0,0.0,1,10.0,14,5.0,Pass Reception,False,True,0.0745,0.5277,0.0023,"(01:15) Shotgun #1 N.Fifita pass complete short left to #24 Q.Craig caught at DUKE19, for 5 yards to the DUKE09 (#35 A.Pellicciotta)"
+play,401915453,65,2,0:40,Arizona,0.0,0.0,0.0,0.0,2,5.0,9,0.0,Pass Incompletion,False,True,-0.3481,0.53,-0.0388,(00:41) Shotgun #1 N.Fifita pass incomplete short left to #24 Q.Craig thrown to DUKE05
+play,401915453,66,2,0:38,Arizona,0.0,0.0,0.0,0.0,3,5.0,9,0.0,Pass Incompletion,False,True,-0.3521,0.4912,-0.0341,(00:38) Shotgun #1 N.Fifita pass incomplete short middle thrown to DUKE05 broken up by #9 C.Ojarikre
+play,401915453,67,2,0:34,Arizona,0.0,0.0,3.0,0.0,4,5.0,9,26.0,Field Goal Good,True,False,,0.4571,0.1943,"(00:38) #19 M.Salgado-Medina field goal attempt from 26 yards GOOD (H: #37 C.Ridley, LS: #43 D.Nicolson), clock 00:34"
+play,401915453,68,2,0:34,Arizona,3.0,0.0,3.0,0.0,1,10.0,65,0.0,Kickoff,False,False,,0.6515,0.0,"(00:34) #19 M.Salgado-Medina kickoff 63 yards to the DUKE02 #22 J.Tanelus return 0 yards to the DUKE02, End Of Play"
+play,401915453,69,2,0:28,Duke,3.0,0.0,3.0,0.0,1,10.0,98,-1.0,Rush,False,True,-0.2833,0.6515,0.0442,(00:31) Shotgun #20 N.Sheppard rush middle for 1 yard loss to the DUKE01 (#35 Q.Olson)
+play,401915453,70,2,0:25,Duke,3.0,0.0,3.0,0.0,2,11.0,99,9.0,Rush,False,True,0.23,0.6957,-0.1185,(00:25) Shotgun #20 N.Sheppard rush middle for 9 yards gain to the DUKE10 (#23 G.Hunter)
+play,401915453,71,3,14:55,Duke,3.0,0.0,3.0,0.0,1,10.0,65,17.0,Kickoff,False,False,,0.5773,0.0,(15:00) #25 G.Strange kickoff 50 yards to the ARIZ15 #20 C.Smith return 17 yards to the ARIZ32 (#21 K.Cotton)
+play,401915453,72,3,14:42,Arizona,3.0,0.0,3.0,0.0,1,10.0,68,7.0,Pass Reception,False,True,0.6906,0.5773,0.0111,"(14:53) Shotgun #1 N.Fifita pass complete short middle to #8 S.King caught at ARIZ32, for 7 yards to the ARIZ39 (#95 P.Watson)"
+play,401915453,73,3,14:09,Arizona,3.0,0.0,3.0,0.0,2,3.0,61,1.0,Rush,False,True,-0.9808,0.5883,-0.0174,(14:11) Shotgun #3 K.Reescano rush left for 1 yard gain to the ARIZ40 (#42 K.Johnson)
+play,401915453,74,3,13:35,Arizona,3.0,0.0,3.0,0.0,3,2.0,60,2.0,Rush,False,True,1.2478,0.5709,0.0157,"(13:38) Shotgun #1 N.Fifita rush middle for 2 yards gain to the ARIZ42 (#15 K.O'Connor), 1ST DOWN"
+play,401915453,75,3,13:09,Arizona,3.0,0.0,3.0,0.0,1,10.0,58,6.0,Pass Reception,False,True,0.3957,0.5866,0.0196,"(13:16) Shotgun #1 N.Fifita pass complete short right to #3 K.Reescano caught at ARIZ41, for 6 yards to the ARIZ48 (#42 K.Johnson)"
+play,401915453,76,3,12:27,Arizona,3.0,0.0,3.0,0.0,2,4.0,52,10.0,Pass Reception,False,True,0.871,0.6062,0.0174,"(12:33) Shotgun #1 N.Fifita pass complete short right to #5 G.Richardson caught at DUKE43, for 10 yards to the DUKE42 (#35 A.Pellicciotta), 1ST DOWN"
+play,401915453,77,3,12:07,Arizona,3.0,0.0,3.0,0.0,1,10.0,42,5.0,Penalty,False,False,,0.6236,0.0155,PENALTY DUKE Offside (#99 D.Quiñonez) 5 yards from DUKE42 to DUKE37. NO PLAY
+play,401915453,78,3,11:55,Arizona,3.0,0.0,3.0,0.0,1,5.0,37,12.0,Rush,False,True,-0.3446,0.6391,0.021,"(11:59) Shotgun #24 Q.Craig rush middle for 12 yards gain to the DUKE25 (#0 D.Flowers), 1ST DOWN"
+play,401915453,79,3,11:33,Arizona,3.0,0.0,3.0,0.0,1,10.0,25,24.0,Pass Reception,False,True,1.7621,0.6601,0.0808,"(11:35) No Huddle-Shotgun #1 N.Fifita pass complete short left to #17 I.Mizell caught at DUKE07, for 24 yards to the DUKE01, out of bounds at DUKE01, 1ST DOWN"
+play,401915453,80,3,10:54,Arizona,3.0,0.0,3.0,0.0,1,1.0,1,-1.0,Rush,False,True,-1.1299,0.741,-0.0071,(10:57) #3 K.Reescano rush left for 1 yard loss to the DUKE02 (#40 A.Wasserman; #7 N.Morris Jr.)
+play,401915453,81,3,10:15,Arizona,3.0,0.0,3.0,0.0,2,2.0,2,0.0,Rush,False,True,-0.4769,0.7338,0.0017,(10:19) Shotgun #1 N.Fifita rush middle for 0 yards to the DUKE02 (#18 K.Smith; #30 W.Felder Jr.)
+play,401915453,82,3,9:36,Arizona,3.0,0.0,3.0,0.0,3,2.0,2,0.0,Pass Incompletion,False,True,-0.3065,0.7355,-0.0258,(09:39) #1 N.Fifita pass incomplete short left to #8 S.King thrown to DUKE02 broken up by #42 K.Johnson
+play,401915453,83,3,9:34,Arizona,3.0,0.0,10.0,0.0,4,2.0,2,2.0,Passing Touchdown,True,True,2.8514,0.7097,0.1083,"(09:34) Shotgun #1 N.Fifita pass complete short right to #11 C.Hunter caught at DUKE00, for 2 yards to the DUKE00 TOUCHDOWN, clock 09:30 #19 M.Salgado-Medina kick attempt good (H: #37 C.Ridley, LS: #4"
+play,401915453,84,3,9:30,Arizona,10.0,0.0,10.0,0.0,1,10.0,65,0.0,Kickoff,False,False,,0.818,0.0,"(09:30) #19 M.Salgado-Medina kickoff 65 yards to the DUKE00, Touchback"
+play,401915453,85,3,9:19,Duke,10.0,0.0,10.0,0.0,1,10.0,75,2.0,Pass Reception,False,True,-0.4526,0.818,0.0045,"(09:30) Shotgun #10 D.Mahan pass complete short left to #1 J.Little caught at DUKE24, for 2 yards to the DUKE27 (#12 D.Bootle II)"
+play,401915453,86,3,8:50,Duke,10.0,0.0,10.0,0.0,2,8.0,73,0.0,Rush,False,True,-0.4788,0.8226,0.0136,(08:54) Shotgun #20 N.Sheppard rush right for 0 yards to the DUKE27 (#3 T.Smith; #99 M.Pese)
+play,401915453,87,3,8:06,Duke,10.0,0.0,10.0,0.0,3,8.0,73,0.0,Pass Incompletion,False,True,-0.2242,0.8361,0.016,(08:11) Shotgun #10 D.Mahan pass incomplete deep right to #6 J.Burton thrown to ARIZ43 QB hurried by #7 C.Kennedy
+play,401915453,88,3,7:56,Duke,10.0,0.0,10.0,0.0,4,8.0,73,7.0,Punt Return,False,False,,0.8521,-0.0205,(08:04) #41 K.Reynoldson punt 42 yards to the ARIZ31 #20 C.Smith return 7 yards to the ARIZ38 (#0 C.Campbell Jr.)
+play,401915453,89,3,7:51,Arizona,10.0,0.0,10.0,0.0,1,10.0,62,5.0,Penalty,False,False,,0.8316,-0.0189,"(07:51) Shotgun #1 N.Fifita pass complete short right to #17 I.Mizell caught at ARIZ39, for 1 yard to the ARIZ39 (#4 E.Smith), out of bounds PENALTY ARIZ Ineligible Downfield on Pass (#8 S.King) 5 yar"
+play,401915453,90,3,7:29,Arizona,10.0,0.0,10.0,0.0,1,15.0,67,14.0,Pass Reception,False,True,2.5123,0.8126,0.0646,"(07:35) Shotgun #1 N.Fifita pass complete short left to #5 G.Richardson caught at ARIZ31, for 14 yards to the ARIZ47 (#30 W.Felder Jr.), out of bounds"
+play,401915453,91,3,7:01,Arizona,10.0,0.0,10.0,0.0,2,1.0,53,8.0,Pass Reception,False,True,0.1101,0.8772,-0.0006,"(07:06) Shotgun #1 N.Fifita pass complete short right to #5 G.Richardson caught at ARIZ45, for 8 yards to the DUKE45 (#6 L.Griffin III), 1ST DOWN"
+play,401915453,92,3,6:32,Arizona,10.0,0.0,10.0,0.0,1,10.0,45,0.0,Pass Incompletion,False,True,-0.9978,0.8767,-0.0109,(06:33) Shotgun #1 N.Fifita pass incomplete short left to #5 G.Richardson thrown to ARIZ44 broken up by #18 K.Smith
+play,401915453,93,3,6:21,Arizona,10.0,0.0,10.0,0.0,2,10.0,45,6.0,Pass Reception,False,True,0.3035,0.8657,0.0094,"(06:30) Shotgun #1 N.Fifita pass complete short middle to #14 C.Rusk caught at DUKE40, for 6 yards to the DUKE39 (#6 L.Griffin III)"
+play,401915453,94,3,5:41,Arizona,10.0,0.0,10.0,0.0,3,4.0,39,38.0,Pass Reception,False,True,3.2327,0.8751,0.0362,"(05:47) Shotgun #1 N.Fifita pass complete deep left to #18 B.Phelps caught at DUKE02, for 38 yards to the DUKE01, out of bounds at DUKE01, 1ST DOWN"
+play,401915453,95,3,5:07,Arizona,10.0,0.0,17.0,0.0,1,1.0,1,1.0,Rushing Touchdown,True,True,0.938,0.9113,0.0448,"(05:10) #24 Q.Craig rush right for 1 yard gain to the DUKE00 TOUCHDOWN, clock 05:07 #19 M.Salgado-Medina kick attempt good (H: #37 C.Ridley, LS: #43 D.Nicolson)"
+play,401915453,96,3,5:07,Arizona,17.0,0.0,17.0,0.0,1,10.0,65,0.0,Kickoff,False,False,,0.9561,0.0,"(05:07) #19 M.Salgado-Medina kickoff 65 yards to the DUKE00, Touchback"
+play,401915453,97,3,4:40,Duke,17.0,0.0,17.0,0.0,1,10.0,75,5.0,Pass Reception,False,True,0.0945,0.9561,0.0022,"(05:05) Shotgun #10 D.Mahan pass complete short right to #18 B.Keefe caught at DUKE30, for 5 yards to the DUKE30, End Of Play"
+play,401915453,98,3,4:07,Duke,17.0,0.0,17.0,0.0,2,5.0,70,21.0,Pass Reception,False,True,2.2209,0.9583,-0.0155,"(04:24) Shotgun #10 D.Mahan pass complete deep left to #4 J.Solomon caught at ARIZ49, for 21 yards to the ARIZ49 (#12 D.Bootle II), 1ST DOWN"
+play,401915453,99,3,3:36,Duke,17.0,0.0,17.0,0.0,1,10.0,49,37.0,Pass Reception,False,True,1.2322,0.9428,-0.0218,"(03:55) Shotgun #10 D.Mahan pass complete deep right to #18 B.Keefe caught at ARIZ12, for 37 yards to the ARIZ12, End Of Play, 1ST DOWN"
+play,401915453,100,3,3:26,Duke,17.0,0.0,17.0,0.0,1,10.0,12,2.0,Rush,False,True,-0.1686,0.921,0.0014,(03:29) Shotgun #20 N.Sheppard rush left for 2 yards gain to the ARIZ10 (#44 P.Williams; #7 C.Kennedy)
+play,401915453,101,3,2:47,Duke,17.0,0.0,17.0,0.0,2,8.0,10,2.0,Rush,False,True,-0.1573,0.9224,0.0104,"(02:52) Shotgun #20 N.Sheppard rush right for 2 yards gain to the ARIZ08 (#15 M.Hartzog; #21 J.Price), out of bounds"
+play,401915453,102,3,2:06,Duke,17.0,0.0,17.0,0.0,3,6.0,8,4.0,Rush,False,True,-0.0317,0.9328,0.0069,"(02:12) Shotgun #10 D.Mahan rush right for 4 yards gain to the ARIZ04 (#30 X.Hiler), out of bounds"
+play,401915453,103,3,1:26,Duke,17.0,0.0,17.0,7.0,4,2.0,4,4.0,Rushing Touchdown,True,True,2.8877,0.9397,-0.0992,"(01:29) Shotgun #20 N.Sheppard rush right for 4 yards gain to the ARIZ00 TOUCHDOWN, clock 01:26, 1ST DOWN #25 G.Strange kick attempt good (H: #41 K.Reynoldson, LS: #52 J.Fitzgerald)"
+play,401915453,104,3,1:22,Duke,17.0,7.0,17.0,7.0,1,10.0,65,16.0,Kickoff,False,False,,0.8405,0.0,(01:26) #25 G.Strange kickoff 58 yards to the ARIZ07 #20 C.Smith return 16 yards to the ARIZ23 (#30 W.Felder Jr.; #19 J.Morris)
+play,401915453,105,3,1:20,Arizona,17.0,7.0,17.0,7.0,1,10.0,77,5.0,Penalty,False,False,,0.8405,-0.0081,(01:20) #1 N.Fifita pass incomplete deep left to #5 G.Richardson thrown to DUKE50 broken up by #4 E.Smith PENALTY ARIZ Ineligible Downfield on Pass (#58 Z.Henning) 5 yards from ARIZ23 to ARIZ18. NO PL
+play,401915453,106,3,1:09,Arizona,17.0,7.0,17.0,7.0,1,15.0,82,-1.0,Rush,False,True,-0.3269,0.8324,-0.0136,(01:11) Shotgun #1 N.Fifita rush middle for 1 yard loss to the ARIZ17 (#42 K.Johnson)
+play,401915453,107,3,0:35,Arizona,17.0,7.0,17.0,7.0,2,16.0,83,0.0,Pass Incompletion,False,True,-0.1097,0.8188,-0.0044,(00:35) Shotgun #1 N.Fifita pass incomplete short middle to #14 C.Rusk thrown to ARIZ20
+play,401915453,108,3,0:27,Arizona,17.0,7.0,17.0,7.0,3,16.0,83,2.0,Pass Reception,False,True,-0.0321,0.8144,-0.0323,"(00:32) Shotgun #1 N.Fifita pass complete short left to #5 G.Richardson caught at ARIZ14, for 4 yards loss to the ARIZ13 lateral to #24 Q.Craig for 2 yards gain to the ARIZ13 (#0 D.Flowers)"
+play,401915453,109,3,0:14,Arizona,17.0,7.0,17.0,7.0,4,20.0,87,0.0,Punt,False,False,,0.7821,0.0508,"(00:19) #37 C.Ridley punt 43 yards to the DUKE44, out of bounds at DUKE44"
+play,401915453,110,3,0:09,Duke,17.0,7.0,17.0,7.0,1,10.0,56,6.0,Rush,False,True,0.3868,0.8328,-0.0042,(00:09) Shotgun #10 D.Mahan rush left for 6 yards gain to the DUKE50 (#35 Q.Olson)
+play,401915453,111,4,14:59,Duke,17.0,7.0,17.0,7.0,2,4.0,50,15.0,Penalty,False,False,,0.8286,0.0104,"(14:59) Shotgun #10 D.Mahan pass incomplete short thrown to ARIZ45 broken up by #48 C.Blomstrom PENALTY ARIZ Personal Foul (#48 C.Blomstrom) 15 yards from DUKE50 to ARIZ35, 1ST DOWN. NO PLAY"
+play,401915453,112,4,14:42,Duke,17.0,7.0,17.0,7.0,1,10.0,35,0.0,Pass Reception,False,True,-0.6919,0.839,0.0092,"(14:45) Shotgun #10 D.Mahan pass complete short left to #4 J.Solomon caught at ARIZ40, for 0 yards to the ARIZ35 (#23 G.Hunter)"
+play,401915453,113,4,14:12,Duke,17.0,7.0,17.0,7.0,2,10.0,35,0.0,Pass Incompletion,False,True,-0.9145,0.8481,0.0132,(14:14) Shotgun #10 D.Mahan pass incomplete short middle to #4 J.Solomon thrown to ARIZ29 QB hurried by #15 M.Hartzog
+play,401915453,114,4,14:06,Duke,17.0,7.0,17.0,7.0,3,10.0,35,4.0,Rush,False,True,-0.1614,0.8614,0.0268,(14:08) Shotgun #20 N.Sheppard rush left for 4 yards gain to the ARIZ31 (#3 T.Smith)
+play,401915453,115,4,13:36,Duke,17.0,7.0,17.0,7.0,4,6.0,31,2.0,Pass Reception,False,True,-3.4841,0.8882,-0.0135,"(13:43) No Huddle-Shotgun #10 D.Mahan pass complete short right to #6 J.Burton caught at ARIZ30, for 2 yards to the ARIZ29 (#15 M.Hartzog), TURNOVER ON DOWNS"
+play,401915453,116,4,13:30,Arizona,17.0,7.0,17.0,7.0,1,10.0,71,3.0,Rush,False,True,-0.3446,0.8747,0.0098,(13:34) Shotgun #24 Q.Craig rush middle for 3 yards gain to the ARIZ32 (#35 A.Pellicciotta; #42 K.Johnson)
+play,401915453,117,4,12:52,Arizona,17.0,7.0,17.0,7.0,2,7.0,68,21.0,Pass Reception,False,True,2.5071,0.8846,0.0276,"(12:58) Shotgun #1 N.Fifita pass complete short left to #8 S.King caught at ARIZ50, for 21 yards to the DUKE47 (#35 A.Pellicciotta), 1ST DOWN"
+play,401915453,118,4,12:26,Arizona,17.0,7.0,17.0,7.0,1,10.0,47,1.0,Rush,False,True,-0.8164,0.9121,-0.0053,(12:29) Shotgun #24 Q.Craig rush middle for 1 yard gain to the DUKE46 (#18 K.Smith; #28 K.Lanier)
+play,401915453,119,4,11:40,Arizona,17.0,7.0,17.0,7.0,2,9.0,46,20.0,Pass Reception,False,True,1.7096,0.9068,0.0105,"(11:53) Shotgun #1 N.Fifita pass complete short left to #5 G.Richardson caught at DUKE30, for 20 yards to the DUKE26 (#4 E.Smith), out of bounds, 1ST DOWN"
+play,401915453,120,4,11:13,Arizona,17.0,7.0,17.0,7.0,1,10.0,26,-9.0,Sack,False,True,-1.9036,0.9174,-0.0025,(11:18) Shotgun #1 N.Fifita sacked for loss of 9 yards to the DUKE35 (#91 O.Wafle)
+play,401915453,121,4,10:29,Arizona,17.0,7.0,17.0,7.0,2,19.0,35,9.0,Rush,False,True,0.794,0.9148,0.0078,(10:32) Shotgun #3 K.Reescano rush right for 9 yards gain to the DUKE26 (#93 S.Onuoha; #0 D.Flowers)
+play,401915453,122,4,9:49,Arizona,17.0,7.0,17.0,7.0,3,10.0,26,1.0,Pass Reception,False,True,-0.6983,0.9226,-0.0202,"(09:54) Shotgun #1 N.Fifita pass complete short left to #20 C.Smith caught at DUKE28, for 1 yard to the DUKE25 (#35 A.Pellicciotta)"
+play,401915453,123,4,9:17,Arizona,17.0,7.0,17.0,14.0,4,9.0,25,42.0,Blocked Field Goal,False,False,,0.9024,-0.251,"(09:17) #19 M.Salgado-Medina field goal attempt from 42 yards NO GOOD blocked by #18 K.Smith (H: #37 C.Ridley, LS: #43 D.Nicolson), clock 09:16, out of bounds at DUKE00"
+play,401915453,124,4,9:03,Duke,17.0,14.0,17.0,7.0,1,10.0,75,71.0,Pass Reception,False,True,4.3896,0.6514,0.1984,"(09:15) Shotgun #10 D.Mahan pass complete deep middle to #4 J.Solomon caught at ARIZ35, for 71 yards to the ARIZ04 (#35 Q.Olson), out of bounds, 1ST DOWN"
+play,401915453,125,4,8:45,Duke,17.0,7.0,17.0,14.0,1,4.0,4,4.0,Rushing Touchdown,True,True,1.6882,0.8498,-0.1816,"(08:46) No Huddle-Shotgun #20 N.Sheppard rush right for 4 yards gain to the ARIZ00 TOUCHDOWN, clock 08:45 PENALTY ARIZ Offside declined #25 G.Strange kick attempt good (H: #41 K.Reynoldson, LS: #52 J."
+play,401915453,126,4,8:45,Duke,17.0,14.0,17.0,14.0,1,10.0,65,0.0,Kickoff,False,False,,0.6682,0.0,"(08:45) #25 G.Strange kickoff 65 yards to the ARIZ00, Touchback"
+play,401915453,127,4,8:39,Arizona,17.0,14.0,17.0,14.0,1,10.0,75,1.0,Rush,False,True,-0.5875,0.6682,-0.0079,(08:41) Shotgun #1 N.Fifita rush right for 1 yard gain to the ARIZ26 (#93 S.Onuoha)
+play,401915453,128,4,8:01,Arizona,17.0,14.0,17.0,14.0,2,9.0,74,9.0,Penalty,False,False,,0.6603,-0.0544,"(08:01) Shotgun #1 N.Fifita pass complete short left to #24 Q.Craig caught at ARIZ20, for 1 yard loss to the ARIZ25 (#42 K.Johnson) PENALTY ARIZ Holding declined"
+play,401915453,129,4,7:29,Arizona,17.0,14.0,17.0,14.0,3,10.0,75,14.0,Pass Reception,False,True,2.2728,0.6059,0.1101,"(07:45) Shotgun #1 N.Fifita pass complete short right to #5 G.Richardson caught at ARIZ42, for 14 yards to the ARIZ39 (#4 E.Smith), 1ST DOWN"
+play,401915453,130,4,6:57,Arizona,17.0,14.0,17.0,14.0,1,10.0,61,9.0,Rush,False,True,1.3543,0.7159,0.0425,(07:02) Shotgun #24 Q.Craig rush right for 9 yards gain to the ARIZ48 (#0 D.Flowers)
+play,401915453,131,4,6:14,Arizona,17.0,14.0,17.0,14.0,2,1.0,52,-2.0,Rush,False,True,-1.9428,0.7584,-0.035,(06:24) Shotgun #1 N.Fifita rush middle for 2 yards loss to the ARIZ46 (#24 B.Gompers)
+play,401915453,132,4,5:28,Arizona,17.0,14.0,17.0,14.0,3,3.0,54,2.0,Pass Reception,False,True,-0.5881,0.7234,-0.0282,"(05:42) Shotgun #1 N.Fifita pass complete short left to #5 G.Richardson caught at ARIZ49, for 2 yards to the ARIZ48 (#42 K.Johnson)"
+play,401915453,133,4,4:57,Arizona,17.0,14.0,17.0,14.0,4,1.0,52,2.0,Rush,False,True,2.1902,0.6952,0.0923,"(05:01) Shotgun #1 N.Fifita rush middle for 2 yards gain to the ARIZ50 (#24 B.Gompers), 1ST DOWN"
+play,401915453,134,4,4:20,Arizona,17.0,14.0,17.0,14.0,1,10.0,50,1.0,Rush,False,True,-0.8739,0.7875,0.0019,(04:22) Shotgun #1 N.Fifita rush middle for 1 yard gain to the DUKE49 (#91 O.Wafle)
+play,401915453,135,4,3:42,Arizona,17.0,14.0,17.0,14.0,2,9.0,49,2.0,Rush,False,True,-0.6392,0.7894,0.0323,(03:44) Shotgun #1 N.Fifita rush right for 2 yards gain to the DUKE47 (#40 A.Wasserman)
+play,401915453,136,4,2:44,Arizona,17.0,14.0,17.0,14.0,3,7.0,47,21.0,Pass Reception,False,True,2.6345,0.8218,0.0732,"(03:04) Shotgun #1 N.Fifita pass complete short middle to #11 C.Hunter caught at DUKE28, for 21 yards to the DUKE26 (#9 C.Ojarikre), 1ST DOWN"
+play,401915453,137,4,2:13,Arizona,17.0,14.0,17.0,14.0,1,10.0,26,16.0,Rush,False,True,0.2062,0.8949,0.0332,"(02:15) Shotgun #1 N.Fifita rush middle for 16 yards gain to the DUKE10 (#4 E.Smith), 1ST DOWN"
+play,401915453,138,4,1:55,Arizona,17.0,14.0,17.0,14.0,1,10.0,10,6.0,Rush,False,True,0.1799,0.9281,0.017,(01:58) Shotgun #3 K.Reescano rush right for 6 yards gain to the DUKE04 (#6 L.Griffin III)
+play,401915453,139,4,1:51,Arizona,17.0,14.0,24.0,14.0,2,4.0,4,4.0,Rushing Touchdown,True,True,2.3339,0.9451,0.0462,"(01:51) Shotgun #3 K.Reescano rush left for 4 yards gain to the DUKE00 TOUCHDOWN, clock 01:51, 1ST DOWN Timeout Duke, clock 01:55 #19 M.Salgado-Medina kick attempt good (H: #37 C.Ridley, LS: #43 D.Nic"
+play,401915453,140,4,1:44,Arizona,24.0,14.0,24.0,14.0,1,10.0,65,22.0,Kickoff,False,False,,0.9913,0.0,(01:51) #19 M.Salgado-Medina kickoff 65 yards to the DUKE00 #0 C.Campbell Jr. return 22 yards to the DUKE22 (#15 M.Hartzog)
+play,401915453,141,4,1:35,Duke,24.0,14.0,24.0,14.0,1,10.0,78,14.0,Pass Reception,False,True,1.1248,0.9913,-0.0002,"(01:42) Shotgun #10 D.Mahan pass complete short middle to #20 N.Sheppard caught at DUKE22, for 14 yards to the DUKE36 (#12 D.Bootle II), out of bounds, 1ST DOWN"
+play,401915453,142,4,1:23,Duke,24.0,14.0,24.0,14.0,1,10.0,64,6.0,Pass Reception,False,True,0.4009,0.9911,-0.0007,"(01:32) Shotgun #10 D.Mahan pass complete short middle to #18 B.Keefe caught at DUKE39, for 6 yards to the DUKE42 (#11 J.Mann; #6 T.Brown)"
+play,401915453,143,4,1:06,Duke,24.0,14.0,24.0,14.0,2,4.0,58,10.0,Pass Reception,False,True,1.0601,0.9904,0.0034,"(01:11) No Huddle-Shotgun #10 D.Mahan pass complete short middle to #15 J.Taylor caught at DUKE45, for 10 yards to the ARIZ48 (#6 T.Brown), 1ST DOWN"
+play,401915453,144,4,0:58,Duke,24.0,14.0,24.0,14.0,1,10.0,48,5.0,Pass Reception,False,True,0.0989,0.9938,0.0008,"(00:58) No Huddle-Shotgun #10 D.Mahan pass complete short right to #15 J.Taylor caught at ARIZ43, for 5 yards to the ARIZ43 (#11 J.Mann)"
+play,401915453,145,4,0:45,Duke,24.0,14.0,24.0,14.0,2,5.0,43,2.0,Pass Reception,False,True,-0.6136,0.9946,-0.003,"(00:56) Shotgun #10 D.Mahan pass complete short right to #44 N.Kurisky caught at ARIZ41, for 2 yards to the ARIZ41, End Of Play"
+play,401915453,146,4,0:32,Duke,24.0,14.0,24.0,14.0,3,3.0,41,7.0,Pass Reception,False,True,1.2642,0.9916,0.0036,"(00:33) No Huddle-Shotgun #10 D.Mahan pass complete short middle to #44 N.Kurisky caught at ARIZ36, for 7 yards to the ARIZ34 (#6 T.Brown), 1ST DOWN, PENALTY DUKE Personal Foul (#75 M.Sahakian) 15 yar"
+play,401915453,147,4,0:24,Duke,24.0,14.0,24.0,14.0,1,10.0,49,0.0,Pass Incompletion,False,True,-1.0956,0.9953,0.0003,(00:24) No Huddle-Shotgun #10 D.Mahan pass incomplete short middle to #6 J.Burton thrown to ARIZ35
+play,401915453,148,4,0:19,Duke,24.0,14.0,24.0,14.0,2,10.0,49,0.0,Pass Incompletion,False,True,-1.0389,0.9956,0.0001,(00:24) No Huddle-Shotgun #10 D.Mahan pass incomplete short middle to #15 J.Taylor thrown to ARIZ41
+play,401915453,149,4,0:14,Duke,24.0,14.0,24.0,14.0,3,10.0,49,15.0,Pass Reception,False,True,2.9601,0.9957,-0.0015,"(00:16) No Huddle-Shotgun #10 D.Mahan pass complete short middle to #15 J.Taylor caught at ARIZ34, for 15 yards to the ARIZ34, End Of Play, 1ST DOWN"
+play,401915453,150,4,0:12,Duke,24.0,14.0,24.0,14.0,1,10.0,34,0.0,Pass Incompletion,False,True,-0.663,0.9941,0.0028,"(00:12) No Huddle #10 D.Mahan pass incomplete, Spike"
+play,401915453,151,4,0:08,Duke,24.0,14.0,24.0,14.0,2,10.0,34,51.0,Field Goal Missed,False,False,,0.9969,0.0018,"(00:09) #25 G.Strange field goal attempt from 51 yards NO GOOD (H: #41 K.Reynoldson, LS: #52 J.Fitzgerald), clock 00:08"
+play,401915453,152,4,0:06,Arizona,24.0,14.0,24.0,14.0,1,10.0,66,-1.0,Rush,False,False,-1.1403,0.9987,0.0013,(00:06) Kneel down by #1 N.Fifita at ARIZ33 for loss of 1 yard
 drive,401932016,1,1,,Fresno State,7.0,,,,15,,75,75.0,,,,,,,TD
 drive,401932016,2,1,,South Alabama,0.0,,,,9,,75,27.0,,,,,,,Punt
 drive,401932016,3,1,,Fresno State,0.0,,,,5,,85,23.0,,,,,,,Punt
