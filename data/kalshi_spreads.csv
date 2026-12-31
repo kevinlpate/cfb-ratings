@@ -1,18 +1,14 @@
 game_id,day,time_et,game,qb_flag,vegas_line,our_line,bet,price,fair_vegas,gap_vs_vegas,our_cover,volume,state,asof_utc
-401874424,Tue Dec 29,2:00 PM,East Carolina vs South Carolina,East Carolina: Mitch Griffis led last game (usual Emory Williams),South Carolina -14.0,South Carolina -18.0,East Carolina +35.5,0.92,0.939,0.009,0.897,137.8,live,2026-12-29T17:42:42+00:00
-401874425,Tue Dec 29,5:30 PM,Oklahoma State vs Clemson,Clemson: Trent Pearman led last game (usual Tait Reynolds),Clemson -3.0,Oklahoma State -3.3,Oklahoma State -13.5,0.12,0.134,0.004,0.251,829.05,live,2026-12-29T17:42:42+00:00
-401874426,Tue Dec 29,9:00 PM,Houston vs Oregon,Houston: Keisean Henderson led last game (usual Conner Weigman),Oregon -4.5,Oregon -11.1,Houston +20.5,0.84,0.862,0.012,0.735,6254.25,live,2026-12-29T17:42:42+00:00
-401874427,Wed Dec 30,11:30 AM,Louisville vs Auburn,,Auburn -14.0,Louisville -2.1,Auburn +2.5,0.85,0.862,0.002,0.489,74.68,live,2026-12-29T17:42:42+00:00
-401874428,Wed Dec 30,3:00 PM,Penn State vs Kentucky,,Kentucky -5.5,Kentucky -0.0,Penn State -13.5,0.09,0.1,-0.0,0.184,705.0,live,2026-12-29T17:42:42+00:00
-401874299,Wed Dec 30,7:30 PM,Miami vs Utah,Miami: WR Malachi Toney (ankle surgery) out until the playoff; 40% of Miami offensive EPA on his touches in 2026 (12/game),Utah -1.5,Miami -2.8,Utah -6.5,0.31,0.372,0.042,0.266,2300.74,live,2026-12-29T17:42:42+00:00
-401874429,Thu Dec 31,12:00 PM,Florida vs Nebraska,,Florida -2.5,Florida -1.9,Florida -3.5,0.43,0.46,0.01,0.443,2134.37,live,2026-12-29T17:42:42+00:00
-401874396,Thu Dec 31,2:00 PM,SMU vs UCLA,,UCLA -7.5,UCLA -4.3,SMU +6.5,0.42,0.465,0.025,0.553,13145.75,live,2026-12-29T17:42:42+00:00
-401874430,Thu Dec 31,3:45 PM,USC vs Ole Miss,,Ole Miss -3.5,Ole Miss -2.0,Ole Miss -5.5,0.43,0.448,-0.002,0.407,391.05,live,2026-12-29T17:42:42+00:00
-401874431,Thu Dec 31,7:30 PM,Baylor vs Missouri,,Missouri -3.0,Missouri -4.7,Missouri -5.5,0.41,0.435,0.005,0.481,0,live,2026-12-29T17:42:42+00:00
-401874320,Fri Jan 1,12:00 PM,Iowa vs Notre Dame,,Notre Dame -10.0,Notre Dame -8.3,Iowa +6.5,0.36,0.397,0.017,0.443,6968.91,live,2026-12-29T17:42:42+00:00
-401874342,Fri Jan 1,4:00 PM,BYU vs Georgia,,Georgia -17.5,Georgia -17.9,BYU +38.5,0.91,0.933,0.013,0.929,5529.84,live,2026-12-29T17:42:42+00:00
-401874321,Fri Jan 1,8:00 PM,Texas vs Wake Forest,,Texas -3.5,Wake Forest -0.4,Wake Forest -9.5,0.15,0.184,0.024,0.264,225.25,live,2026-12-29T17:42:42+00:00
-401874432,Sat Jan 2,12:00 PM,Oklahoma vs Wisconsin,,Oklahoma -2.5,Oklahoma -4.3,Oklahoma -4.5,0.4,0.438,0.018,0.488,106.72,live,2026-12-29T17:42:42+00:00
-401874433,Sat Jan 2,3:30 PM,Memphis vs Louisiana Tech,,Memphis -10.0,Louisiana Tech -0.6,Louisiana Tech +7.5,0.42,0.455,0.015,0.734,17.24,live,2026-12-29T17:42:42+00:00
-401923399,Sat Jan 2,4:30 PM,Ohio vs North Dakota State,Ohio: Levi Davis led last game (usual Nick Poulos),North Dakota State -10.0,North Dakota State -8.7,Ohio +10.5,0.53,0.527,-0.023,0.563,1033.31,live,2026-12-29T17:42:42+00:00
-401874395,Sat Jan 2,7:30 PM,Iowa State vs LSU,,LSU -6.5,LSU -21.4,Iowa State +5.5,0.45,0.469,-0.001,0.133,33.0,live,2026-12-29T17:42:42+00:00
+401874428,Wed Dec 30,3:00 PM,Penn State vs Kentucky,,Kentucky -2.5,Penn State -0.1,Kentucky -9.5,0.27,0.314,0.024,0.253,4968.8,live,2026-12-30T17:42:55+00:00
+401874299,Wed Dec 30,7:30 PM,Miami vs Utah,Miami: WR Malachi Toney (ankle surgery) out until the playoff; 40% of Miami offensive EPA on his touches in 2026 (12/game),Utah -1.5,Miami -2.7,Utah -5.5,0.34,0.394,0.034,0.288,683.24,live,2026-12-30T17:42:55+00:00
+401874429,Thu Dec 31,12:00 PM,Florida vs Nebraska,,Florida -2.5,Florida -1.8,Florida -9.5,0.28,0.314,0.014,0.297,19.82,live,2026-12-30T17:42:55+00:00
+401874396,Thu Dec 31,2:00 PM,SMU vs UCLA,,UCLA -8.5,UCLA -4.4,SMU +2.5,0.29,0.319,0.009,0.426,1126.63,live,2026-12-30T17:42:55+00:00
+401874430,Thu Dec 31,3:45 PM,USC vs Ole Miss,,Ole Miss -3.5,Ole Miss -1.8,USC -11.5,0.13,0.142,0.002,0.171,1176.0,live,2026-12-30T17:42:55+00:00
+401874431,Thu Dec 31,7:30 PM,Baylor vs Missouri,,Missouri -2.5,Missouri -4.7,Missouri -9.5,0.29,0.314,0.004,0.37,0,live,2026-12-30T17:42:55+00:00
+401874320,Fri Jan 1,12:00 PM,Iowa vs Notre Dame,,Notre Dame -10.0,Notre Dame -8.3,Iowa -4.5,0.13,0.153,0.013,0.183,333.71,live,2026-12-30T17:42:55+00:00
+401874342,Fri Jan 1,4:00 PM,BYU vs Georgia,,Georgia -17.5,Georgia -17.7,BYU +38.5,0.91,0.933,0.013,0.931,5812.05,live,2026-12-30T17:42:55+00:00
+401874321,Fri Jan 1,8:00 PM,Texas vs Wake Forest,,Texas -3.5,Wake Forest -0.4,Wake Forest -10.5,0.14,0.156,0.006,0.23,15.6,live,2026-12-30T17:42:55+00:00
+401874432,Sat Jan 2,12:00 PM,Oklahoma vs Wisconsin,,Oklahoma -2.5,Oklahoma -4.1,Oklahoma -6.5,0.35,0.398,0.028,0.441,982.1,live,2026-12-30T17:42:55+00:00
+401874433,Sat Jan 2,3:30 PM,Memphis vs Louisiana Tech,,Memphis -10.5,Louisiana Tech -0.5,Louisiana Tech +7.5,0.42,0.441,0.001,0.731,36.45,live,2026-12-30T17:42:55+00:00
+401923399,Sat Jan 2,4:30 PM,Ohio vs North Dakota State,Ohio: Levi Davis led last game (usual Nick Poulos),North Dakota State -10.0,North Dakota State -8.7,Ohio -10.5,0.06,0.072,0.002,0.085,0,live,2026-12-30T17:42:55+00:00
+401874395,Sat Jan 2,7:30 PM,Iowa State vs LSU,,LSU -6.5,LSU -21.2,Iowa State +2.5,0.35,0.37,-0.0,0.088,0,live,2026-12-30T17:42:55+00:00
