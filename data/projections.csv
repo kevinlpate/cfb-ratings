@@ -1,80 +1,80 @@
 rank,team,conf,record_now,games_left,proj_wins,proj_record,w_range,p_win_out,p_bowl
-1,Georgia,SEC,12-1,1,12.9,12.9-1.1,12-13,87.6,100.0
-2,Notre Dame,FBS Independents,11-1,1,11.7,11.7-1.3,11-12,69.6,100.0
-3,Texas,SEC,11-3,1,11.5,11.5-3.5,11-12,50.2,100.0
-4,Wake Forest,ACC,12-1,1,12.5,12.5-1.5,12-13,49.8,100.0
-5,Ohio State,Big Ten,8-4,0,8.0,8.0-4.0,8-8,,100.0
-6,LSU,SEC,7-5,1,7.9,7.9-5.1,8-8,91.9,100.0
+1,Georgia,SEC,12-1,1,12.9,12.9-1.1,12-13,87.2,100.0
+2,Notre Dame,FBS Independents,11-1,1,11.7,11.7-1.3,11-12,69.0,100.0
+3,Texas,SEC,11-3,1,11.5,11.5-3.5,11-12,51.2,100.0
+4,Ohio State,Big Ten,8-4,0,8.0,8.0-4.0,8-8,,100.0
+5,Wake Forest,ACC,12-1,1,12.5,12.5-1.5,12-13,48.8,100.0
+6,LSU,SEC,7-5,1,7.9,7.9-5.1,8-8,91.3,100.0
 7,Tennessee,SEC,10-3,0,10.0,10.0-3.0,10-10,,100.0
 8,Utah,Big 12,14-0,0,14.0,14.0-0.0,14-14,,100.0
-9,Alabama,SEC,10-3,0,10.0,10.0-3.0,10-10,,100.0
-10,Oregon,Big Ten,9-4,0,9.0,9.0-4.0,9-9,,100.0
-11,Iowa,Big Ten,11-2,1,11.3,11.3-2.7,11-12,30.4,100.0
-12,Miami,ACC,12-3,0,12.0,12.0-3.0,12-12,,100.0
-13,Auburn,SEC,9-4,0,9.0,9.0-4.0,9-9,,100.0
-14,Indiana,Big Ten,11-3,0,11.0,11.0-3.0,11-11,,100.0
-15,Ole Miss,SEC,8-4,1,8.6,8.6-4.4,8-9,55.3,100.0
-16,Oklahoma,SEC,8-4,1,8.6,8.6-4.4,8-9,60.5,100.0
-17,USC,Big Ten,9-3,1,9.4,9.4-3.6,9-10,44.7,100.0
-18,BYU,Big 12,11-2,1,11.1,11.1-2.9,11-12,12.4,100.0
-19,Texas Tech,Big 12,11-3,0,11.0,11.0-3.0,11-11,,100.0
-20,Florida,SEC,8-4,1,8.5,8.5-4.5,8-9,54.2,100.0
-21,Missouri,SEC,7-5,1,7.6,7.6-5.4,7-8,62.0,100.0
-22,Arizona,Big 12,10-3,0,10.0,10.0-3.0,10-10,,100.0
-23,Wisconsin,Big Ten,8-4,1,8.4,8.4-4.6,8-9,39.5,100.0
-24,Washington,Big Ten,9-4,0,9.0,9.0-4.0,9-9,,100.0
-25,Nebraska,Big Ten,7-5,1,7.5,7.5-5.5,7-8,45.8,100.0
-26,Oklahoma State,Big 12,9-4,0,9.0,9.0-4.0,9-9,,100.0
-27,Northwestern,Big Ten,8-5,0,8.0,8.0-5.0,8-8,,100.0
-28,Louisville,ACC,8-5,0,8.0,8.0-5.0,8-8,,100.0
-29,UCLA,Big Ten,10-3,1,10.6,10.6-3.4,10-11,62.0,100.0
+9,Oregon,Big Ten,9-4,0,9.0,9.0-4.0,9-9,,100.0
+10,Alabama,SEC,10-3,0,10.0,10.0-3.0,10-10,,100.0
+11,Iowa,Big Ten,11-2,1,11.3,11.3-2.7,11-12,31.0,100.0
+12,Ole Miss,SEC,9-4,0,9.0,9.0-4.0,9-9,,100.0
+13,Indiana,Big Ten,11-3,0,11.0,11.0-3.0,11-11,,100.0
+14,Auburn,SEC,9-4,0,9.0,9.0-4.0,9-9,,100.0
+15,Miami,ACC,12-3,0,12.0,12.0-3.0,12-12,,100.0
+16,Oklahoma,SEC,8-4,1,8.6,8.6-4.4,8-9,60.3,100.0
+17,BYU,Big 12,11-2,1,11.1,11.1-2.9,11-12,12.8,100.0
+18,Texas Tech,Big 12,11-3,0,11.0,11.0-3.0,11-11,,100.0
+19,USC,Big Ten,9-4,0,9.0,9.0-4.0,9-9,,100.0
+20,Arizona,Big 12,10-3,0,10.0,10.0-3.0,10-10,,100.0
+21,Missouri,SEC,8-5,0,8.0,8.0-5.0,8-8,,100.0
+22,Florida,SEC,8-5,0,8.0,8.0-5.0,8-8,,100.0
+23,Wisconsin,Big Ten,8-4,1,8.4,8.4-4.6,8-9,39.7,100.0
+24,UCLA,Big Ten,11-3,0,11.0,11.0-3.0,11-11,,100.0
+25,Nebraska,Big Ten,8-5,0,8.0,8.0-5.0,8-8,,100.0
+26,Washington,Big Ten,9-4,0,9.0,9.0-4.0,9-9,,100.0
+27,Oklahoma State,Big 12,9-4,0,9.0,9.0-4.0,9-9,,100.0
+28,Northwestern,Big Ten,8-5,0,8.0,8.0-5.0,8-8,,100.0
+29,Louisville,ACC,8-5,0,8.0,8.0-5.0,8-8,,100.0
 30,Penn State,Big Ten,8-5,0,8.0,8.0-5.0,8-8,,100.0
-31,Texas A&M,SEC,4-8,0,4.0,4.0-8.0,4-4,,0.0
-32,Baylor,Big 12,6-6,1,6.4,6.4-6.6,6-7,38.0,100.0
+31,Baylor,Big 12,6-7,0,6.0,6.0-7.0,6-6,,100.0
+32,Texas A&M,SEC,4-8,0,4.0,4.0-8.0,4-4,,0.0
 33,Duke,ACC,7-6,0,7.0,7.0-6.0,7-7,,100.0
-34,South Carolina,SEC,7-6,0,7.0,7.0-6.0,7-7,,100.0
-35,Texas State,Sun Belt,8-5,0,8.0,8.0-5.0,8-8,,100.0
+34,Texas State,Sun Belt,8-5,0,8.0,8.0-5.0,8-8,,100.0
+35,South Carolina,SEC,7-6,0,7.0,7.0-6.0,7-7,,100.0
 36,Georgia Southern,Sun Belt,10-4,0,10.0,10.0-4.0,10-10,,100.0
-37,Kansas,Big 12,4-8,0,4.0,4.0-8.0,4-4,,0.0
-38,Kentucky,SEC,8-5,0,8.0,8.0-5.0,8-8,,100.0
-39,Houston,Big 12,9-4,0,9.0,9.0-4.0,9-9,,100.0
-40,Illinois,Big Ten,7-6,0,7.0,7.0-6.0,7-7,,100.0
+37,Illinois,Big Ten,7-6,0,7.0,7.0-6.0,7-7,,100.0
+38,Kansas,Big 12,4-8,0,4.0,4.0-8.0,4-4,,0.0
+39,Kentucky,SEC,8-5,0,8.0,8.0-5.0,8-8,,100.0
+40,Houston,Big 12,9-4,0,9.0,9.0-4.0,9-9,,100.0
 41,Virginia,ACC,7-6,0,7.0,7.0-6.0,7-7,,100.0
 42,North Carolina,ACC,6-7,0,6.0,6.0-7.0,6-6,,100.0
-43,SMU,ACC,7-5,1,7.4,7.4-5.6,7-8,38.0,100.0
-44,TCU,Big 12,5-7,0,5.0,5.0-7.0,5-5,,0.0
-45,James Madison,Sun Belt,10-3,0,10.0,10.0-3.0,10-10,,100.0
-46,New Mexico,Mountain West,12-2,0,12.0,12.0-2.0,12-12,,100.0
-47,Boise State,Mountain West,11-3,0,11.0,11.0-3.0,11-11,,100.0
-48,UCF,Big 12,7-6,0,7.0,7.0-6.0,7-7,,100.0
-49,Arkansas,SEC,4-8,0,4.0,4.0-8.0,4-4,,0.0
-50,Vanderbilt,SEC,4-8,0,4.0,4.0-8.0,4-4,,0.0
+43,TCU,Big 12,5-7,0,5.0,5.0-7.0,5-5,,0.0
+44,James Madison,Sun Belt,10-3,0,10.0,10.0-3.0,10-10,,100.0
+45,New Mexico,Mountain West,12-2,0,12.0,12.0-2.0,12-12,,100.0
+46,Boise State,Mountain West,11-3,0,11.0,11.0-3.0,11-11,,100.0
+47,UCF,Big 12,7-6,0,7.0,7.0-6.0,7-7,,100.0
+48,Arkansas,SEC,4-8,0,4.0,4.0-8.0,4-4,,0.0
+49,Vanderbilt,SEC,4-8,0,4.0,4.0-8.0,4-4,,0.0
+50,Arizona State,Big 12,6-7,0,6.0,6.0-7.0,6-6,,100.0
 51,Clemson,ACC,8-5,0,8.0,8.0-5.0,8-8,,100.0
-52,Arizona State,Big 12,6-7,0,6.0,6.0-7.0,6-6,,100.0
-53,Michigan,Big Ten,6-6,0,6.0,6.0-6.0,6-6,,100.0
-54,Iowa State,Big 12,6-6,1,6.1,6.1-6.9,6-6,8.1,100.0
+52,Michigan,Big Ten,6-6,0,6.0,6.0-6.0,6-6,,100.0
+53,SMU,ACC,7-6,0,7.0,7.0-6.0,7-7,,100.0
+54,Iowa State,Big 12,6-6,1,6.1,6.1-6.9,6-6,8.7,100.0
 55,Maryland,Big Ten,4-8,0,4.0,4.0-8.0,4-4,,0.0
-56,Florida State,ACC,5-7,0,5.0,5.0-7.0,5-5,,0.0
-57,Air Force,Mountain West,10-3,0,10.0,10.0-3.0,10-10,,100.0
+56,Air Force,Mountain West,10-3,0,10.0,10.0-3.0,10-10,,100.0
+57,Florida State,ACC,5-7,0,5.0,5.0-7.0,5-5,,0.0
 58,Colorado,Big 12,5-7,0,5.0,5.0-7.0,5-5,,0.0
-59,Liberty,Conference USA,11-3,0,11.0,11.0-3.0,11-11,,100.0
-60,Mississippi State,SEC,5-7,0,5.0,5.0-7.0,5-5,,0.0
+59,Mississippi State,SEC,5-7,0,5.0,5.0-7.0,5-5,,0.0
+60,Liberty,Conference USA,11-3,0,11.0,11.0-3.0,11-11,,100.0
 61,UConn,FBS Independents,8-5,0,8.0,8.0-5.0,8-8,,100.0
 62,Tulsa,American Athletic,8-5,0,8.0,8.0-5.0,8-8,,100.0
 63,Oregon State,Pac-12,7-6,0,7.0,7.0-6.0,7-7,,100.0
-64,Louisiana Tech,Conference USA,9-4,1,9.5,9.5-4.5,9-10,52.2,100.0
+64,Louisiana Tech,Conference USA,9-4,1,9.5,9.5-4.5,9-10,51.6,100.0
 65,Cincinnati,Big 12,6-7,0,6.0,6.0-7.0,6-6,,100.0
 66,North Texas,American Athletic,9-5,0,9.0,9.0-5.0,9-9,,100.0
-67,Memphis,American Athletic,8-4,1,8.5,8.5-4.5,8-9,47.8,100.0
+67,Memphis,American Athletic,8-4,1,8.5,8.5-4.5,8-9,48.4,100.0
 68,Stanford,ACC,8-5,0,8.0,8.0-5.0,8-8,,100.0
-69,Syracuse,ACC,5-7,0,5.0,5.0-7.0,5-5,,0.0
-70,NC State,ACC,5-7,0,5.0,5.0-7.0,5-5,,0.0
+69,NC State,ACC,5-7,0,5.0,5.0-7.0,5-5,,0.0
+70,Syracuse,ACC,5-7,0,5.0,5.0-7.0,5-5,,0.0
 71,West Virginia,Big 12,5-7,0,5.0,5.0-7.0,5-5,,0.0
 72,Minnesota,Big Ten,6-7,0,6.0,6.0-7.0,6-6,,100.0
 73,Army,American Athletic,8-5,0,8.0,8.0-5.0,8-8,,100.0
-74,North Dakota State,Other,10-3,1,10.7,10.7-3.3,10-11,70.5,100.0
-75,Pittsburgh,ACC,6-7,0,6.0,6.0-7.0,6-6,,100.0
-76,Michigan State,Big Ten,4-8,0,4.0,4.0-8.0,4-4,,0.0
+74,North Dakota State,Other,10-3,1,10.7,10.7-3.3,10-11,71.9,100.0
+75,Michigan State,Big Ten,4-8,0,4.0,4.0-8.0,4-4,,0.0
+76,Pittsburgh,ACC,6-7,0,6.0,6.0-7.0,6-6,,100.0
 77,UNLV,Mountain West,9-4,0,9.0,9.0-4.0,9-9,,100.0
 78,Fresno State,Mountain West,7-6,0,7.0,7.0-6.0,7-7,,100.0
 79,Kansas State,Big 12,4-8,0,4.0,4.0-8.0,4-4,,0.0
@@ -86,9 +86,9 @@ rank,team,conf,record_now,games_left,proj_wins,proj_record,w_range,p_win_out,p_b
 85,Purdue,Big Ten,3-9,0,3.0,3.0-9.0,3-3,,0.0
 86,Toledo,Mid-American,11-3,0,11.0,11.0-3.0,11-11,,100.0
 87,Jacksonville State,Conference USA,10-4,0,10.0,10.0-4.0,10-10,,100.0
-88,Boston College,ACC,5-7,0,5.0,5.0-7.0,5-5,,0.0
+88,Rutgers,Big Ten,3-9,0,3.0,3.0-9.0,3-3,,0.0
 89,Florida Atlantic,American Athletic,8-5,0,8.0,8.0-5.0,8-8,,100.0
-90,Rutgers,Big Ten,3-9,0,3.0,3.0-9.0,3-3,,0.0
+90,Boston College,ACC,5-7,0,5.0,5.0-7.0,5-5,,0.0
 91,Utah State,Mountain West,5-7,0,5.0,5.0-7.0,5-5,,0.0
 92,Miami (OH),Mid-American,9-4,0,9.0,9.0-4.0,9-9,,100.0
 93,Washington State,Pac-12,3-9,0,3.0,3.0-9.0,3-3,,0.0
@@ -100,7 +100,7 @@ rank,team,conf,record_now,games_left,proj_wins,proj_record,w_range,p_win_out,p_b
 99,Georgia State,Sun Belt,5-7,0,5.0,5.0-7.0,5-5,,0.0
 100,UAB,American Athletic,6-6,0,6.0,6.0-6.0,6-6,,100.0
 101,San Diego State,Mountain West,6-8,0,6.0,6.0-8.0,6-6,,100.0
-102,Ohio,Mid-American,8-4,1,8.3,8.3-4.7,8-9,29.5,100.0
+102,Ohio,Mid-American,8-4,1,8.3,8.3-4.7,8-9,28.1,100.0
 103,Wyoming,Mountain West,8-5,0,8.0,8.0-5.0,8-8,,100.0
 104,Delaware,Other,6-7,0,6.0,6.0-7.0,6-6,,100.0
 105,Buffalo,Mid-American,9-5,0,9.0,9.0-5.0,9-9,,100.0
@@ -111,8 +111,8 @@ rank,team,conf,record_now,games_left,proj_wins,proj_record,w_range,p_win_out,p_b
 110,Temple,American Athletic,3-9,0,3.0,3.0-9.0,3-3,,0.0
 111,Western Kentucky,Conference USA,4-8,0,4.0,4.0-8.0,4-4,,0.0
 112,South Alabama,Sun Belt,7-6,0,7.0,7.0-6.0,7-7,,100.0
-113,Florida International,Conference USA,5-7,0,5.0,5.0-7.0,5-5,,0.0
-114,San José State,Mountain West,5-8,0,5.0,5.0-8.0,5-5,,0.0
+113,San José State,Mountain West,5-8,0,5.0,5.0-8.0,5-5,,0.0
+114,Florida International,Conference USA,5-7,0,5.0,5.0-7.0,5-5,,0.0
 115,Old Dominion,Sun Belt,3-9,0,3.0,3.0-9.0,3-3,,0.0
 116,Hawai'i,Mountain West,4-8,0,4.0,4.0-8.0,4-4,,0.0
 117,Central Michigan,Mid-American,6-7,0,6.0,6.0-7.0,6-6,,100.0

@@ -9,7 +9,7 @@ Air Force,2022,5.3,43,Troy Calhoun,10,3,False
 Air Force,2023,1.7,56,Troy Calhoun,9,4,False
 Air Force,2024,-8.0,98,Troy Calhoun,5,7,False
 Air Force,2025,-8.7,94,Troy Calhoun,4,8,False
-Air Force,2026,2.0,57,Troy Calhoun,10,3,False
+Air Force,2026,2.0,56,Troy Calhoun,10,3,False
 Akron,2015,-1.8,78,Terry Bowden,8,5,False
 Akron,2016,-10.5,109,Terry Bowden,5,7,False
 Akron,2017,-12.4,108,Terry Bowden,7,7,False
@@ -31,7 +31,7 @@ Alabama,2022,26.1,3,Nick Saban,11,2,False
 Alabama,2023,22.9,6,Nick Saban,12,2,False
 Alabama,2024,19.8,9,Kalen DeBoer,9,4,True
 Alabama,2025,17.2,15,Kalen DeBoer,11,4,False
-Alabama,2026,21.8,9,Kalen DeBoer,10,3,False
+Alabama,2026,21.8,10,Kalen DeBoer,10,3,False
 App State,2015,7.4,33,Scott Satterfield,11,2,False
 App State,2016,6.0,37,Scott Satterfield,10,3,False
 App State,2017,6.5,38,Scott Satterfield,9,4,False
@@ -42,7 +42,7 @@ App State,2022,-1.0,70,Shawn Clark,6,6,False
 App State,2023,0.1,62,Shawn Clark,9,5,False
 App State,2024,-8.1,99,Shawn Clark,5,6,False
 App State,2025,-16.7,121,Dowell Loggains,5,8,True
-App State,2026,-8.0,97,Dowell Loggains,8,5,False
+App State,2026,-8.1,97,Dowell Loggains,8,5,False
 Arizona,2015,-0.5,71,Rich Rodriguez,7,6,False
 Arizona,2016,-10.2,106,Rich Rodriguez,3,9,False
 Arizona,2017,2.2,59,Rich Rodriguez,7,6,False
@@ -53,7 +53,7 @@ Arizona,2022,-3.6,79,Jedd Fisch,5,7,False
 Arizona,2023,14.1,17,Jedd Fisch,10,3,False
 Arizona,2024,-7.6,95,Brent Brennan,4,8,True
 Arizona,2025,10.3,29,Brent Brennan,9,4,False
-Arizona,2026,14.4,22,Brent Brennan,10,3,False
+Arizona,2026,14.4,20,Brent Brennan,10,3,False
 Arizona State,2015,3.0,54,Todd Graham,6,7,False
 Arizona State,2016,-8.4,98,Todd Graham,5,7,False
 Arizona State,2017,2.4,58,Todd Graham,7,6,False
@@ -64,7 +64,7 @@ Arizona State,2022,-2.2,73,Herm Edwards,3,9,False
 Arizona State,2023,-7.6,95,Kenny Dillingham,3,9,True
 Arizona State,2024,14.6,18,Kenny Dillingham,11,3,False
 Arizona State,2025,7.2,44,Kenny Dillingham,8,5,False
-Arizona State,2026,3.9,52,Kenny Dillingham,6,7,False
+Arizona State,2026,3.9,50,Kenny Dillingham,6,7,False
 Arkansas,2015,12.0,16,Bret Bielema,8,5,False
 Arkansas,2016,3.5,49,Bret Bielema,7,6,False
 Arkansas,2017,-1.2,69,Bret Bielema,4,8,False
@@ -75,7 +75,7 @@ Arkansas,2022,8.1,30,Sam Pittman,7,6,False
 Arkansas,2023,1.3,57,Sam Pittman,4,8,False
 Arkansas,2024,11.0,27,Sam Pittman,7,6,False
 Arkansas,2025,7.5,42,Sam Pittman,2,10,False
-Arkansas,2026,4.5,49,Ryan Silverfield,4,8,True
+Arkansas,2026,4.5,48,Ryan Silverfield,4,8,True
 Arkansas State,2015,1.2,61,Blake Anderson,9,4,False
 Arkansas State,2016,2.8,52,Blake Anderson,8,5,False
 Arkansas State,2017,0.4,66,Blake Anderson,7,5,False
@@ -108,7 +108,7 @@ Auburn,2022,6.6,38,Bryan Harsin,5,7,False
 Auburn,2023,6.4,40,Hugh Freeze,6,7,True
 Auburn,2024,10.6,30,Hugh Freeze,5,7,False
 Auburn,2025,11.5,26,Hugh Freeze,5,7,False
-Auburn,2026,20.3,13,Alex Golesh,9,4,True
+Auburn,2026,20.4,14,Alex Golesh,9,4,True
 BYU,2015,9.5,25,Bronco Mendenhall,9,4,False
 BYU,2016,6.4,32,Kalani Sitake,9,4,True
 BYU,2017,-7.2,95,Kalani Sitake,4,9,False
@@ -119,7 +119,7 @@ BYU,2022,0.3,64,Kalani Sitake,8,5,False
 BYU,2023,-4.0,79,Kalani Sitake,5,7,False
 BYU,2024,10.9,28,Kalani Sitake,11,2,False
 BYU,2025,14.6,20,Kalani Sitake,12,2,False
-BYU,2026,17.7,17,Kalani Sitake,11,2,False
+BYU,2026,17.8,16,Kalani Sitake,11,2,False
 Ball State,2015,-15.5,120,Pete Lembo,3,9,False
 Ball State,2016,-9.9,104,Mike Neu,4,8,True
 Ball State,2017,-28.1,130,Mike Neu,2,10,False
@@ -141,7 +141,7 @@ Baylor,2022,7.4,36,Dave Aranda,6,7,False
 Baylor,2023,-5.4,88,Dave Aranda,3,9,False
 Baylor,2024,10.3,31,Dave Aranda,8,5,False
 Baylor,2025,2.5,61,Dave Aranda,5,7,False
-Baylor,2026,9.9,32,Dave Aranda,6,6,False
+Baylor,2026,10.1,31,Dave Aranda,6,7,False
 Boise State,2015,12.6,11,Bryan Harsin,9,4,False
 Boise State,2016,5.8,38,Bryan Harsin,10,3,False
 Boise State,2017,7.0,37,Bryan Harsin,11,3,False
@@ -152,7 +152,7 @@ Boise State,2022,2.6,57,Andy Avalos,10,4,False
 Boise State,2023,4.7,49,Andy Avalos,8,6,False
 Boise State,2024,7.6,39,Spencer Danielson,12,2,True
 Boise State,2025,1.4,65,Spencer Danielson,9,5,False
-Boise State,2026,5.0,47,Spencer Danielson,11,3,False
+Boise State,2026,5.0,46,Spencer Danielson,11,3,False
 Boston College,2015,-0.1,66,Steve Addazio,3,9,False
 Boston College,2016,-5.0,86,Steve Addazio,7,6,False
 Boston College,2017,10.2,27,Steve Addazio,7,6,False
@@ -163,7 +163,7 @@ Boston College,2022,-6.9,93,Jeff Hafley,3,9,False
 Boston College,2023,-2.7,71,Jeff Hafley,7,6,False
 Boston College,2024,4.5,50,Bill O'Brien,7,6,True
 Boston College,2025,-2.6,76,Bill O'Brien,2,10,False
-Boston College,2026,-4.8,88,Bill O'Brien,5,7,False
+Boston College,2026,-4.9,89,Bill O'Brien,5,7,False
 Bowling Green,2015,10.8,21,Dino Babers,10,4,False
 Bowling Green,2016,-9.7,101,Mike Jinks,4,8,True
 Bowling Green,2017,-14.5,114,Mike Jinks,2,10,False
@@ -196,7 +196,7 @@ California,2022,-3.2,78,Justin Wilcox,4,8,False
 California,2023,1.3,57,Justin Wilcox,6,7,False
 California,2024,0.3,63,Justin Wilcox,6,7,False
 California,2025,-1.4,73,Justin Wilcox,7,6,False
-California,2026,-7.6,96,Tosh Lupoi,4,8,True
+California,2026,-7.8,96,Tosh Lupoi,4,8,True
 Central Michigan,2015,-0.2,67,John Bonamego,7,6,False
 Central Michigan,2016,-8.8,99,John Bonamego,6,7,False
 Central Michigan,2017,-4.9,86,John Bonamego,8,5,False
@@ -240,7 +240,7 @@ Clemson,2022,15.7,11,Dabo Swinney,11,3,False
 Clemson,2023,13.5,18,Dabo Swinney,9,4,False
 Clemson,2024,13.6,21,Dabo Swinney,10,4,False
 Clemson,2025,11.5,26,Dabo Swinney,7,6,False
-Clemson,2026,4.0,51,Dabo Swinney,8,5,False
+Clemson,2026,3.9,50,Dabo Swinney,8,5,False
 Coastal Carolina,2017,-16.2,116,Jamey Chadwell,3,9,False
 Coastal Carolina,2018,-16.0,115,Joe Moglia,5,7,True
 Coastal Carolina,2019,-12.8,112,Jamey Chadwell,5,7,True
@@ -260,7 +260,7 @@ Colorado,2022,-19.4,126,Karl Dorrell,1,11,False
 Colorado,2023,-4.6,81,Deion Sanders,4,8,True
 Colorado,2024,9.7,33,Deion Sanders,9,4,False
 Colorado,2025,-4.7,85,Deion Sanders,3,9,False
-Colorado,2026,1.8,58,Deion Sanders,5,7,False
+Colorado,2026,1.9,58,Deion Sanders,5,7,False
 Colorado State,2015,-3.4,83,Mike Bobo,7,6,False
 Colorado State,2016,3.6,48,Mike Bobo,7,6,False
 Colorado State,2017,-2.7,73,Mike Bobo,7,6,False
@@ -284,7 +284,7 @@ Duke,2022,5.6,42,Mike Elko,9,4,True
 Duke,2023,7.0,37,Mike Elko,8,5,False
 Duke,2024,2.1,57,Manny Diaz,9,4,True
 Duke,2025,7.4,43,Manny Diaz,9,5,False
-Duke,2026,9.9,32,Manny Diaz,7,6,False
+Duke,2026,9.8,33,Manny Diaz,7,6,False
 East Carolina,2015,-0.5,71,Ruffin McNeill,5,7,False
 East Carolina,2016,-8.0,94,Scottie Montgomery,3,9,True
 East Carolina,2017,-18.0,123,Scottie Montgomery,3,9,False
@@ -317,7 +317,7 @@ Florida,2022,8.7,27,Billy Napier,6,7,True
 Florida,2023,9.1,27,Billy Napier,5,7,False
 Florida,2024,16.6,12,Billy Napier,8,5,False
 Florida,2025,8.6,38,Billy Napier,4,8,False
-Florida,2026,14.7,20,Jon Sumrall,8,4,True
+Florida,2026,14.0,22,Jon Sumrall,8,5,True
 Florida Atlantic,2015,-7.6,98,Charlie Partridge,3,9,False
 Florida Atlantic,2016,-16.1,124,Charlie Partridge,3,9,False
 Florida Atlantic,2017,9.7,28,Lane Kiffin,11,3,True
@@ -350,7 +350,7 @@ Florida State,2022,17.8,8,Mike Norvell,10,3,False
 Florida State,2023,15.3,16,Mike Norvell,13,1,False
 Florida State,2024,-2.6,75,Mike Norvell,2,10,False
 Florida State,2025,9.7,32,Mike Norvell,5,7,False
-Florida State,2026,2.2,56,Mike Norvell,5,7,False
+Florida State,2026,2.0,56,Mike Norvell,5,7,False
 Fresno State,2015,-14.9,118,Tim DeRuyter,3,9,False
 Fresno State,2016,-14.7,122,Tim DeRuyter,1,11,False
 Fresno State,2017,3.0,56,Jeff Tedford,10,4,True
@@ -405,7 +405,7 @@ Georgia Tech,2022,-4.0,81,Geoff Collins,5,7,False
 Georgia Tech,2023,6.2,43,Brent Key,7,6,True
 Georgia Tech,2024,8.8,35,Brent Key,7,6,False
 Georgia Tech,2025,9.3,36,Brent Key,9,4,False
-Georgia Tech,2026,-2.8,82,Brent Key,3,9,False
+Georgia Tech,2026,-2.9,83,Brent Key,3,9,False
 Hawai'i,2015,-17.9,124,Norm Chow,3,10,False
 Hawai'i,2016,-9.7,101,Nick Rolovich,7,7,True
 Hawai'i,2017,-17.9,122,Nick Rolovich,3,9,False
@@ -427,7 +427,7 @@ Houston,2022,4.5,45,Dana Holgorsen,8,5,False
 Houston,2023,-4.7,82,Dana Holgorsen,4,8,False
 Houston,2024,-3.2,79,Willie Fritz,4,8,True
 Houston,2025,4.6,51,Willie Fritz,10,3,False
-Houston,2026,8.2,39,Willie Fritz,9,4,False
+Houston,2026,8.3,39,Willie Fritz,9,4,False
 Idaho,2015,-12.7,110,,4,8,False
 Idaho,2016,-3.0,81,,9,4,False
 Idaho,2017,-11.2,106,,4,8,False
@@ -441,7 +441,7 @@ Illinois,2022,9.6,25,Bret Bielema,8,5,False
 Illinois,2023,0.5,60,Bret Bielema,5,7,False
 Illinois,2024,9.5,34,Bret Bielema,10,3,False
 Illinois,2025,10.4,28,Bret Bielema,9,4,False
-Illinois,2026,8.2,39,Bret Bielema,7,6,False
+Illinois,2026,8.4,37,Bret Bielema,7,6,False
 Indiana,2015,-0.4,69,Kevin Wilson,6,7,False
 Indiana,2016,-0.4,67,Kevin Wilson,6,7,False
 Indiana,2017,5.2,45,Tom Allen,5,7,True
@@ -452,7 +452,7 @@ Indiana,2022,-5.9,87,Tom Allen,4,8,False
 Indiana,2023,-3.7,78,Tom Allen,3,9,False
 Indiana,2024,20.7,8,Curt Cignetti,11,2,True
 Indiana,2025,35.4,1,Curt Cignetti,16,0,False
-Indiana,2026,20.3,13,Curt Cignetti,11,3,False
+Indiana,2026,20.5,13,Curt Cignetti,11,3,False
 Iowa,2015,5.1,42,Kirk Ferentz,12,2,False
 Iowa,2016,3.5,49,Kirk Ferentz,8,5,False
 Iowa,2017,13.7,15,Kirk Ferentz,8,5,False
@@ -463,7 +463,7 @@ Iowa,2022,8.3,28,Kirk Ferentz,8,5,False
 Iowa,2023,2.4,53,Kirk Ferentz,10,4,False
 Iowa,2024,10.8,29,Kirk Ferentz,8,5,False
 Iowa,2025,17.7,13,Kirk Ferentz,9,4,False
-Iowa,2026,21.1,11,Kirk Ferentz,11,2,False
+Iowa,2026,21.2,11,Kirk Ferentz,11,2,False
 Iowa State,2015,-5.2,96,Paul Rhoads,3,9,False
 Iowa State,2016,-2.3,78,Matt Campbell,3,9,True
 Iowa State,2017,8.7,31,Matt Campbell,8,5,False
@@ -483,7 +483,7 @@ James Madison,2022,4.3,48,Curt Cignetti,8,3,False
 James Madison,2023,6.4,40,Curt Cignetti,11,2,False
 James Madison,2024,-2.0,73,Bob Chesney,9,4,True
 James Madison,2025,12.0,24,Bob Chesney,12,2,False
-James Madison,2026,6.0,44,Billy Napier,10,3,True
+James Madison,2026,5.9,44,Billy Napier,10,3,True
 Kansas,2015,-22.9,127,David Beaty,0,12,False
 Kansas,2016,-12.3,116,David Beaty,2,10,False
 Kansas,2017,-17.5,121,David Beaty,1,11,False
@@ -530,7 +530,7 @@ Kentucky,2022,6.5,39,Mark Stoops,7,6,False
 Kentucky,2023,7.7,31,Mark Stoops,7,6,False
 Kentucky,2024,5.1,46,Mark Stoops,4,8,False
 Kentucky,2025,3.0,57,Mark Stoops,5,7,False
-Kentucky,2026,8.3,38,Will Stein,8,5,True
+Kentucky,2026,8.3,39,Will Stein,8,5,True
 LSU,2015,12.0,16,Les Miles,9,3,False
 LSU,2016,19.0,6,Les Miles,8,4,False
 LSU,2017,14.5,13,Ed Orgeron,9,4,True
@@ -541,7 +541,7 @@ LSU,2022,19.8,7,Brian Kelly,10,4,True
 LSU,2023,18.9,10,Brian Kelly,10,3,False
 LSU,2024,15.9,15,Brian Kelly,9,4,False
 LSU,2025,9.2,37,Brian Kelly,7,6,False
-LSU,2026,23.8,6,Lane Kiffin,7,5,True
+LSU,2026,23.9,6,Lane Kiffin,7,5,True
 Liberty,2018,-11.0,102,Turner Gill,6,6,False
 Liberty,2019,-8.2,95,Hugh Freeze,8,5,True
 Liberty,2021,2.6,58,Hugh Freeze,8,5,False
@@ -582,7 +582,7 @@ Louisville,2022,12.3,19,Scott Satterfield,8,5,False
 Louisville,2023,10.6,21,Jeff Brohm,10,4,True
 Louisville,2024,15.2,17,Jeff Brohm,9,4,False
 Louisville,2025,11.6,25,Jeff Brohm,9,4,False
-Louisville,2026,11.4,28,Jeff Brohm,8,5,False
+Louisville,2026,11.3,29,Jeff Brohm,8,5,False
 Marshall,2015,4.6,46,Doc Holliday,10,3,False
 Marshall,2016,-12.1,113,Doc Holliday,3,9,False
 Marshall,2017,-2.8,75,Doc Holliday,8,5,False
@@ -637,7 +637,7 @@ Miami,2022,-2.0,71,Mario Cristobal,5,7,True
 Miami,2023,8.8,28,Mario Cristobal,7,6,False
 Miami,2024,15.4,16,Mario Cristobal,10,3,False
 Miami,2025,26.2,4,Mario Cristobal,13,3,False
-Miami,2026,20.4,12,Mario Cristobal,12,3,False
+Miami,2026,20.3,15,Mario Cristobal,12,3,False
 Miami (OH),2015,-12.2,106,Chuck Martin,3,9,False
 Miami (OH),2016,-4.3,83,Chuck Martin,6,7,False
 Miami (OH),2017,-8.1,98,Chuck Martin,5,7,False
@@ -659,7 +659,7 @@ Michigan,2022,22.6,5,Jim Harbaugh,13,1,False
 Michigan,2023,27.2,2,Jesse Minter,15,0,True
 Michigan,2024,16.0,14,Sherrone Moore,8,5,True
 Michigan,2025,12.1,23,Sherrone Moore,9,4,False
-Michigan,2026,3.6,53,Kyle Whittingham,6,6,True
+Michigan,2026,3.9,50,Kyle Whittingham,6,6,True
 Michigan State,2015,8.7,28,Mark Dantonio,12,2,False
 Michigan State,2016,1.7,55,Mark Dantonio,3,9,False
 Michigan State,2017,11.1,26,Mark Dantonio,10,3,False
@@ -670,7 +670,7 @@ Michigan State,2022,1.5,60,Mel Tucker,5,7,False
 Michigan State,2023,-5.8,91,Mel Tucker,4,8,False
 Michigan State,2024,-2.6,75,Jonathan Smith,5,7,True
 Michigan State,2025,1.1,66,Jonathan Smith,4,8,False
-Michigan State,2026,-1.5,76,Pat Fitzgerald,4,8,True
+Michigan State,2026,-1.3,75,Pat Fitzgerald,4,8,True
 Middle Tennessee,2015,1.9,56,Rick Stockstill,7,6,False
 Middle Tennessee,2016,-5.6,88,Rick Stockstill,8,5,False
 Middle Tennessee,2017,-4.6,84,Rick Stockstill,7,6,False
@@ -692,7 +692,7 @@ Minnesota,2022,10.0,24,PJ Fleck,9,4,False
 Minnesota,2023,-3.3,74,PJ Fleck,6,7,False
 Minnesota,2024,14.2,20,PJ Fleck,8,5,False
 Minnesota,2025,1.7,64,PJ Fleck,8,5,False
-Minnesota,2026,-0.8,72,PJ Fleck,6,7,False
+Minnesota,2026,-0.6,71,PJ Fleck,6,7,False
 Mississippi State,2015,12.5,12,Dan Mullen,9,4,False
 Mississippi State,2016,0.4,57,Dan Mullen,6,7,False
 Mississippi State,2017,13.1,18,Dan Mullen,9,4,False
@@ -703,7 +703,7 @@ Mississippi State,2022,12.4,18,Mike Leach,9,4,False
 Mississippi State,2023,-0.9,66,Zach Arnett,5,7,True
 Mississippi State,2024,0.3,63,Jeff Lebby,2,10,True
 Mississippi State,2025,3.1,56,Jeff Lebby,5,8,False
-Mississippi State,2026,1.4,60,Jeff Lebby,5,7,False
+Mississippi State,2026,1.5,59,Jeff Lebby,5,7,False
 Missouri,2015,-1.6,75,Gary Pinkel,5,7,False
 Missouri,2016,-2.1,77,Barry Odom,4,8,True
 Missouri,2017,8.5,32,Barry Odom,7,6,False
@@ -714,7 +714,7 @@ Missouri,2022,4.9,44,Eli Drinkwitz,6,7,False
 Missouri,2023,20.1,9,Eli Drinkwitz,11,2,False
 Missouri,2024,12.8,22,Eli Drinkwitz,10,3,False
 Missouri,2025,14.0,21,Eli Drinkwitz,8,5,False
-Missouri,2026,14.5,21,Eli Drinkwitz,7,5,False
+Missouri,2026,14.3,21,Eli Drinkwitz,8,5,False
 Missouri State,2025,-10.7,101,Ryan Beard,7,6,False
 Missouri State,2026,-16.6,123,Casey Woods,4,8,True
 NC State,2015,3.4,51,Dave Doeren,7,6,False
@@ -727,7 +727,7 @@ NC State,2022,6.0,40,Dave Doeren,8,5,False
 NC State,2023,9.9,26,Dave Doeren,9,4,False
 NC State,2024,1.1,60,Dave Doeren,6,7,False
 NC State,2025,8.4,39,Dave Doeren,8,5,False
-NC State,2026,-0.3,70,Dave Doeren,5,7,False
+NC State,2026,-0.4,69,Dave Doeren,5,7,False
 Navy,2015,9.6,24,Ken Niumatalolo,11,2,False
 Navy,2016,5.1,42,Ken Niumatalolo,9,5,False
 Navy,2017,5.1,46,Ken Niumatalolo,7,6,False
@@ -749,7 +749,7 @@ Nebraska,2022,-0.4,67,Scott Frost,4,8,False
 Nebraska,2023,1.3,57,Matt Rhule,5,7,True
 Nebraska,2024,7.9,38,Matt Rhule,7,6,False
 Nebraska,2025,2.6,60,Matt Rhule,7,6,False
-Nebraska,2026,12.9,25,Matt Rhule,7,5,False
+Nebraska,2026,13.6,25,Matt Rhule,8,5,False
 Nevada,2015,-4.4,93,Brian Polian,7,6,False
 Nevada,2016,-8.3,96,Brian Polian,5,7,False
 Nevada,2017,-9.0,99,Jay Norvell,3,9,True
@@ -760,7 +760,7 @@ Nevada,2022,-19.0,125,Ken Wilson,2,10,True
 Nevada,2023,-21.9,132,Ken Wilson,2,10,False
 Nevada,2024,-12.0,109,Jeff Choate,3,10,True
 Nevada,2025,-15.9,118,Jeff Choate,3,9,False
-Nevada,2026,-13.0,109,Jeff Choate,5,7,False
+Nevada,2026,-12.9,109,Jeff Choate,5,7,False
 New Mexico,2015,-3.7,85,Bob Davie,7,6,False
 New Mexico,2016,-0.5,68,Bob Davie,9,4,False
 New Mexico,2017,-16.3,117,Bob Davie,3,9,False
@@ -771,7 +771,7 @@ New Mexico,2022,-21.5,129,Danny Gonzales,2,10,False
 New Mexico,2023,-15.0,121,Danny Gonzales,4,8,False
 New Mexico,2024,-13.1,116,Bronco Mendenhall,5,7,True
 New Mexico,2025,-3.8,81,Jason Eck,9,4,True
-New Mexico,2026,5.6,46,Jason Eck,12,2,False
+New Mexico,2026,5.6,45,Jason Eck,12,2,False
 New Mexico State,2015,-16.2,121,Doug Martin,3,9,False
 New Mexico State,2016,-14.2,120,Doug Martin,3,9,False
 New Mexico State,2017,-9.7,101,Doug Martin,7,6,False
@@ -827,7 +827,7 @@ Northwestern,2022,-8.5,98,Pat Fitzgerald,1,11,False
 Northwestern,2023,1.8,55,David Braun,8,5,True
 Northwestern,2024,-2.1,74,David Braun,4,8,False
 Northwestern,2025,5.2,50,David Braun,7,6,False
-Northwestern,2026,11.5,27,David Braun,8,5,False
+Northwestern,2026,11.6,28,David Braun,8,5,False
 Notre Dame,2015,11.5,18,Brian Kelly,10,3,False
 Notre Dame,2016,7.4,23,Brian Kelly,4,8,False
 Notre Dame,2017,15.9,11,Brian Kelly,10,3,False
@@ -838,7 +838,7 @@ Notre Dame,2022,13.2,15,Marcus Freeman,9,4,True
 Notre Dame,2023,24.3,4,Marcus Freeman,10,3,False
 Notre Dame,2024,27.2,2,Marcus Freeman,14,2,False
 Notre Dame,2025,29.4,3,Marcus Freeman,10,2,False
-Notre Dame,2026,29.0,2,Marcus Freeman,11,1,False
+Notre Dame,2026,28.7,2,Marcus Freeman,11,1,False
 Ohio,2015,-1.9,81,Frank Solich,8,5,False
 Ohio,2016,-2.6,79,Frank Solich,8,6,False
 Ohio,2017,3.6,53,Frank Solich,9,4,False
@@ -860,7 +860,7 @@ Ohio State,2022,26.4,2,Ryan Day,11,2,False
 Ohio State,2023,23.6,5,Ryan Day,11,2,False
 Ohio State,2024,32.1,1,Ryan Day,14,2,False
 Ohio State,2025,29.8,2,Ryan Day,12,2,False
-Ohio State,2026,24.9,5,Ryan Day,8,4,False
+Ohio State,2026,25.0,4,Ryan Day,8,4,False
 Oklahoma,2015,17.6,4,Bob Stoops,11,2,False
 Oklahoma,2016,19.6,4,Bob Stoops,11,2,False
 Oklahoma,2017,23.6,6,Lincoln Riley,12,2,True
@@ -882,7 +882,7 @@ Oklahoma State,2022,3.2,55,Mike Gundy,7,6,False
 Oklahoma State,2023,4.8,48,Mike Gundy,10,4,False
 Oklahoma State,2024,-5.9,89,Mike Gundy,3,9,False
 Oklahoma State,2025,-10.8,102,Mike Gundy,1,11,False
-Oklahoma State,2026,12.2,26,Eric Morris,9,4,True
+Oklahoma State,2026,12.2,27,Eric Morris,9,4,True
 Old Dominion,2015,-12.3,108,Bobby Wilder,5,7,False
 Old Dominion,2016,-0.1,64,Bobby Wilder,10,3,False
 Old Dominion,2017,-17.1,119,Bobby Wilder,5,7,False
@@ -904,7 +904,7 @@ Ole Miss,2022,10.4,22,Lane Kiffin,8,5,False
 Ole Miss,2023,15.9,14,Lane Kiffin,11,2,False
 Ole Miss,2024,24.8,3,Lane Kiffin,10,3,False
 Ole Miss,2025,21.3,7,Lane Kiffin,13,2,False
-Ole Miss,2026,19.8,15,Pete Golding,8,4,True
+Ole Miss,2026,20.9,12,Pete Golding,9,4,True
 Oregon,2015,7.4,33,Mark Helfrich,9,4,False
 Oregon,2016,-2.9,80,Mark Helfrich,4,8,False
 Oregon,2017,7.1,36,Willie Taggart,7,6,True
@@ -915,7 +915,7 @@ Oregon,2022,13.0,17,Dan Lanning,10,3,True
 Oregon,2023,26.7,3,Dan Lanning,12,2,False
 Oregon,2024,22.5,6,Dan Lanning,13,1,False
 Oregon,2025,25.4,5,Dan Lanning,13,2,False
-Oregon,2026,21.7,10,Dan Lanning,9,4,False
+Oregon,2026,21.9,8,Dan Lanning,9,4,False
 Oregon State,2015,-12.8,111,Gary Andersen,2,10,False
 Oregon State,2016,-1.9,74,Gary Andersen,4,8,False
 Oregon State,2017,-13.8,112,Gary Andersen,1,11,False
@@ -948,7 +948,7 @@ Pittsburgh,2022,9.3,26,Pat Narduzzi,9,4,False
 Pittsburgh,2023,-1.0,68,Pat Narduzzi,3,9,False
 Pittsburgh,2024,0.5,61,Pat Narduzzi,7,6,False
 Pittsburgh,2025,9.6,34,Pat Narduzzi,8,5,False
-Pittsburgh,2026,-1.3,75,Pat Narduzzi,6,7,False
+Pittsburgh,2026,-1.4,76,Pat Narduzzi,6,7,False
 Purdue,2015,-9.2,100,Darrell Hazell,2,10,False
 Purdue,2016,-12.2,114,Darrell Hazell,3,9,False
 Purdue,2017,6.3,39,Jeff Brohm,7,6,True
@@ -959,7 +959,7 @@ Purdue,2022,1.2,61,Jeff Brohm,8,6,False
 Purdue,2023,-0.9,66,Ryan Walters,4,8,True
 Purdue,2024,-11.3,107,Ryan Walters,1,11,False
 Purdue,2025,-4.8,86,Barry Odom,2,10,True
-Purdue,2026,-3.6,85,Barry Odom,3,9,False
+Purdue,2026,-3.5,85,Barry Odom,3,9,False
 Rice,2015,-13.9,115,David Bailiff,5,7,False
 Rice,2016,-14.6,121,David Bailiff,3,9,False
 Rice,2017,-20.2,124,David Bailiff,1,11,False
@@ -981,7 +981,7 @@ Rutgers,2022,-8.7,99,Greg Schiano,4,8,False
 Rutgers,2023,2.9,52,Greg Schiano,7,6,False
 Rutgers,2024,5.6,43,Greg Schiano,7,6,False
 Rutgers,2025,2.3,63,Greg Schiano,5,7,False
-Rutgers,2026,-4.9,89,Greg Schiano,3,9,False
+Rutgers,2026,-4.8,88,Greg Schiano,3,9,False
 SMU,2015,-13.6,112,Chad Morris,2,10,False
 SMU,2016,-8.2,95,Chad Morris,5,7,False
 SMU,2017,-7.4,96,Chad Morris,7,6,False
@@ -992,7 +992,7 @@ SMU,2022,2.8,56,Rhett Lashlee,7,6,True
 SMU,2023,10.5,22,Rhett Lashlee,11,3,False
 SMU,2024,16.1,13,Rhett Lashlee,11,3,False
 SMU,2025,15.8,18,Rhett Lashlee,9,4,False
-SMU,2026,6.3,43,Rhett Lashlee,7,5,False
+SMU,2026,3.3,53,Rhett Lashlee,7,6,False
 Sacramento State,2026,-22.3,133,,2,10,False
 Sam Houston,2023,-12.5,116,KC Keeler,3,9,False
 Sam Houston,2024,-8.5,100,KC Keeler,10,3,False
@@ -1074,7 +1074,7 @@ Stanford,2022,-7.5,94,David Shaw,3,9,False
 Stanford,2023,-11.0,110,Troy Taylor,3,9,True
 Stanford,2024,-5.7,88,Troy Taylor,3,9,False
 Stanford,2025,-2.4,74,Frank Reich,4,8,True
-Stanford,2026,0.2,68,Tavita Pritchard,8,5,True
+Stanford,2026,-0.1,68,Tavita Pritchard,8,5,True
 Syracuse,2015,-4.2,90,Scott Shafer,4,8,False
 Syracuse,2016,-7.4,93,Dino Babers,4,8,True
 Syracuse,2017,-2.5,72,Dino Babers,4,8,False
@@ -1085,7 +1085,7 @@ Syracuse,2022,3.6,51,Dino Babers,7,6,False
 Syracuse,2023,-7.2,94,Dino Babers,6,7,False
 Syracuse,2024,5.5,44,Fran Brown,10,3,True
 Syracuse,2025,-7.5,92,Fran Brown,3,9,False
-Syracuse,2026,-0.2,69,Fran Brown,5,7,False
+Syracuse,2026,-0.4,69,Fran Brown,5,7,False
 TCU,2015,10.3,23,Gary Patterson,11,2,False
 TCU,2016,1.9,54,Gary Patterson,6,7,False
 TCU,2017,14.4,14,Gary Patterson,11,3,False
@@ -1096,7 +1096,7 @@ TCU,2022,14.2,14,Sonny Dykes,13,2,True
 TCU,2023,8.6,29,Sonny Dykes,5,7,False
 TCU,2024,11.2,26,Sonny Dykes,9,4,False
 TCU,2025,9.8,31,Sonny Dykes,9,4,False
-TCU,2026,6.0,44,Sonny Dykes,5,7,False
+TCU,2026,6.0,43,Sonny Dykes,5,7,False
 Temple,2015,5.7,41,Matt Rhule,10,4,False
 Temple,2016,8.5,21,Matt Rhule,10,4,False
 Temple,2017,0.1,67,Geoff Collins,7,6,True
@@ -1129,7 +1129,7 @@ Texas,2022,17.1,10,Steve Sarkisian,8,5,False
 Texas,2023,21.0,7,Steve Sarkisian,12,2,False
 Texas,2024,24.5,4,Steve Sarkisian,13,3,False
 Texas,2025,18.1,12,Steve Sarkisian,10,3,False
-Texas,2026,25.1,3,Steve Sarkisian,11,3,False
+Texas,2026,25.2,3,Steve Sarkisian,11,3,False
 Texas A&M,2015,3.5,49,Kevin Sumlin,8,5,False
 Texas A&M,2016,6.9,29,Kevin Sumlin,8,5,False
 Texas A&M,2017,5.4,43,Kevin Sumlin,7,6,False
@@ -1140,7 +1140,7 @@ Texas A&M,2022,7.7,34,Jimbo Fisher,5,7,False
 Texas A&M,2023,12.5,19,Jimbo Fisher,7,6,False
 Texas A&M,2024,12.5,23,Mike Elko,8,5,True
 Texas A&M,2025,19.8,9,Mike Elko,11,2,False
-Texas A&M,2026,10.0,31,Mike Elko,4,8,False
+Texas A&M,2026,10.0,32,Mike Elko,4,8,False
 Texas State,2015,-15.4,119,Dennis Franchione,3,9,False
 Texas State,2016,-24.7,128,Everett Withers,2,10,True
 Texas State,2017,-21.5,125,Everett Withers,2,10,False
@@ -1151,7 +1151,7 @@ Texas State,2022,-14.5,119,Jake Spavital,4,8,False
 Texas State,2023,-5.0,84,GJ Kinne,8,5,True
 Texas State,2024,0.1,66,GJ Kinne,8,5,False
 Texas State,2025,-0.3,67,GJ Kinne,7,6,False
-Texas State,2026,8.8,35,GJ Kinne,8,5,False
+Texas State,2026,8.9,34,GJ Kinne,8,5,False
 Texas Tech,2015,-1.2,74,Kliff Kingsbury,7,6,False
 Texas Tech,2016,0.3,58,Kliff Kingsbury,5,7,False
 Texas Tech,2017,4.0,49,Kliff Kingsbury,6,7,False
@@ -1162,7 +1162,7 @@ Texas Tech,2022,10.6,21,Joey McGuire,8,5,True
 Texas Tech,2023,5.6,45,Joey McGuire,7,6,False
 Texas Tech,2024,4.3,51,Joey McGuire,8,5,False
 Texas Tech,2025,25.3,6,Joey McGuire,12,2,False
-Texas Tech,2026,17.7,17,Joey McGuire,11,3,False
+Texas Tech,2026,17.7,18,Joey McGuire,11,3,False
 Toledo,2015,10.8,21,Matt Campbell,10,2,False
 Toledo,2016,6.4,32,Jason Candle,9,4,True
 Toledo,2017,0.9,64,Jason Candle,11,3,False
@@ -1184,7 +1184,7 @@ Troy,2022,0.5,62,Jon Sumrall,12,2,True
 Troy,2023,7.3,35,Jon Sumrall,11,3,False
 Troy,2024,-6.6,92,Gerad Parker,4,8,True
 Troy,2025,-9.5,95,Gerad Parker,8,6,False
-Troy,2026,-17.1,125,Gerad Parker,4,8,False
+Troy,2026,-17.2,125,Gerad Parker,4,8,False
 Tulane,2015,-14.1,116,Curtis Johnson,3,9,False
 Tulane,2016,-7.0,91,Willie Fritz,4,8,True
 Tulane,2017,-5.0,87,Willie Fritz,5,7,False
@@ -1206,7 +1206,7 @@ Tulsa,2022,-3.0,76,Philip Montgomery,5,7,False
 Tulsa,2023,-13.0,117,Kevin Wilson,4,8,True
 Tulsa,2024,-28.7,133,Kevin Wilson,3,9,False
 Tulsa,2025,-13.5,113,Tre Lamb,4,8,True
-Tulsa,2026,1.3,62,Tre Lamb,8,5,False
+Tulsa,2026,1.3,61,Tre Lamb,8,5,False
 UAB,2017,-11.0,104,Bill Clark,8,5,False
 UAB,2018,2.6,57,Bill Clark,11,3,False
 UAB,2019,-8.5,98,Bill Clark,9,5,False
@@ -1226,7 +1226,7 @@ UCF,2022,4.2,49,Gus Malzahn,9,5,False
 UCF,2023,7.7,31,Gus Malzahn,6,7,False
 UCF,2024,5.1,46,Gus Malzahn,4,8,False
 UCF,2025,-1.2,70,Scott Frost,5,7,True
-UCF,2026,4.6,48,Scott Frost,7,6,False
+UCF,2026,4.6,47,Scott Frost,7,6,False
 UCLA,2015,6.2,39,Jim Mora,8,5,False
 UCLA,2016,0.3,58,Jim Mora,4,8,False
 UCLA,2017,0.5,65,Jim Mora,6,7,False
@@ -1237,7 +1237,7 @@ UCLA,2022,7.8,32,Chip Kelly,9,4,False
 UCLA,2023,7.3,35,Chip Kelly,8,5,False
 UCLA,2024,4.3,51,DeShaun Foster,5,7,True
 UCLA,2025,-2.7,77,DeShaun Foster,3,9,False
-UCLA,2026,11.0,29,Bob Chesney,10,3,True
+UCLA,2026,13.7,24,Bob Chesney,11,3,True
 UConn,2015,-3.1,82,Bob Diaco,6,7,False
 UConn,2016,-16.5,126,Bob Diaco,3,9,False
 UConn,2017,-16.3,117,Randy Edsall,3,9,True
@@ -1248,7 +1248,7 @@ UConn,2022,-12.7,117,Jim Mora,6,7,True
 UConn,2023,-12.3,114,Jim Mora,3,9,False
 UConn,2024,-1.8,72,Jim Mora,9,4,False
 UConn,2025,-6.0,90,Jim Mora,9,4,False
-UConn,2026,1.4,60,Jason Candle,8,5,True
+UConn,2026,1.3,61,Jason Candle,8,5,True
 UL Monroe,2015,-16.8,123,Todd Berry,2,11,False
 UL Monroe,2016,-16.8,127,Matt Viator,4,8,True
 UL Monroe,2017,-12.4,108,Matt Viator,4,8,False
@@ -1281,7 +1281,7 @@ USC,2022,10.7,20,Lincoln Riley,11,3,True
 USC,2023,10.8,20,Lincoln Riley,8,5,False
 USC,2024,14.3,19,Lincoln Riley,7,6,False
 USC,2025,16.0,17,Lincoln Riley,9,4,False
-USC,2026,17.7,17,Lincoln Riley,9,3,False
+USC,2026,16.9,19,Lincoln Riley,9,4,False
 UTEP,2015,-13.7,113,Sean Kugler,5,7,False
 UTEP,2016,-13.0,117,Sean Kugler,4,8,False
 UTEP,2017,-25.8,129,Sean Kugler,0,12,False
@@ -1336,7 +1336,7 @@ Vanderbilt,2022,-4.7,82,Clark Lea,5,7,False
 Vanderbilt,2023,-8.7,104,Clark Lea,2,10,False
 Vanderbilt,2024,5.7,42,Clark Lea,7,6,False
 Vanderbilt,2025,18.9,11,Clark Lea,10,3,False
-Vanderbilt,2026,4.2,50,Clark Lea,4,8,False
+Vanderbilt,2026,4.2,49,Clark Lea,4,8,False
 Virginia,2015,-1.8,78,Mike London,4,8,False
 Virginia,2016,-9.3,100,Bronco Mendenhall,2,10,True
 Virginia,2017,-5.0,87,Bronco Mendenhall,6,7,False
@@ -1347,7 +1347,7 @@ Virginia,2022,-4.9,84,Tony Elliott,3,7,True
 Virginia,2023,-4.7,82,Tony Elliott,3,9,False
 Virginia,2024,-3.0,78,Tony Elliott,5,7,False
 Virginia,2025,9.5,35,Tony Elliott,11,3,False
-Virginia,2026,6.8,41,Tony Elliott,7,6,False
+Virginia,2026,6.7,41,Tony Elliott,7,6,False
 Virginia Tech,2015,2.3,55,Frank Beamer,7,6,False
 Virginia Tech,2016,11.6,18,Justin Fuente,10,4,True
 Virginia Tech,2017,12.4,21,Justin Fuente,9,4,False
@@ -1358,7 +1358,7 @@ Virginia Tech,2022,-5.9,87,Brent Pry,3,8,True
 Virginia Tech,2023,8.4,30,Brent Pry,7,6,False
 Virginia Tech,2024,7.5,40,Brent Pry,6,7,False
 Virginia Tech,2025,-0.6,68,Brent Pry,3,9,False
-Virginia Tech,2026,-2.3,80,James Franklin,6,7,True
+Virginia Tech,2026,-2.5,80,James Franklin,6,7,True
 Wake Forest,2015,-4.6,94,Dave Clawson,3,9,False
 Wake Forest,2016,-1.9,74,Dave Clawson,7,6,False
 Wake Forest,2017,9.1,30,Dave Clawson,8,5,False
@@ -1369,7 +1369,7 @@ Wake Forest,2022,8.0,31,Dave Clawson,8,5,False
 Wake Forest,2023,-3.6,75,Dave Clawson,4,8,False
 Wake Forest,2024,-4.9,86,Dave Clawson,4,8,False
 Wake Forest,2025,7.2,44,Jake Dickert,9,4,True
-Wake Forest,2026,25.0,4,Jake Dickert,12,1,False
+Wake Forest,2026,24.7,5,Jake Dickert,12,1,False
 Washington,2015,12.2,15,Chris Petersen,7,6,False
 Washington,2016,22.0,3,Chris Petersen,12,2,False
 Washington,2017,18.3,9,Chris Petersen,10,3,False
@@ -1380,7 +1380,7 @@ Washington,2022,13.1,16,Kalen DeBoer,11,2,True
 Washington,2023,15.9,14,Kalen DeBoer,14,1,False
 Washington,2024,8.5,37,Jedd Fisch,6,7,True
 Washington,2025,17.6,14,Jedd Fisch,9,4,False
-Washington,2026,13.0,24,Jedd Fisch,9,4,False
+Washington,2026,13.1,26,Jedd Fisch,9,4,False
 Washington State,2015,3.3,52,Mike Leach,9,4,False
 Washington State,2016,7.3,25,Mike Leach,8,5,False
 Washington State,2017,5.9,41,Mike Leach,9,4,False
@@ -1391,7 +1391,7 @@ Washington State,2022,0.5,62,Jake Dickert,7,6,True
 Washington State,2023,4.5,50,Jake Dickert,5,7,False
 Washington State,2024,-4.1,83,Jake Dickert,8,5,False
 Washington State,2025,3.2,55,Jimmy Rogers,7,6,True
-Washington State,2026,-6.5,93,Kirby Moore,3,9,True
+Washington State,2026,-6.4,93,Kirby Moore,3,9,True
 West Virginia,2015,6.2,39,Dana Holgorsen,8,5,False
 West Virginia,2016,6.5,31,Dana Holgorsen,10,3,False
 West Virginia,2017,3.8,51,Dana Holgorsen,7,6,False
@@ -1435,7 +1435,7 @@ Wisconsin,2022,7.5,35,Paul Chryst,7,6,False
 Wisconsin,2023,5.1,47,Luke Fickell,7,6,True
 Wisconsin,2024,4.7,49,Luke Fickell,5,7,False
 Wisconsin,2025,4.6,51,Luke Fickell,4,8,False
-Wisconsin,2026,13.7,23,Luke Fickell,8,4,False
+Wisconsin,2026,13.8,23,Luke Fickell,8,4,False
 Wyoming,2015,-12.1,105,Craig Bohl,2,10,False
 Wyoming,2016,-1.3,71,Craig Bohl,8,6,False
 Wyoming,2017,-2.1,71,Craig Bohl,8,5,False
