@@ -1,8 +1,8 @@
 game_id,day,time_et,game,favorite,win_prob,win_prob_num,margin,kalshi_p,diff_pp,side_team,side_buy,side_gap,kalshi_state,kalshi_volume,kalshi_asof_utc,vegas_p,qb_flag
-401874320,Fri Jan 1,12:00 PM,Iowa vs Notre Dame,Notre Dame,69%,0.690065290323749,7.6,0.775,-8.5,Iowa,0.23,0.06,live,885294.29,2027-01-01T14:07:09+00:00,0.762,
-401874342,Fri Jan 1,4:00 PM,BYU vs Georgia,Georgia,88%,0.8790204800301347,17.8,0.885,-0.6,BYU,0.13,-0.019,live,1279416.08,2027-01-01T14:07:09+00:00,0.892,
-401874321,Fri Jan 1,8:00 PM,Texas vs Wake Forest,Texas,51%,0.5113216893972805,0.4,0.625,-11.4,Wake Forest,0.39,0.079,live,634625.46,2027-01-01T14:07:09+00:00,0.596,
-401874432,Sat Jan 2,12:00 PM,Oklahoma vs Wisconsin,Oklahoma,60%,0.6037952839471041,4.0,0.535,6.9,Oklahoma,0.54,0.044,live,82693.73,2027-01-01T14:07:09+00:00,0.542,
-401874433,Sat Jan 2,3:30 PM,Memphis vs Louisiana Tech,Louisiana Tech,51%,0.5128675882805666,0.5,0.195,31.8,Louisiana Tech,0.2,0.293,live,33489.03,2027-01-01T14:07:09+00:00,0.217,
-401923399,Sat Jan 2,4:30 PM,Ohio vs North Dakota State,North Dakota State,71%,0.7140344297535701,8.7,0.775,-6.1,Ohio,0.24,0.026,live,9037.47,2027-01-01T14:07:09+00:00,0.757,Ohio: Levi Davis led last game (usual Nick Poulos)
-401874395,Sat Jan 2,7:30 PM,Iowa State vs LSU,LSU,92%,0.917423971792622,21.4,0.695,22.2,LSU,0.7,0.197,live,27109.96,2027-01-01T14:07:09+00:00,0.687,
+401874320,Fri Jan 1,12:00 PM,Iowa vs Notre Dame,Notre Dame,69%,0.690065290323749,7.6,,,,,,started,,2027-01-01T23:53:08+00:00,,
+401874342,Fri Jan 1,4:00 PM,BYU vs Georgia,Georgia,88%,0.8790204800301347,17.8,,,,,,started,,2027-01-01T23:53:08+00:00,,
+401874321,Fri Jan 1,8:00 PM,Texas vs Wake Forest,Texas,51%,0.5113216893972805,0.4,0.615,-10.4,Wake Forest,0.39,0.079,live,1006718.6,2027-01-01T23:53:08+00:00,0.596,
+401874432,Sat Jan 2,12:00 PM,Oklahoma vs Wisconsin,Oklahoma,60%,0.6037952839471041,4.0,0.525,7.9,Oklahoma,0.53,0.054,live,127156.32,2027-01-01T23:53:08+00:00,0.542,
+401874433,Sat Jan 2,3:30 PM,Memphis vs Louisiana Tech,Louisiana Tech,51%,0.5128675882805666,0.5,0.195,31.8,Louisiana Tech,0.2,0.293,live,46731.61,2027-01-01T23:53:08+00:00,0.192,
+401923399,Sat Jan 2,4:30 PM,Ohio vs North Dakota State,North Dakota State,71%,0.7140344297535701,8.7,0.765,-5.1,Ohio,0.24,0.026,live,19095.66,2027-01-01T23:53:08+00:00,0.757,Ohio: Levi Davis led last game (usual Nick Poulos)
+401874395,Sat Jan 2,7:30 PM,Iowa State vs LSU,LSU,92%,0.917423971792622,21.4,0.705,21.2,LSU,0.71,0.187,live,40784.9,2027-01-01T23:53:08+00:00,0.687,
